@@ -2823,18 +2823,18 @@
 				<description>&lt;p&gt;고전이나 유명한 책은 좀 그런게, 여기저기 인용도 많이 되고 요약이나 설명본도 많아서 읽지를 않았는데도 읽는 것처럼 생각되서 선뜻 손이 안 가고, 막상 읽을 때도 이거 본 내용이잖아 하는 생각에 또 주의깊게 안 읽게 된다.&lt;br&gt;&#xA;이것도 좀 그랬다. 여하튼 경제학 2연타인데, 경제관련 서적은 잘 안 들어오는 것이, 역시 나는 경제적 인간은 아닌가보다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>자바스크립트에서 카운트다운 타이머를 만들 때 유의점</title>
-				<link>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
-				<pubDate>Tue, 08 Mar 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;영문 - &lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;http://ejohn.org/blog/how-javascript-timers-work/&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;한글 - &lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;http://okjungsoo.tistory.com/entry/JavaScript-Timer&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;뽀모도로 타이머를 만들던 중, setInterval을 이용하여 코드를 짜니 25분 짜리 타이머에서 한 15초 가량 오차가 나는 것을 발견, 이리저리 뒤지자 이런 것이 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;간단한 결론은, &lt;del datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;오차가 적어야 하는 상황이면 setTimeout을 쓰라는 것.&lt;/del&gt;&lt;ins datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;setTimeout을 쓴다고 해도 그래도 오차가 없어지지는 않음&amp;hellip;.(new Date()).getMillisecond()를 쓰면 시각 자체에 대한 정확성은 그래도 어느 정도까지는 보장할 수 있을테니까 그것으로 타협.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/Google-code-blog에-소개된-JavaScript-Timer&#34;&gt;타이머 성능 관련 링크&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>坊っちゃん 번역 중단</title>
 				<link>https://ezaurum.com/2011/03/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-%EB%B2%88%EC%97%AD-%EC%A4%91%EB%8B%A8/</link>
 				<pubDate>Tue, 08 Mar 2011 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2011/03/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-%EB%B2%88%EC%97%AD-%EC%A4%91%EB%8B%A8/</guid>
 				<description>&lt;p&gt;하다보니 재미가 없기도 하고, 다른 공부할 것도 많다.&lt;br&gt;&#xA;처음엔 그냥 두면 되겠다고 생각했으나, 그냥 이렇게 둔 게 한둘이 아니라 확실하게 맺어두는 것이 좋다고 판단했다.&lt;br&gt;&#xA;앞으로는 좀 정리를 주기적으로 하고 살아야겠다는 결심을 드러내는 의미로 기록해둔다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>자바스크립트에서 카운트다운 타이머를 만들 때 유의점</title>
+				<link>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Tue, 08 Mar 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;영문 - &lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;http://ejohn.org/blog/how-javascript-timers-work/&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;한글 - &lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;http://okjungsoo.tistory.com/entry/JavaScript-Timer&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;뽀모도로 타이머를 만들던 중, setInterval을 이용하여 코드를 짜니 25분 짜리 타이머에서 한 15초 가량 오차가 나는 것을 발견, 이리저리 뒤지자 이런 것이 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;간단한 결론은, &lt;del datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;오차가 적어야 하는 상황이면 setTimeout을 쓰라는 것.&lt;/del&gt;&lt;ins datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;setTimeout을 쓴다고 해도 그래도 오차가 없어지지는 않음&amp;hellip;.(new Date()).getMillisecond()를 쓰면 시각 자체에 대한 정확성은 그래도 어느 정도까지는 보장할 수 있을테니까 그것으로 타협.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/Google-code-blog에-소개된-JavaScript-Timer&#34;&gt;타이머 성능 관련 링크&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>군 복무 중 읽은 기술 서적 정리</title>
@@ -3229,6 +3229,13 @@
 				<description>&lt;p&gt;ISBN &lt;span class=&#34;ISBN&#34;&gt;8983923377, 9788983923370&lt;/span&gt;&lt;br&gt;&#xA;댄 브라운스러운 소설.&lt;br&gt;&#xA;그리 재미있지는 않았지만, 영화로 만들어지면 TV에서 할 때 틀어놓을 정도는 되는 듯.&lt;br&gt;&#xA;사실 다빈치 코드가 너무 실망스럽달까 그래서 그 후속작들도 영&amp;hellip;&lt;br&gt;&#xA;그래도 나보다는 잘 쓴 것 같다. ORL&lt;br&gt;&#xA;워싱턴 관광공사에서 후원을 받은 듯, 관광요지마다 설명을 줄줄 넣어놨다. 관광할 일이 생기면 참고해야지.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;33/150&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>坊っちゃん – 2 -</title>
+				<link>https://ezaurum.com/2010/08/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-2-/</link>
+				<pubDate>Mon, 09 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/08/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-2-/</guid>
+				<description>&lt;p&gt;정원을 동쪽으로 20걸음 만 가면, 남쪽이 좊고 작은 채소밭이 있는데 한가운데 밤나무 한 그루가 있다. 이것은 목숨보다 소중한 밤나무다. 열매가 익는 시기에는 일어나자마자 뒷문을 나서서는 떨어진 것을 주워와서, 학교에서 먹는다. 채소밭 서쪽은 야마시로야라는 전탕포 정원과 이어져 있는데 이 전당포에 칸타로라는 열서너살 아들놈이 있었다. 칸타로는 물론 겁쟁이였다. 겁쟁이 주제에 각진대울타리를 넘어 밤을 훔치러 왔다. 어느날 저녁 접이문 그림자에 숨어서 드디어 칸타로를 붙잡으려 했다. 그 때 칸타로는 도망칠 길이 없어 필사적으로 달려들었다. 저쪽은 두 살 정도 연상이었다. 겁쟁이지만 힘은 세었다. 사발같은(대충 때려 맞춤, 한자사전에 開의 저런 용법이 없음) 머리를 가슴쪽으로 대고서 쭉쭉 일어내는 바람에 칸타로의 머리가 모두 내 겹옷의 소매 안으로 들어왔다. 방해되어 손을 쓸 수 없어서 함부로 손을 흔들었더니 소매 안에 있던 칸타로의 머리가 좌우라 파닥파닥 나부꼈다. 결국 힘들어서 소매 안에서 내 두 팔을 물어 뜯었다.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>이코노믹 씽킹</title>
 				<link>https://ezaurum.com/2010/08/%EC%9D%B4%EC%BD%94%EB%85%B8%EB%AF%B9-%EC%94%BD%ED%82%B9/</link>
 				<pubDate>Mon, 09 Aug 2010 00:00:00 +0000</pubDate>
@@ -3248,13 +3255,6 @@
 				<pubDate>Mon, 09 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/%EC%BD%94%ED%95%80-%EB%8C%84%EC%84%9C/</guid>
 				<description>&lt;p&gt;제목&#x9;코핀댄서(전2권) - 암살자의 문신&lt;br&gt;&#xA;저자&#x9;제프리디버&lt;br&gt;&#xA;번역자&#x9;유소영&lt;br&gt;&#xA;발행인&#x9;노블하우스, 2005&lt;br&gt;&#xA;ISBN&#x9;&lt;span class=&#34;ISBN&#34;&gt;8991207499, 9788991207493&lt;/span&gt;&lt;br&gt;&#xA;길이&#x9;631페이지&lt;/p&gt;&#xA;&lt;p&gt;표지를 보기에도 미드, 읽어봐도 미드다. 반전이 약간 반칙성. 하지만 재미는 있다. 여주인공의 관절염이 약간 안습.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;35/150&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>坊っちゃん – 2 -</title>
-				<link>https://ezaurum.com/2010/08/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-2-/</link>
-				<pubDate>Mon, 09 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/%E5%9D%8A%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93-2-/</guid>
-				<description>&lt;p&gt;정원을 동쪽으로 20걸음 만 가면, 남쪽이 좊고 작은 채소밭이 있는데 한가운데 밤나무 한 그루가 있다. 이것은 목숨보다 소중한 밤나무다. 열매가 익는 시기에는 일어나자마자 뒷문을 나서서는 떨어진 것을 주워와서, 학교에서 먹는다. 채소밭 서쪽은 야마시로야라는 전탕포 정원과 이어져 있는데 이 전당포에 칸타로라는 열서너살 아들놈이 있었다. 칸타로는 물론 겁쟁이였다. 겁쟁이 주제에 각진대울타리를 넘어 밤을 훔치러 왔다. 어느날 저녁 접이문 그림자에 숨어서 드디어 칸타로를 붙잡으려 했다. 그 때 칸타로는 도망칠 길이 없어 필사적으로 달려들었다. 저쪽은 두 살 정도 연상이었다. 겁쟁이지만 힘은 세었다. 사발같은(대충 때려 맞춤, 한자사전에 開의 저런 용법이 없음) 머리를 가슴쪽으로 대고서 쭉쭉 일어내는 바람에 칸타로의 머리가 모두 내 겹옷의 소매 안으로 들어왔다. 방해되어 손을 쓸 수 없어서 함부로 손을 흔들었더니 소매 안에 있던 칸타로의 머리가 좌우라 파닥파닥 나부꼈다. 결국 힘들어서 소매 안에서 내 두 팔을 물어 뜯었다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>TDD 시작</title>
@@ -3334,18 +3334,18 @@
 				<description>&lt;p&gt;제목&#x9;백색의 가면&lt;br&gt;&#xA;저자&#x9;딘 R.쿤츠&lt;br&gt;&#xA;번역자&#x9;박주동&lt;br&gt;&#xA;발행인&#x9;고려원, 1993&lt;br&gt;&#xA;ISBN&#x9;&lt;span class=&#34;ISBN&#34;&gt;8912111493, 9788912111496&lt;/span&gt;&lt;br&gt;&#xA;길이&#x9;410페이지&lt;/p&gt;&#xA;&lt;p&gt;오래된 소설. 특별한 점은 발견되지 않지만 끝까지 읽을 만 했다. 아마 영화가 나왔으면 최소한 B+이상 급은 뽑아주지 않을까 싶은 물건. 마지막 결론은 약간 뜬금없었지만 그건 시대의 차이때문일지도. 이런 게 이쪽 소설이 갖춰야할 미덕일까.&lt;br&gt;&#xA;하나 더 성과 비슷한 걸 꼽자면 옛날 번역이라 그런지 내 국어 실력이 모자라서인지 국어사전을 찾아볼 일이 생겼다는 정도일까.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;29/150&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>성계의 문장</title>
-				<link>https://ezaurum.com/2010/08/%EC%84%B1%EA%B3%84%EC%9D%98-%EB%AC%B8%EC%9E%A5/</link>
-				<pubDate>Mon, 02 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/%EC%84%B1%EA%B3%84%EC%9D%98-%EB%AC%B8%EC%9E%A5/</guid>
-				<description>&lt;p&gt;제목&#x9;성계의 문장. 1: 제국의 왕녀&lt;br&gt;&#xA;저자&#x9;모리오카히로유키&lt;br&gt;&#xA;번역자&#x9;김영종&lt;br&gt;&#xA;발행인&#x9;대원씨아이(주), 2010&lt;br&gt;&#xA;ISBN&#x9;&lt;span class=&#34;ISBN&#34;&gt;8925262916, 9788925262918&lt;/span&gt;&lt;br&gt;&#xA;길이&#x9;306페이지&lt;/p&gt;&#xA;&lt;p&gt;고교때 은하전기라는 책으로 처음 접했다. 2권부터라는 치명적인 문제가 있기는 했지만 신선한 설정-2차원 함대전을 하고 싶다고 말하는 듯한 평면우주,더듬이가 달린 미남미녀 종족&amp;hellip;-과 생동감 넘치는 캐릭터- 거기다 히로인은 파란머리. 아니 이건 상관없나.&lt;br&gt;&#xA;여하튼 밝고 상큼한 모험물인데, 이번에 나온 것의 치명적 문제라면 역시 번역? 2권에서 좀 실망하고 3권에서 그냥 원판살걸 하고 있다.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;19/150&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>三人三色 미학 오디세이</title>
 				<link>https://ezaurum.com/2010/08/%E4%B8%89%E4%BA%BA%E4%B8%89%E8%89%B2-%EB%AF%B8%ED%95%99-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4/</link>
 				<pubDate>Mon, 02 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/%E4%B8%89%E4%BA%BA%E4%B8%89%E8%89%B2-%EB%AF%B8%ED%95%99-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4/</guid>
 				<description>&lt;p&gt;제목&#x9;삼인삼색 미학 오디세이 세트(전3권)&lt;br&gt;&#xA;저자&#x9;김태권&lt;br&gt;&#xA;발행인&#x9;휴머니스트, 2006&lt;br&gt;&#xA;ISBN&#x9;&lt;span class=&#34;ISBN&#34;&gt;8958621060, 9788958621065&lt;/span&gt;&lt;br&gt;&#xA;디&lt;br&gt;&#xA;재밌음. 삼인삼색이라는 말 답게 세 권 모두 색깔이 분명히 다르다. 하나의 시리즈로 접근한다면 좀 곤란할 듯 싶기도 하고. 원작인 진중권의 미학 오디세이를 보고 싶게 만드는 물건이라는 점에서는 공통적이다.&lt;/p&gt;&#xA;&lt;p&gt;원작을 읽고 나서 다시 한 번 읽어봐야겠다.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;30/150&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>성계의 문장</title>
+				<link>https://ezaurum.com/2010/08/%EC%84%B1%EA%B3%84%EC%9D%98-%EB%AC%B8%EC%9E%A5/</link>
+				<pubDate>Mon, 02 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/08/%EC%84%B1%EA%B3%84%EC%9D%98-%EB%AC%B8%EC%9E%A5/</guid>
+				<description>&lt;p&gt;제목&#x9;성계의 문장. 1: 제국의 왕녀&lt;br&gt;&#xA;저자&#x9;모리오카히로유키&lt;br&gt;&#xA;번역자&#x9;김영종&lt;br&gt;&#xA;발행인&#x9;대원씨아이(주), 2010&lt;br&gt;&#xA;ISBN&#x9;&lt;span class=&#34;ISBN&#34;&gt;8925262916, 9788925262918&lt;/span&gt;&lt;br&gt;&#xA;길이&#x9;306페이지&lt;/p&gt;&#xA;&lt;p&gt;고교때 은하전기라는 책으로 처음 접했다. 2권부터라는 치명적인 문제가 있기는 했지만 신선한 설정-2차원 함대전을 하고 싶다고 말하는 듯한 평면우주,더듬이가 달린 미남미녀 종족&amp;hellip;-과 생동감 넘치는 캐릭터- 거기다 히로인은 파란머리. 아니 이건 상관없나.&lt;br&gt;&#xA;여하튼 밝고 상큼한 모험물인데, 이번에 나온 것의 치명적 문제라면 역시 번역? 2권에서 좀 실망하고 3권에서 그냥 원판살걸 하고 있다.&lt;/p&gt;&#xA;&lt;p class=&#34;soul mission readBooks&#34;&gt;19/150&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>CSS옆으로 누운 品자형 만들기</title>
@@ -3537,18 +3537,18 @@
 				<description>&lt;p&gt;이미 있는 홈페이지의 예약 화면 변경.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;id를 입력하면 ajax를 이용하여 사용자 이름과 나이를 알아내고-개인정보 유출이겠지만 몰라-나이가 많은 경우, 시력이 안 좋은 사람을 위한 특대크기 폰트 적용.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;이유는 잘 알&lt;br&gt;&#xA;수 없지만 화상 키보드도 구현. jQuery와 css 를 활용. 하지만 이미지로 덕지덕지해서 접근성 나쁨.&lt;/p&gt;&#xA;&lt;p&gt;소요시간은 거의 3주. 대부분은 쓸데없는 디자인 태클.&lt;/p&gt;&#xA;&lt;p&gt;로직에 대한 소요시간 총 사흘 정도. 한글 인코딩&lt;br&gt;&#xA;문제 때문에 하루 잡아먹음.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;소득&#34;&gt;소득&lt;/h3&gt;&#xA;&lt;p&gt;jQuery에 대한 연습이 되었음.&lt;br&gt;&#xA;특히 ajax. xml과 데이터 직렬화에 대한 이해.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>세계대전Z</title>
-				<link>https://ezaurum.com/2010/05/%EC%84%B8%EA%B3%84%EB%8C%80%EC%A0%84Z/</link>
-				<pubDate>Sun, 16 May 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/05/%EC%84%B8%EA%B3%84%EB%8C%80%EC%A0%84Z/</guid>
-				<description>&lt;p&gt;상민이한테서 빌려봄.&lt;br&gt;&#xA;ISBN(13자리) : 9788960171961&lt;/p&gt;&#xA;&lt;p&gt;좀비물이라고 되어 있지만, 중요한 것은 좀비가 아니다. 사람이지.&lt;/p&gt;&#xA;&lt;p&gt;어떻게 이런 생각을 할 수 있을까 싶을 정도로 참신했다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>本家장수촌</title>
 				<link>https://ezaurum.com/2010/05/%E6%9C%AC%E5%AE%B6%EC%9E%A5%EC%88%98%EC%B4%8C/</link>
 				<pubDate>Sun, 16 May 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/05/%E6%9C%AC%E5%AE%B6%EC%9E%A5%EC%88%98%EC%B4%8C/</guid>
 				<description>&lt;p&gt;2010.5.15일 삼위일체 성당 주일학교 초등부 교사들 모임 후 저녁식사.&lt;/p&gt;&#xA;&lt;p&gt;주 메뉴인 삼계탕은 그럭저럭이랄까 그렇고.&lt;/p&gt;&#xA;&lt;p&gt;밑반찬이 맛있다.&lt;/p&gt;&#xA;&lt;p&gt;다시 가 보고 싶음.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>세계대전Z</title>
+				<link>https://ezaurum.com/2010/05/%EC%84%B8%EA%B3%84%EB%8C%80%EC%A0%84Z/</link>
+				<pubDate>Sun, 16 May 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/05/%EC%84%B8%EA%B3%84%EB%8C%80%EC%A0%84Z/</guid>
+				<description>&lt;p&gt;상민이한테서 빌려봄.&lt;br&gt;&#xA;ISBN(13자리) : 9788960171961&lt;/p&gt;&#xA;&lt;p&gt;좀비물이라고 되어 있지만, 중요한 것은 좀비가 아니다. 사람이지.&lt;/p&gt;&#xA;&lt;p&gt;어떻게 이런 생각을 할 수 있을까 싶을 정도로 참신했다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>오늘의 교훈</title>
