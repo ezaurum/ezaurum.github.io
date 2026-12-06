@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="naver-site-verification" content="899a2d1b67ecf9530c497acc88185e0eaf9f52d3" />
+    
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-40920966-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-40920966-1');
+</script>
+
+
+    <title>Pure UI로 짜면 UI도 테스트할 수 있다 - Ezaurum&#39;s Blog</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+
+    </head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-title" href="/">Ezaurum&#39;s Blog</a>
+        
+<nav class="site-nav" aria-label="사이트 메뉴">
+    
+        
+        <a href="/post/" aria-current="page">글</a>
+        
+    
+        
+        <a href="/reading/">독서</a>
+        
+    
+        
+        <a href="/recipe/">레시피</a>
+        
+    
+        
+        <a href="/bug/">버그일기</a>
+        
+    
+        
+        <a href="/retrospective/">회고</a>
+        
+    
+    
+        
+        
+        <a href="/series/">시리즈</a>
+        
+    
+        
+        
+        <a href="/categories/">카테고리</a>
+        
+    
+        
+        
+        <a href="/tags/">태그</a>
+        
+    
+    
+        <a href="/about/">About</a>
+    
+        <a href="/tools/">사용하는 툴</a>
+    
+        <a href="/pragmatic-programmer/">실용주의 프로그래머</a>
+    
+</nav>
+
+    </div>
+</header>
+
+
+<main class="wrap">
+
+<article class="post">
+<header class="post-header">
+    <h1 class="page-title">Pure UI로 짜면 UI도 테스트할 수 있다</h1>
+    <div class="post-meta">
+        <time datetime="2026-12-06">2026년 12월 6일</time>
+        <a href="/post/">글</a>
+        
+    </div>
+</header>
+
+<div class="post-body"><h2 id="tldr">tl;dr</h2>
+<p>Pure UI로 짜면 UI도 테스트할 수 있다.</p>
+<p>구조상 대부분의 UI는 테스트하기가 상당히 힘들다. 여러 상태값이 따로 관리되고, 사용자의 액션이 제각각이며, 콜백, 늦은 응답, 동시 처리가 문제를 일으킨다. <a href="https://rauchg.com/2015/pure-ui">Pure UI</a>는 화면을 상태의 함수로 놓는다. 함수는 테스트할 수 있다. 그렇게 코드를 짜면 두 가지 이점이 있다.</p>
+<ol>
+<li>UI의 동작을 테스트할 수 있다.</li>
+<li>카탈로그를 만들기 쉬워진다. 상태 하나를 넣으면 그 화면만 뜬다.</li>
+<li>사실 세 가지다. AI가 쓴 코드가 맞는지 바로 돌려 볼 수 있다.</li>
+</ol>
+<p>자세한 건 <a href="https://github.com/ezaurum/pure-ui-examples">코드</a>를 보라. <a href="https://ezaurum.com/pure-ui-examples/">돌아가는 것</a>도 있다.</p>
+<h2 id="ui가-힘든-이유">UI가 힘든 이유</h2>
+<p>파일을 올리는 중에 다른 팝업이 떴다. 팝업을 끄려고 ESC를 눌렀는데 업로드창이 닫힌다.</p>
+<p><img src="/images/ui-state/01-esc-closes-wrong-window.png" alt=""></p>
+<p>비슷한 다른 상황으로는, 업로드 진행 창이 다른 팝업에 가려서 안 보이는데, 키 입력은 그 가려진 창이 받고 있다. 보이는 팝업의 확인을 누르려고 Enter를 쳤더니 안 보이는 취소 버튼이 눌린다.</p>
+<p><img src="/images/ui-state/02-hidden-window-has-focus.png" alt=""></p>
+<p>화면에 쌓이는 순서는 z-index가 정하고 키 입력이 가는 곳은 포커스가 정하는데, 이 둘을 따로 관리해서 그렇다.</p>
+<p>겹친 모달에서 ESC가 엉뚱한 창을 닫는다는 보고는 <a href="https://bugs.jqueryui.com/ticket/5752/">jQuery UI</a> 시절부터 <a href="https://redirect.github.com/tailwindlabs/headlessui/pull/3242">Headless UI</a>까지 라이브러리마다 올라와 있다.</p>
+<p>업로드창도 팝업도 따로 띄워 보면 잘 동작한다. 둘이 같이 있을 때만 문제가 생기는데, 보통은 만든 사람이 다르거나 둘을 같이 띄워 볼 일이 없어서 모르고 넘어간다.</p>
+<p>많은 곳에서 발생하는 다른 버그가 또 있는데, 한글을 치고 Enter를 누르면 마지막 글자가 한 번 더 나가는 버그다.</p>
+<p>글자를 조합 중이라는 건 브라우저만 알고 앱은 Enter가 눌렸다는 것만 봐서 그렇다.</p>
+<p><img src="/images/ui-state/03-ime-enter-sends-twice.png" alt=""></p>
+<p>또 흔한 패턴이라면, A를 눌렀다가 바로 B를 눌렀는데 B가 먼저 도착하고 늦게 도착한 A의 응답이 화면을 덮어쓰는 경우가 있겠다.</p>
+<p><img src="/images/ui-state/04-stale-response-wins.png" alt=""></p>
+<p>요청 하나가 늦는 정도가 아니라 API 호출이 두세 개 겹치는 경우도 있다. 화면이 열리면서 목록, 알림, 사용자 정보를 같이 부르는데 호출마다 끝났을 때 하는 일이 다르다. 하나는 로딩 표시를 끄고, 하나는 실패해서 토스트를 띄우고, 하나는 401을 받아 로그인 화면으로 보낸다. 하나씩 보면 틀린 게 없는데 셋이 겹치면 떠난 화면의 토스트가 로그인 화면에 남고, 다른 호출이 아직 오는 중인데 로딩 표시가 꺼져 있다.</p>
+<p><img src="/images/ui-state/05-overlapping-api-calls.png" alt=""></p>
+<p>닫기 버튼, ESC, 바깥 클릭, 뒤로 가기처럼 같은 일을 하는 입력이 여러 개인 것도 한몫한다.</p>
+<h2 id="화면--f상태">화면 = f(상태)</h2>
+<p>이 문제에 대한 해결책은 이미 논의된 바가 있다.</p>
+<blockquote>
+<p>The fundamental idea I want to discuss is the definition of an application’s UI as a pure function of application state.</p>
+<p>내가 이야기하려는 핵심은 애플리케이션의 UI를 애플리케이션 상태의 순수 함수로 정의하는 것이다.</p>
+<p>Guillermo Rauch, <a href="https://rauchg.com/2015/pure-ui">Pure UI</a>, 2015</p>
+</blockquote>
+<p>그에 따라 만들어진 Redux는 이렇게 설명된다.</p>
+<blockquote>
+<p>The heart of the redux discipline lies in two core ideas :</p>
+<ul>
+<li>model any and all of the possible events that occur and affect the application state as an &ldquo;action&rdquo;</li>
+<li>have a pure function that takes the previous state and an action as input and outputs the next state (redux calls it the &ldquo;reducer&rdquo;)</li>
+</ul>
+<p>리덕스 규율의 핵심은 두 가지다. 애플리케이션 상태에 영향을 주는 사건을 전부 &ldquo;액션&quot;으로 나타내고, 이전 상태와 액션을 받아 다음 상태를 내놓는 순수 함수를 둔다(리덕스는 이것을 &ldquo;리듀서&quot;라고 부른다).</p>
+<p>David Bruant, <a href="https://davidbruant.github.io/2017/11/06/UI-bugs-and-the-React-redux-discipline.html">UI bugs and the React/Redux discipline</a>, 2017</p>
+</blockquote>
+<h3 id="같은-상태를-넣으면-같은-화면이-나온다">같은 상태를 넣으면 같은 화면이 나온다</h3>
+<ol>
+<li>화면에 영향을 주는 것을 전부 값 하나에 담는다. 플래그를 여러 개 두지 않고, 가능한 경우를 나열한 타입 하나로 만든다.</li>
+<li>키 입력이나 응답 도착 같은 일은 &ldquo;지금 상태 + 일어난 일 → 다음 상태&quot;인 순수 함수를 거치게 한다. 화면을 직접 건드리는 코드는 두지 않는다.</li>
+<li>화면은 그 상태만 보고 그린다. 포커스와 쌓이는 순서도 여기서 정한다.</li>
+</ol>
+<p>그러니까 <code>useState</code>나 <code>ref</code>로 그때그때 값을 모아 쓰지 말고, 제대로 된 상태를 하나 만들어서 그걸 따라가게 짜자는 얘기다. 위의 상황을 하나씩 풀어 본다.</p>
+<h3 id="창-스택-esc와-가려진-포커스">창 스택: ESC와 가려진 포커스</h3>
+<p>떠 있는 창을 배열 하나로 둔다. 마지막 것이 맨 위다. 업로드창은 열렸다 닫혔다만 있는 게 아니고 진행 단계가 있다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">type</span> <span style="color:#a6e22e">Layer</span> <span style="color:#f92672">=</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>; <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span> <span style="color:#f92672">|</span> <span style="color:#e6db74">&#39;confirmCancel&#39;</span>; <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">number</span> }   <span style="color:#75715e">// 진행률은 올리는 동안에만 있다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>; <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;done&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;shortcuts&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;syncStatus&#39;</span> }
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">type</span> <span style="color:#a6e22e">State</span> <span style="color:#f92672">=</span> { <span style="color:#a6e22e">layers</span>: <span style="color:#66d9ef">Layer</span>[] }   <span style="color:#75715e">// 마지막이 맨 위
+</span></span></span></code></pre></div><p>ESC는 화면 전체에서 한 군데서만 듣고, 이 함수에 넘긴다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">onEscape</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">State</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">State</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">top</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">layers</span>.<span style="color:#a6e22e">at</span>(<span style="color:#f92672">-</span><span style="color:#ae81ff">1</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#f92672">!</span><span style="color:#a6e22e">top</span>) <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">s</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">top</span>.<span style="color:#a6e22e">kind</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;upload&#39;</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">top</span>.<span style="color:#a6e22e">phase</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;uploading&#39;</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">replaceTop</span>(<span style="color:#a6e22e">s</span>, { ...<span style="color:#a6e22e">top</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;confirmCancel&#39;</span> })   <span style="color:#75715e">// 닫지 않고 되묻는다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">top</span>.<span style="color:#a6e22e">kind</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;upload&#39;</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">top</span>.<span style="color:#a6e22e">phase</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;confirmCancel&#39;</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">replaceTop</span>(<span style="color:#a6e22e">s</span>, { ...<span style="color:#a6e22e">top</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span> })       <span style="color:#75715e">// 되묻는 것만 닫는다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { ...<span style="color:#a6e22e">s</span>, <span style="color:#a6e22e">layers</span>: <span style="color:#66d9ef">s.layers.slice</span>(<span style="color:#ae81ff">0</span>, <span style="color:#f92672">-</span><span style="color:#ae81ff">1</span>) }                <span style="color:#75715e">// 맨 위 하나만 닫는다
+</span></span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>업로드창 위에 단축키 안내가 떠 있으면 맨 위는 안내창이니 그것만 닫힌다. 업로드창이 맨 위이고 올리는 중이면 닫히는 대신 취소할지 묻는다. 묻는 중에 ESC를 또 누르면 묻는 것만 닫히고 업로드는 계속된다. 창마다 ESC를 듣는 코드는 없다.</p>
+<p>그릴 때 쓸 값도 같은 배열에서 계산한다. 쌓이는 순서와 포커스가 한 함수에서 나온다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">layerProps</span>(<span style="color:#a6e22e">layers</span>: <span style="color:#66d9ef">Layer</span>[]) {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">layers</span>.<span style="color:#a6e22e">map</span>((<span style="color:#a6e22e">layer</span>, <span style="color:#a6e22e">i</span>) <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">isTop</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">i</span> <span style="color:#f92672">===</span> <span style="color:#a6e22e">layers</span>.<span style="color:#a6e22e">length</span> <span style="color:#f92672">-</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">layer</span>, <span style="color:#a6e22e">zIndex</span>: <span style="color:#66d9ef">i</span>, <span style="color:#a6e22e">inert</span><span style="color:#f92672">:</span> <span style="color:#f92672">!</span><span style="color:#a6e22e">isTop</span>, <span style="color:#a6e22e">autoFocus</span>: <span style="color:#66d9ef">isTop</span> }
+</span></span><span style="display:flex;"><span>  })
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>맨 위가 아닌 창은 <code>inert</code>라서 키도 클릭도 받지 않는다. 보이는 순서와 입력받는 창을 같은 배열에서 계산하니 둘이 어긋나지 않는다.</p>
+<p>눌러 보기: ESC <a href="https://ezaurum.com/pure-ui-examples/?demo=1&amp;v=before">고치기 전</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=1&amp;v=after">고친 뒤</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=1&amp;v=catalog">카탈로그</a> · 가려진 포커스 <a href="https://ezaurum.com/pure-ui-examples/?demo=2&amp;v=before">고치기 전</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=2&amp;v=after">고친 뒤</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=2&amp;v=catalog">카탈로그</a></p>
+<p>창을 <code>&lt;dialog&gt;</code>로 띄우면 여기서 몇 개는 직접 관리하지 않아도 된다. <code>showModal()</code>로 연 창은 브라우저가 맨 위에 그리고, 뒤쪽 입력을 막고, 포커스를 옮겼다가 닫으면 돌려준다. 그러면 <code>layerProps</code>는 사라져도 되지만, <code>onEscape</code>는 남아야 올리는 중인지를 체크할 수 있다. <code>&lt;dialog&gt;</code>로 띄운 것도 만들어 뒀다. <a href="https://ezaurum.com/pure-ui-examples/?demo=1&amp;v=dialog">ESC</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=2&amp;v=dialog">가려진 포커스</a></p>
+<h3 id="글자-조합-한글-enter">글자 조합: 한글 Enter</h3>
+<p>조합 중인지는 브라우저만 알고 있으니, Enter가 올 때 키 이벤트에서 읽어서 같이 넘긴다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">onEnter</span>(<span style="color:#a6e22e">text</span>: <span style="color:#66d9ef">string</span>, <span style="color:#a6e22e">composing</span>: <span style="color:#66d9ef">boolean</span>)<span style="color:#f92672">:</span> { <span style="color:#a6e22e">next</span>: <span style="color:#66d9ef">string</span>; <span style="color:#a6e22e">send?</span>: <span style="color:#66d9ef">string</span> } {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">composing</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">text</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;&#39;</span>) <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">next</span>: <span style="color:#66d9ef">text</span> }           <span style="color:#75715e">// 조합 중이면 아무 일도 없다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">next</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;&#39;</span>, <span style="color:#a6e22e">send</span>: <span style="color:#66d9ef">text</span> }
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>브라우저마다 이벤트 순서가 달라서 <code>composing</code> 값을 읽어 오는 쪽은 지저분하다. 그래도 지저분한 건 그쪽뿐이고, 보낼지 말지는 이 함수가 정한다. 보낼 문자열도 값으로 돌려주니 테스트에서 그대로 확인하면 된다.</p>
+<p>눌러 보기: <a href="https://ezaurum.com/pure-ui-examples/?demo=3&amp;v=before">고치기 전</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=3&amp;v=after">고친 뒤</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=3&amp;v=catalog">카탈로그</a></p>
+<h3 id="기다리는-요청-늦은-응답">기다리는 요청: 늦은 응답</h3>
+<p>무엇을 골랐는지와 무엇을 기다리는지를 상태에 둔다. 응답에는 어느 요청의 것인지가 붙어 온다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">type</span> <span style="color:#a6e22e">Detail</span> <span style="color:#f92672">=</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;idle&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;loading&#39;</span>; <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ready&#39;</span>; <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span>; <span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">Data</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span>; <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span> }
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">select</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">Detail</span>, <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Detail</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;loading&#39;</span>, <span style="color:#a6e22e">id</span> }                              <span style="color:#75715e">// 이제부터 기다리는 것은 이 id다
+</span></span></span><span style="display:flex;"><span>}
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">onResponse</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">Detail</span>, <span style="color:#a6e22e">res</span><span style="color:#f92672">:</span> { <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span>; <span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">Data</span> })<span style="color:#f92672">:</span> <span style="color:#a6e22e">Detail</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">!==</span> <span style="color:#e6db74">&#39;loading&#39;</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">id</span> <span style="color:#f92672">!==</span> <span style="color:#a6e22e">res</span>.<span style="color:#a6e22e">id</span>) <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">s</span>       <span style="color:#75715e">// 기다리던 것이 아니면 버린다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ready&#39;</span>, <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">res.id</span>, <span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">res.data</span> }
+</span></span><span style="display:flex;"><span>}
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">onFailure</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">Detail</span>, <span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Detail</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">!==</span> <span style="color:#e6db74">&#39;loading&#39;</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">id</span> <span style="color:#f92672">!==</span> <span style="color:#a6e22e">id</span>) <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">s</span>           <span style="color:#75715e">// 늦게 온 실패도 버린다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span>, <span style="color:#a6e22e">id</span> }
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>B를 고르면 상태는 <code>loading B</code>가 된다. 늦게 온 A의 응답은 기다리던 것이 아니니 상태를 바꾸지 못한다.</p>
+<p>사실 TanStack Query 같은 걸 쓰면 이 문제는 고칠 필요도 없긴 하다.</p>
+<p>눌러 보기: <a href="https://ezaurum.com/pure-ui-examples/?demo=4&amp;v=before">고치기 전</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=4&amp;v=after">고친 뒤</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=4&amp;v=catalog">카탈로그</a></p>
+<h3 id="화면-단계-겹친-api-호출">화면 단계: 겹친 API 호출</h3>
+<p>호출마다 플래그를 두지 않고 화면 전체의 단계를 하나로 둔다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">type</span> <span style="color:#a6e22e">Screen</span> <span style="color:#f92672">=</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;loading&#39;</span>; <span style="color:#a6e22e">list?</span>: <span style="color:#66d9ef">Item</span>[]; <span style="color:#a6e22e">notices?</span>: <span style="color:#66d9ef">Notice</span>[] <span style="color:#f92672">|</span> <span style="color:#e6db74">&#39;failed&#39;</span>; <span style="color:#a6e22e">user?</span>: <span style="color:#66d9ef">User</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ready&#39;</span>; <span style="color:#a6e22e">list</span>: <span style="color:#66d9ef">Item</span>[]; <span style="color:#a6e22e">notices</span>: <span style="color:#66d9ef">Notice</span>[] <span style="color:#f92672">|</span> <span style="color:#e6db74">&#39;failed&#39;</span>; <span style="color:#a6e22e">user</span>: <span style="color:#66d9ef">User</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;left&#39;</span> }                                           <span style="color:#75715e">// 로그인으로 떠남
+</span></span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">type</span> <span style="color:#a6e22e">Result</span> <span style="color:#f92672">=</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ok&#39;</span>; <span style="color:#a6e22e">part</span>: <span style="color:#66d9ef">Partial</span><span style="color:#f92672">&lt;</span>{ <span style="color:#a6e22e">list</span>: <span style="color:#66d9ef">Item</span>[]; <span style="color:#a6e22e">notices</span>: <span style="color:#66d9ef">Notice</span>[] <span style="color:#f92672">|</span> <span style="color:#e6db74">&#39;failed&#39;</span>; <span style="color:#a6e22e">user</span>: <span style="color:#66d9ef">User</span> }<span style="color:#f92672">&gt;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span> }                                           <span style="color:#75715e">// 이 화면을 그릴 수 없는 실패
+</span></span></span><span style="display:flex;"><span>  <span style="color:#f92672">|</span> { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;unauthorized&#39;</span> }
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">onResult</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">Screen</span>, <span style="color:#a6e22e">r</span>: <span style="color:#66d9ef">Result</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Screen</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;left&#39;</span>) <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">s</span>                              <span style="color:#75715e">// 떠난 화면은 아무것도 받지 않는다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">r</span>.<span style="color:#a6e22e">kind</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;unauthorized&#39;</span>) <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;left&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">!==</span> <span style="color:#e6db74">&#39;loading&#39;</span>) <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">s</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">r</span>.<span style="color:#a6e22e">kind</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;failed&#39;</span>) <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">next</span> <span style="color:#f92672">=</span> { ...<span style="color:#a6e22e">s</span>, ...<span style="color:#a6e22e">r</span>.<span style="color:#a6e22e">part</span> }                               <span style="color:#75715e">// 도착한 조각을 채운다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">next</span>.<span style="color:#a6e22e">list</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">next</span>.<span style="color:#a6e22e">notices</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">next</span>.<span style="color:#a6e22e">user</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ready&#39;</span>, <span style="color:#a6e22e">list</span>: <span style="color:#66d9ef">next.list</span>, <span style="color:#a6e22e">notices</span>: <span style="color:#66d9ef">next.notices</span>, <span style="color:#a6e22e">user</span>: <span style="color:#66d9ef">next.user</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">next</span>
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>로딩 표시는 <code>status === 'loading'</code>인 동안 뜬다. 먼저 끝난 호출이 끌 수 없고, 셋이 다 와야 꺼진다. 토스트는 응답을 처리하는 코드에서 띄우지 않고, <code>notices === 'failed'</code>인 상태를 그릴 때 같이 그린다. 그래서 화면이 <code>left</code>가 되면 토스트도 같이 사라진다. 401이 먼저 오든 나중에 오든 결과가 같다.</p>
+<p>이것도 TanStack Query 같은 걸 쓰면 일이 많이 줄어든다. 어쨌든 상태 조립하는 부분은 남아야 한다.</p>
+<p>눌러 보기: <a href="https://ezaurum.com/pure-ui-examples/?demo=5&amp;v=before">고치기 전</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=5&amp;v=after">고친 뒤</a>, <a href="https://ezaurum.com/pure-ui-examples/?demo=5&amp;v=catalog">카탈로그</a></p>
+<h3 id="넷-다-같은-식으로-고쳤다">넷 다 같은 식으로 고쳤다</h3>
+<p>넷 다 빠져 있던 상태를 값으로 만들고, 일어난 일은 그 값을 거쳐서만 화면에 닿게 했다. 플래그를 따로 두면 <code>isLoading</code>과 <code>hasError</code>가 둘 다 참인 순간이 생기는데, 가능한 경우를 나열한 타입에는 그런 순간이 없다. 불가능한 상태를 불가능하게 만들라는 얘기다.</p>
+<blockquote>
+<p>The idea of making impossible states impossible […] means that you design APIs that make a clear distinction between the possible states of a component. This makes the component easier to maintain and to use.</p>
+<p>불가능한 상태를 불가능하게 만든다는 것은 컴포넌트가 가질 수 있는 상태들이 분명히 구분되게 API를 설계한다는 뜻이다. 그러면 컴포넌트를 유지하기도 쓰기도 쉬워진다.</p>
+<p>Kent C. Dodds, <a href="https://kentcdodds.com/blog/make-impossible-states-impossible">Make Impossible States Impossible</a>, 2018</p>
+</blockquote>
+<h2 id="유닛-테스트로-잡는다">유닛 테스트로 잡는다</h2>
+<p>이렇게 짜면 버그가 나던 자리가 전부 순수 함수 안으로 들어온다. <code>onEscape</code>, <code>layerProps</code>, <code>onEnter</code>, <code>onResponse</code>, <code>onResult</code>는 값을 넣으면 값이 나오니 브라우저도 서버도 없이 테스트할 수 있다. 앞에서 그림으로 그린 상황이 테스트 하나씩이 된다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#a6e22e">test</span>(<span style="color:#e6db74">&#39;업로드창 위에 안내창이 있으면 ESC는 안내창만 닫는다&#39;</span>, () <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">State</span> <span style="color:#f92672">=</span> { <span style="color:#a6e22e">layers</span><span style="color:#f92672">:</span> [{ <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span>, <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">62</span> }, { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;shortcuts&#39;</span> }] }
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">onEscape</span>(<span style="color:#a6e22e">s</span>).<span style="color:#a6e22e">layers</span>).<span style="color:#a6e22e">toEqual</span>([{ <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span>, <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">62</span> }])
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">test</span>(<span style="color:#e6db74">&#39;올리는 중에 ESC를 누르면 닫지 않고 취소할지 묻는다&#39;</span>, () <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">State</span> <span style="color:#f92672">=</span> { <span style="color:#a6e22e">layers</span><span style="color:#f92672">:</span> [{ <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span>, <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">62</span> }] }
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">onEscape</span>(<span style="color:#a6e22e">s</span>).<span style="color:#a6e22e">layers</span>).<span style="color:#a6e22e">toEqual</span>([{ <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;confirmCancel&#39;</span>, <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">62</span> }])
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">test</span>(<span style="color:#e6db74">&#39;맨 위 창만 입력을 받는다&#39;</span>, () <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">props</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">layerProps</span>([{ <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;upload&#39;</span>, <span style="color:#a6e22e">phase</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;uploading&#39;</span>, <span style="color:#a6e22e">percent</span>: <span style="color:#66d9ef">62</span> }, { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;syncStatus&#39;</span> }])
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">props</span>.<span style="color:#a6e22e">map</span>(<span style="color:#a6e22e">p</span> <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">inert</span>)).<span style="color:#a6e22e">toEqual</span>([<span style="color:#66d9ef">true</span>, <span style="color:#66d9ef">false</span>])
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">props</span>.<span style="color:#a6e22e">map</span>(<span style="color:#a6e22e">p</span> <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">autoFocus</span>)).<span style="color:#a6e22e">toEqual</span>([<span style="color:#66d9ef">false</span>, <span style="color:#66d9ef">true</span>])
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">test</span>(<span style="color:#e6db74">&#39;조합 중의 Enter는 보내지 않는다&#39;</span>, () <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">onEnter</span>(<span style="color:#e6db74">&#39;안녕하세요&#39;</span>, <span style="color:#66d9ef">true</span>)).<span style="color:#a6e22e">toEqual</span>({ <span style="color:#a6e22e">next</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;안녕하세요&#39;</span> })
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">test</span>(<span style="color:#e6db74">&#39;늦게 온 A의 응답은 B를 기다리는 화면을 바꾸지 못한다&#39;</span>, () <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">Detail</span> <span style="color:#f92672">=</span> { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;loading&#39;</span>, <span style="color:#a6e22e">id</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;B&#39;</span> }
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">onResponse</span>(<span style="color:#a6e22e">s</span>, { <span style="color:#a6e22e">id</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;A&#39;</span>, <span style="color:#a6e22e">data</span>: <span style="color:#66d9ef">dataA</span> })).<span style="color:#a6e22e">toBe</span>(<span style="color:#a6e22e">s</span>)
+</span></span><span style="display:flex;"><span>})
+</span></span></code></pre></div><p>도착 순서가 문제인 경우는 순서를 전부 돌린다. 호출 세 개의 순서 여섯 가지가 테스트 하나에 들어간다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">results</span>: <span style="color:#66d9ef">Result</span>[] <span style="color:#f92672">=</span> [
+</span></span><span style="display:flex;"><span>  { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ok&#39;</span>, <span style="color:#a6e22e">part</span><span style="color:#f92672">:</span> { <span style="color:#a6e22e">list</span><span style="color:#f92672">:</span> [] } },
+</span></span><span style="display:flex;"><span>  { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;ok&#39;</span>, <span style="color:#a6e22e">part</span><span style="color:#f92672">:</span> { <span style="color:#a6e22e">notices</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;failed&#39;</span> } },
+</span></span><span style="display:flex;"><span>  { <span style="color:#a6e22e">kind</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;unauthorized&#39;</span> },
+</span></span><span style="display:flex;"><span>]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">test</span>.<span style="color:#a6e22e">each</span>(<span style="color:#a6e22e">permutations</span>(<span style="color:#a6e22e">results</span>))(<span style="color:#e6db74">&#39;어떤 순서로 오든 401이 있으면 떠난 화면이다&#39;</span>, (...<span style="color:#a6e22e">order</span>) <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">end</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">order</span>.<span style="color:#a6e22e">reduce</span>(<span style="color:#a6e22e">onResult</span>, { <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;loading&#39;</span> } <span style="color:#66d9ef">as</span> <span style="color:#a6e22e">Screen</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">end</span>).<span style="color:#a6e22e">toEqual</span>({ <span style="color:#a6e22e">status</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;left&#39;</span> })
+</span></span><span style="display:flex;"><span>})
+</span></span></code></pre></div><p>실제 화면에서 이 상황을 재현하려면 업로드를 62%에서 멈춰 세우고, 응답 세 개를 원하는 순서로 늦추고, 그 순간에 맞춰 키를 눌러야 한다.</p>
+<p>딱 <strong>&ldquo;제 컴퓨터에서는 이상이 없는데, 뭐 하시다가 났어요? 새로고침 해 보셨어요?&rdquo;</strong> 하는 상황이다.</p>
+<p>여기서는 값을 적으면 바로 재현이 되고, 느리지도 않고 가끔 실패하지도 않는다. 에러가 났을 때의 상태 값만 남겨 두면 그대로 넣어서 재현할 수 있다.</p>
+<p>화면을 띄워서 누르는 테스트로도 같은 것을 확인할 수는 있다. 헤드리스 브라우저로 돌리면 된다. 하지만 그걸 돌릴 컴퓨터는 하늘에서 떨어지지도 않고 조상님이 거기 들어갈 램을 사다주지도 않는다. 개발 PC에서 돌리면 브라우저를 띄우고 기다리는 시간이 테스트마다 붙고, 한 줄 고치고 20분 기다리는 상황도 벌어진다. 순수 함수의 테스트는 저장할 때마다 전부 돌려도 전혀 부담이 없다. 아직 CPU는 싸다.</p>
+<h2 id="나머지-코드">나머지 코드</h2>
+<p>순수 함수와 브라우저 사이에 남는 코드를 전부 적으면 이 정도다. 이벤트를 상태로 옮기고 상태를 DOM으로 옮기는 부분이다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#75715e">// 키 입력은 한 군데서만 듣는다
+</span></span></span><span style="display:flex;"><span>window.<span style="color:#a6e22e">addEventListener</span>(<span style="color:#e6db74">&#39;keydown&#39;</span>, <span style="color:#a6e22e">e</span> <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">e</span>.<span style="color:#a6e22e">key</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;Escape&#39;</span>) <span style="color:#a6e22e">update</span>(<span style="color:#a6e22e">onEscape</span>)
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// 상태 → DOM. 그릴 때마다 맨 위 창에만 입력을 준다
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">applyLayers</span>(<span style="color:#a6e22e">props</span>: <span style="color:#66d9ef">LayerProps</span>[], <span style="color:#a6e22e">els</span>: <span style="color:#66d9ef">Record</span>&lt;<span style="color:#f92672">Layer</span><span style="color:#960050;background-color:#1e0010">[</span><span style="color:#e6db74">&#39;kind&#39;</span><span style="color:#960050;background-color:#1e0010">]</span>, <span style="color:#a6e22e">HTMLElement</span>&gt;) {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">p</span> <span style="color:#66d9ef">of</span> <span style="color:#a6e22e">props</span>) {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">el</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">els</span>[<span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">layer</span>.<span style="color:#a6e22e">kind</span>]
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">el</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">zIndex</span> <span style="color:#f92672">=</span> String(<span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">zIndex</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">el</span>.<span style="color:#a6e22e">inert</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">inert</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">p</span>.<span style="color:#a6e22e">autoFocus</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#f92672">!</span><span style="color:#a6e22e">hasVisibleFocus</span>(<span style="color:#a6e22e">el</span>)) <span style="color:#a6e22e">focusFirst</span>(<span style="color:#a6e22e">el</span>)   <span style="color:#75715e">// 포커스가 그 창의 보이는 곳에 없으면 옮긴다
+</span></span></span><span style="display:flex;"><span>  }
+</span></span><span style="display:flex;"><span>}
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// 글자 조합. 브라우저가 쥐고 있는 값을 읽어서 Enter와 함께 넘긴다
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">input</span>.<span style="color:#a6e22e">addEventListener</span>(<span style="color:#e6db74">&#39;keydown&#39;</span>, <span style="color:#a6e22e">e</span> <span style="color:#f92672">=&gt;</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">e</span>.<span style="color:#a6e22e">key</span> <span style="color:#f92672">!==</span> <span style="color:#e6db74">&#39;Enter&#39;</span>) <span style="color:#66d9ef">return</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">composing</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">e</span>.<span style="color:#a6e22e">isComposing</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">e</span>.<span style="color:#a6e22e">keyCode</span> <span style="color:#f92672">===</span> <span style="color:#ae81ff">229</span>   <span style="color:#75715e">// Safari는 이벤트 순서가 달라 둘 다 본다
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> { <span style="color:#a6e22e">next</span>, <span style="color:#a6e22e">send</span> } <span style="color:#f92672">=</span> <span style="color:#a6e22e">onEnter</span>(<span style="color:#a6e22e">text</span>, <span style="color:#a6e22e">composing</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">text</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">next</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">send</span>) <span style="color:#a6e22e">api</span>.<span style="color:#a6e22e">send</span>(<span style="color:#a6e22e">send</span>)
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// 요청. 응답에 어느 요청의 것인지 붙여서 돌려준다
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">async</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">load</span>(<span style="color:#a6e22e">id</span>: <span style="color:#66d9ef">string</span>) {
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">update</span>(<span style="color:#a6e22e">s</span> <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">select</span>(<span style="color:#a6e22e">s</span>, <span style="color:#a6e22e">id</span>))
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">try</span> {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">data</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">api</span>.<span style="color:#66d9ef">get</span>(<span style="color:#a6e22e">id</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">update</span>(<span style="color:#a6e22e">s</span> <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">onResponse</span>(<span style="color:#a6e22e">s</span>, { <span style="color:#a6e22e">id</span>, <span style="color:#a6e22e">data</span> }))
+</span></span><span style="display:flex;"><span>  } <span style="color:#66d9ef">catch</span> {
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">update</span>(<span style="color:#a6e22e">s</span> <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">onFailure</span>(<span style="color:#a6e22e">s</span>, <span style="color:#a6e22e">id</span>))
+</span></span><span style="display:flex;"><span>  }
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>보다시피 짧고 잘 안 바뀌는 코드고, 실제로는 프레임워크가 이 부분을 대신해 준다.</p>
+<h2 id="알면서도-못-한다">알면서도 못 한다</h2>
+<p>방법은 알고 있다. 대부분 알고 있는 내용일 것이다. 하지만 기능이 추가될 때마다 버그는 계속 생기고 새 프로젝트에서도 같은 버그를 보고 또 고치고 또 고친다.</p>
+<p>일단 양이 많다. 호출 세 개가 각각 대기, 성공, 실패일 수 있으면 조합이 27개고, 도착 순서까지 따지면 더 늘어난다. 상태 타입을 나열하고, 전이 함수를 적고, 경우마다 테스트를 써야 한다. 플래그 하나 추가하면 5분인 일이 한나절이 된다. 그렇게 해서 얻는 건 몇 달 뒤에 버그가 안 나는 것인데, 안 난 버그는 눈에 안 보인다.</p>
+<p>프레임워크도 그쪽으로 안 끌어 준다. 컴포넌트 안에 상태를 하나 더 두는 게 제일 짧은 코드라서, 상태를 한곳에 모으려면 짧고 깔끔한 코드를 무시하고 이상하고 복잡한 코드를 만들어야 한다.</p>
+<p>화면이 처음부터 다 정해져 있지도 않다. 기획과 디자인이 바뀌는 동안에는 상태를 나열해 봐야 다음 주에 다시 쓰고, 타입도 테스트도 같이 고쳐야 한다. 그래서 일단 돌아가게 만들어 두는데, 그러고 나면 당연하게도 고칠 시간이 없다.</p>
+<p>필요도 늦게 느낀다. 창 하나, 호출 하나일 때는 플래그로 충분하고, 네 번째 창이 생기고 오픈 직전에 창 두 개 더하자고 하는 요청을 받는 날에야 문제가 된다. 그때는 이미 플래그가 열 개쯤 붙은 컴포넌트가 스무 개쯤은 있다. 그걸 눈으로 확인하면 당연히 틀리고, 에이전트한테 맡기면 엉뚱한 컴포넌트를 고쳐서 땜질한 다음 플래그를 서른 개로 늘려놓는다.</p>
+<h2 id="지금은-할-수-있다">지금은 할 수 있다</h2>
+<p>양이 많은 건 이제 문제가 아니다. AI 에이전트가 다 해 준다. 상태를 나열하는 것도, 전이 함수도, 경우별 테스트도 찍어내는 부담이 없다. 화면이 바뀌어서 다시 써야 할 때도, 플래그 열 개를 뒤늦게 상태 하나로 옮길 때도 그렇다. 그렇게 제대로 상태를 잡아두고 순수 함수로 처리하게 하면 AI 에이전트에게 일을 시킬 때도 효율적이 된다. 플래그 범벅인 코드에서는 AI가 고친 게 맞는지 알려면 다시 화면을 띄워서 눈으로 봐야 하는데, 순수 함수는 유닛 테스트로 맞는지 바로 돌려 보면 된다.</p>
+<p>눈으로 확인하는 일이 없어지지는 않는다. 하지만 이제 그 일도 줄일 수 있다. 화면이 상태의 함수이니 특정 상태 하나를 넣어 그 화면만 띄울 수 있다. Storybook, 카탈로그, 뭐라고 부르든 좋다. 심미안이 있는 사람 또는 있다고 주장하는 사람 누구든지 원하는 단계의 원하는 화면을 바로 볼 수 있다. 앞 단계를 클릭해서 거기까지 갈 필요가 없다. <a href="https://ezaurum.com/pure-ui-examples/">예시</a>에도 상황마다 하나씩 있어서, &ldquo;올리는 중 62%, 위에 단축키 안내&rdquo; 같은 상태를 고르면 그 화면이 바로 뜬다. 값을 바꿔 가며 만져 볼 수도 있고, 그 부분의 코드만 따로 고칠 때도 쓴다. 복잡한 네트워크 응답을 재현하기 위해 테스트 서버에 붙고 API를 호출할 필요도 없다.</p>
+<h2 id="결국은-제대로-하자는-이야기">결국은 제대로 하자는 이야기</h2>
+<ol>
+<li>순수 함수로 짜서 UI도 테스트 대상으로 만든다.</li>
+<li>카탈로그를 만들어서 누구든지 원하는 단계의 원하는 화면을 바로 볼 수 있게 한다.</li>
+<li>AI가 쓴 코드가 맞는지 바로 돌려 볼 수 있게 한다.</li>
+</ol>
+<p>새로운 이야기는 없다. 은총알이 없는 것처럼. 하지만 어쨌든 좀 더 쉽게 더 괜찮은 걸 만들어낼 수는 있게 되었다. 해 볼 만한 일이다.</p>
+</div>
+
+<footer class="post-footer">
+    
+    
+    <div class="post-terms"><span>태그</span>
+        <ul class="chips"><li><a href="/tags/%EA%B0%9C%EB%B0%9C/">개발</a></li><li><a href="/tags/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D/">프로그래밍</a></li><li><a href="/tags/UI/">UI</a></li><li><a href="/tags/%ED%85%8C%EC%8A%A4%ED%8A%B8/">테스트</a></li><li><a href="/tags/Pure-UI/">Pure UI</a></li><li><a href="/tags/AI/">AI</a></li></ul>
+    </div>
+    
+
+    
+    
+
+    
+    
+    
+    
+    <nav class="post-nav" aria-label="이전/다음 글">
+        <a class="prev" href="/2024/01/Arch-linux-i3-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%8C%ED%81%AC-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%84%A4%EC%A0%95/"><small>← 이전 글</small>Arch linux i3 환경에서 워크 스페이스 설정</a>
+        
+    </nav>
+    
+    
+</footer>
+</article>
+
+
+<div class="adsense">
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3471055249244195"
+     data-ad-slot="7282877318"
+     data-ad-format="auto"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">© Ezaurum 2001-2026</div>
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>
