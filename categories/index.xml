@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Wed, 15 May 2024 16:45:16 +0900</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>정리</title>
+				<link>https://ezaurum.com/categories/%EC%A0%95%EB%A6%AC/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/categories/%EC%A0%95%EB%A6%AC/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>회고</title>
 				<link>https://ezaurum.com/categories/%ED%9A%8C%EA%B3%A0/</link>
@@ -34,13 +41,6 @@
 				<link>https://ezaurum.com/categories/%EB%A0%88%EC%8B%9C%ED%94%BC/</link>
 				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
 				<guid>https://ezaurum.com/categories/%EB%A0%88%EC%8B%9C%ED%94%BC/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>정리</title>
-				<link>https://ezaurum.com/categories/%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
-				<guid>https://ezaurum.com/categories/%EC%A0%95%EB%A6%AC/</guid>
 				<description></description>
 			</item>
 			<item>
