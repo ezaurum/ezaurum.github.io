@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Fri, 25 Dec 2026 23:41:59 +0900</lastBuildDate>
+			<lastBuildDate>Sat, 26 Dec 2026 00:14:23 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>완전히 대체되기 전에 할 일</title>
+				<link>https://ezaurum.com/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/</link>
+				<pubDate>Sat, 26 Dec 2026 00:14:23 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/</guid>
+				<description>&lt;p&gt;개발은 원하는 상태로 만드는 일이다.&lt;/p&gt;&#xA;&lt;p&gt;기획이니 요구사항 분석이니 하는 건 그 상태가 뭔지 구하려고 하는 거고, 만들려다 보니 여러 개발 방법론이 나왔고, 만든 게 원하는 상태와 맞는지 검증해야 하니 테스트가 있고, 만든 상태를 유지하려고 CI/CD 같은 게 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;상태를 만드는 거니까 정답지가 있다. 그래서 이건 AI가 더 잘할 수밖에 없다. 그 상태가 뭔지 구하는 건 결국 사람한테 남는다지만, 어차피 지금 대부분 개발자도 자기가 그 상태를 정의하던 건 아니었다.&lt;/p&gt;&#xA;&lt;p&gt;그러면 개발자 자리는 완벽히 대체된다는 것이 이론상 맞겠다. 개발자가 AI에게 대체된 다음에 뭘 할지는 &lt;a href=&#34;https://namu.wiki/w/%EB%8C%80%EC%88%98%EB%A9%B4%20%EC%9D%B4%EB%A1%A0&#34;&gt;대수면 이론&lt;/a&gt;대로 한숨 자고 생각할 일이다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>다시 글을 좀 써봐야겠다</title>
 				<link>https://ezaurum.com/2026/12/%EB%8B%A4%EC%8B%9C-%EA%B8%80%EC%9D%84-%EC%A2%80-%EC%8D%A8%EB%B4%90%EC%95%BC%EA%B2%A0%EB%8B%A4/</link>

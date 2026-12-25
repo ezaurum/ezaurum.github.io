@@ -12,14 +12,28 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 26 Dec 2026 00:14:23 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>AI</title>
 				<link>https://ezaurum.com/tags/AI/</link>
-				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<pubDate>Sat, 26 Dec 2026 00:14:23 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/AI/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>개발</title>
+				<link>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</link>
+				<pubDate>Sat, 26 Dec 2026 00:14:23 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>은총알</title>
+				<link>https://ezaurum.com/tags/%EC%9D%80%EC%B4%9D%EC%95%8C/</link>
+				<pubDate>Sat, 26 Dec 2026 00:14:23 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%80%EC%B4%9D%EC%95%8C/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -34,13 +48,6 @@
 				<link>https://ezaurum.com/tags/UI/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/UI/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>개발</title>
-				<link>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</link>
-				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</guid>
 				<description></description>
 			</item>
 			<item>
