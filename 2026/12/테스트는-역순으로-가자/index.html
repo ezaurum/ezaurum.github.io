@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="naver-site-verification" content="899a2d1b67ecf9530c497acc88185e0eaf9f52d3" />
+    
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2CGK6CJGRS"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2CGK6CJGRS');
+</script>
+
+
+    <title>테스트는 역순으로 가자 - Ezaurum&#39;s Blog</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    </head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-title" href="/">Ezaurum&#39;s Blog</a>
+        
+<nav class="site-nav" aria-label="사이트 메뉴">
+    
+        
+        <a href="/post/" aria-current="page">글</a>
+        
+    
+        
+        <a href="/reading/">독서</a>
+        
+    
+        
+        <a href="/recipe/">레시피</a>
+        
+    
+        
+        <a href="/bug/">버그일기</a>
+        
+    
+        
+        <a href="/retrospective/">회고</a>
+        
+    
+    
+        
+        
+        <a href="/series/">시리즈</a>
+        
+    
+        
+        
+        <a href="/categories/">카테고리</a>
+        
+    
+        
+        
+        <a href="/tags/">태그</a>
+        
+    
+    
+        <a href="/about/">About</a>
+    
+        <a href="/tools/">사용하는 툴</a>
+    
+        <a href="/pragmatic-programmer/">실용주의 프로그래머</a>
+    
+</nav>
+
+    </div>
+</header>
+
+
+<main class="wrap">
+
+<article class="post">
+<header class="post-header">
+    <h1 class="page-title">테스트는 역순으로 가자</h1>
+    <div class="post-meta">
+        <time datetime="2026-12-26">2026년 12월 26일</time>
+        <a href="/post/">글</a>
+        
+    </div>
+</header>
+
+<div class="post-body"><p><a href="/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/">앞 글</a>에서 퇴근을 빨리 하게 해 줄 방법, AI가 배포한 물건이 문제를 일으키지 않을지 불안해하지 않아도 될 만한 방법을 찾아보자고 했다.</p>
+<h2 id="테스트-만들-시간은-조상님이">테스트 만들 시간은 조상님이</h2>
+<p>테스트는 많은 종류가 있고, 예전부터 있었다. <a href="https://www.sqlite.org/testing.html">SQLite</a>는 테스트 코드가 본 코드의 590배라고 한다.</p>
+<p>그걸 못 하는 이유는 결국 사람이 일일이 다 만들 수가 없어서다. TDD니 BDD니가 안 된 이유가 뭐겠나. 테스트를 먼저 만들라고? 테스트 만들 시간을 일정에 넣어서 성공한 사람이 있나? E2E 테스트는 조상님이 만들어 주시나?</p>
+<p>그럼 혼자 하는 개발자나, 사람이 적은 데서 일하는 개발자는? 구현에 바빠서 열심히 일만 하다가 현장에서 터지는 거다. 간신히 맞추기만 했으니까. 괜히 데모날 터지는게 국룰이라는 말이 나오는 게 아니다.</p>
+<p>그런데 이제 AI가 테스트를 만들어 준다. 그러면 안 할 이유가 없겠지?</p>
+<h2 id="테스트-xunit-하면-되지">테스트? xUnit 하면 되지?</h2>
+<p>하지만 유닛 테스트만 한다고 하면 당연히 문제가 생긴다. 일단 구조를 테스트하기 쉬운 구조로 만들어야 하는데, 뭐 그거 하려다 구조를 갈아 엎어야 할 수도 있고, 해 보면 테스트 데이터와 실데이터가 달라서도 문제가 생긴다.</p>
+<p><a href="/2026/12/Pure-UI%EB%A1%9C-%EC%A7%9C%EB%A9%B4-UI%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4/">Pure UI 글</a>에서 화면을 상태의 함수로 짜면 UI 버그 대부분을 유닛 테스트로 잡을 수 있다고 썼는데, 그렇게 짜 놔도 거기서 확신할 수 있는 건 화면상 문제가 없다는 거지 진짜 API 호출이 성공한다는 건 아니니까. 버튼을 눌렀을 때 그 함수가 실제로 불리는지, 포커스가 진짜 맨 위 창으로 가는지, 급하게 추가된 크롬 기능과 이전 기능이 충돌나지는 않는지, 갑자기 사파리가 정책을 바꿔서 서드파티 쿠키가 생성되지 않는지, 여러 화면을 거치는 흐름이 끝까지 이어지는지는 결국 브라우저에서 직접 눌러 봐야 안다.</p>
+<h2 id="역순으로-가자">역순으로 가자</h2>
+<p>그러니 아예 역순으로 가자. 유닛 테스트부터 쌓아 올리는 게 아니라, 사람이 하듯이 브라우저를 직접 눌러 보는 E2E 테스트부터 한다. 나는 둘 다 동시에 했는데, 하나만 하라면 지금은 E2E다.</p>
+<p>전에는 E2E가 제일 힘들었다. 좋다는 건 알고 있었지만 할 게 너무 많았다. 시나리오를 전부 손으로 찍어내야 하고, 코드가 지나치게 많아지는 데다 대부분 노가다라서, 쓰는 것도 유지하는 것도 감당이 안 됐다. 거기다 중간에 기획이 바뀌면?</p>
+<p>이제는 E2E가 제일 쉽다. 토큰만 있다면 그냥 시키는 거다. 만드는 게 나만 아니면 되니까.</p>
+<p>E2E는 가끔 이유 없이 실패하고, 실패해도 어디가 문제인지 바로 알 수 없다고들 한다. 유닛 테스트는 실패 안 하나? 그 전에는 모든 버그 이유를 뭐 다 아나? 어차피 이제 AI가 만드는 코드는 쳐다보지도 않을 거면서.</p>
+<p>코드를 안 볼 거면 되는지라도 봐야 한다. 현장에서 터지기 전에 먼저 터져 주면 된다.</p>
+<p>E2E 테스트가 제대로 된 건지는 어떻게 아느냐고? 그것도 에이전트를 시키거나, 아니면 동영상 찍으라고 하면 된다.</p>
+<p><a href="https://grok.com/guides/bot/grok-bot-for-engineering">그록봇 팀 글</a>을 보면 거기도 에이전트한테 화면을 캡처해 오라고 하고, 시킨 대로 바뀌었는지 봇이 그걸 보고 확인해서 아니면 돌려보낸다. 같은 팀의 로렌 탄은 <a href="https://www.youtube.com/watch?v=O_zcc6Xl12g&amp;t=579s">발표</a>에서 코드 리뷰가 이제 동영상이나 스크린샷 같은 검증 결과물을 보는 일로 줄었다고 했다.</p>
+<h2 id="천-개를-다-봐야-하나">천 개를 다 봐야 하나</h2>
+<p>테스트 스펙 파일 천 개는 못 봐도 5초짜리 동영상 천 개는 볼 수 있다. 수학적으로는 천 개 다 안 봐도 된다.</p>
+<p>테스트 천 개 중에 5%, 그러니까 50개가 잘못됐다고 하자. 무작위로 60개를 골라 보면 그중 하나라도 걸릴 확률이 이렇다.</p>
+<pre tabindex="0"><code>1 - 0.95^60 ≈ 0.954
+</code></pre><p>60개를 봤는데 멀쩡하면, 잘못된 게 5%까지는 안 된다고 95%쯤 믿어도 된다는 얘기다. 5초짜리 60개면 5분이다. 1%까지 확인하고 싶으면 300개, 25분이면 된다. 공장에서도 물건 다 안 뜯어보고 몇 개만 골라서 검사한다.</p>
+<p>뭘 눌러 봐야 할지는 사람이 QC 하던 방식을 그대로 옮기면 된다.</p>
+<h2 id="사람이-하는-대로">사람이 하는 대로</h2>
+<p>기능 목록을 만들고, 기능마다 뭘 확인할지 항목을 적고, 항목대로 하나씩 눌러 보고, 안 되는 게 있으면 이슈로 올리고, 결과를 모아서 보고한다.</p>
+<p>이걸 순서도 안 바꾸고 그대로 AI한테 시켰다. 다음 순서로 진행된다.</p>
+<ol>
+<li>기능 목록을 만들고, 그걸 QC 항목으로 바꾸고, 거기서 E2E 시나리오를 뽑았다. 여기까지 전부 AI가 했다.</li>
+<li>눌러 보는 건 시나리오마다 Playwright로 E2E 테스트를 붙여서 한다. 테스트 코드도 AI가 썼다.</li>
+<li>버그가 나오면 이슈가 자동으로 등록된다.</li>
+<li>결과는 따로 DB에 올리고, 자체 구현한 대시보드에서 본다. 성공이든 실패든 돌린 화면은 전부 동영상으로 저장한다.</li>
+</ol>
+<p>시나리오가 처음에 850개 정도 나왔고, 한 번 다 도는 데 한 시간 반쯤 걸렸다. 지금은 1200개로 늘었고 시간은 두 시간 정도.</p>
+<p>전체는 밤에 돌린다. 3D 화면이 WebGL이라 그래픽카드가 없으면 너무 느려서, Playwright도 그래픽카드가 있는 PC에서 돌려야 한다. 그래서 남는 PC 하나 챙겨다가 자정 넘어서 돌리고 있다. 바뀐 데만 골라 돌리면 좋겠지만, 어디가 깨질지 몰라서 돌리는 거니 그냥 다 돌린다.</p>
+<h2 id="옮겨-보니">옮겨 보니</h2>
+<p>매일 쓰고 있다. 이제 AI가 배포해도 안 불안하다.</p>
+<p>20번쯤 연속으로 열었다 닫으면 나는 WebGL context 상한 에러를 이걸로 잡았다. 크롬은 16개까지만 된다. &ldquo;재현이 잘 안 되지만 쓰다보면 난다.&rdquo; 라는 말을 듣고 그냥 쓰다보면 나는 상황을 만들어봤다. 내가 QC를 했으면 20번씩 열었다 닫아 보지는 않았을 거다. 5-6번 해 본 다음 &ldquo;제 컴퓨터에서는 이상 없는데요.&rdquo; 했겠지. 16번을 넘겨야 나는 거니까.</p>
+<p>기본적으로 정성적으로 판단되는 <strong>버벅거림</strong>, <strong>프리징</strong> 같은 것도 E2E로 잡는데, 그건 다음 글에서 쓴다.</p>
+</div>
+
+<footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
+    
+    <div class="post-terms"><span>태그</span>
+        <ul class="chips"><li><a href="/tags/%EA%B0%9C%EB%B0%9C/">개발</a></li><li><a href="/tags/AI/">AI</a></li><li><a href="/tags/%ED%85%8C%EC%8A%A4%ED%8A%B8/">테스트</a></li><li><a href="/tags/e2e/">e2e</a></li><li><a href="/tags/Playwright/">Playwright</a></li><li><a href="/tags/%EC%9D%80%EC%B4%9D%EC%95%8C/">은총알</a></li><li><a href="/tags/%EB%B0%A9%EB%B2%95%EB%A1%A0/">방법론</a></li></ul>
+    </div>
+    
+
+    
+    
+    <section class="series-box">
+        <h2>시리즈 · <a href="/series/AI-%EC%8B%9C%EB%8C%80-%EB%8A%99%EC%9D%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8A%94-%EC%9D%80%EC%B4%9D%EC%95%8C%EC%9D%98-%EA%BF%88%EC%9D%84-%EA%BE%B8%EB%8A%94%EA%B0%80/">AI 시대, 늙은 개발자는 은총알의 꿈을 꾸는가</a></h2>
+        <ol>
+        
+            <li><a href="/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/">완전히 대체되기 전에 할 일</a></li>
+        
+            <li aria-current="page"><span>테스트는 역순으로 가자</span></li>
+            
+        
+        </ol>
+    </section>
+    
+
+    
+    
+    
+    
+    <nav class="post-nav" aria-label="이전/다음 글">
+        <a class="prev" href="/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/"><small>← 이전 글</small>완전히 대체되기 전에 할 일</a>
+        
+    </nav>
+    
+    
+</footer>
+</article>
+
+
+<div class="adsense">
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3471055249244195"
+     data-ad-slot="7282877318"
+     data-ad-format="auto"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">© Ezaurum 2001-2026</div>
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>

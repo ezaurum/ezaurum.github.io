@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Playwright on Ezaurum&#39;s Blog</title>
+		<link>https://ezaurum.com/tags/Playwright/</link>
+		<description>Recent content in Playwright on Ezaurum&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>ko-kr</language>
+		
+		
+		
+			<copyright>© Ezaurum 2001-</copyright>
+		
+		
+			<lastBuildDate>Sat, 26 Dec 2026 00:49:12 +0900</lastBuildDate>
+		
+			<atom:link href="https://ezaurum.com/tags/Playwright/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>테스트는 역순으로 가자</title>
+				<link>https://ezaurum.com/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/</link>
+				<pubDate>Sat, 26 Dec 2026 00:49:12 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/&#34;&gt;앞 글&lt;/a&gt;에서 퇴근을 빨리 하게 해 줄 방법, AI가 배포한 물건이 문제를 일으키지 않을지 불안해하지 않아도 될 만한 방법을 찾아보자고 했다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;테스트-만들-시간은-조상님이&#34;&gt;테스트 만들 시간은 조상님이&lt;/h2&gt;&#xA;&lt;p&gt;테스트는 많은 종류가 있고, 예전부터 있었다. &lt;a href=&#34;https://www.sqlite.org/testing.html&#34;&gt;SQLite&lt;/a&gt;는 테스트 코드가 본 코드의 590배라고 한다.&lt;/p&gt;&#xA;&lt;p&gt;그걸 못 하는 이유는 결국 사람이 일일이 다 만들 수가 없어서다. TDD니 BDD니가 안 된 이유가 뭐겠나. 테스트를 먼저 만들라고? 테스트 만들 시간을 일정에 넣어서 성공한 사람이 있나? E2E 테스트는 조상님이 만들어 주시나?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
