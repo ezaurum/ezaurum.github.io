@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 25 Dec 2026 23:41:59 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>다시 글을 좀 써봐야겠다.</title>
+				<link>https://ezaurum.com/2026/12/%EB%8B%A4%EC%8B%9C-%EA%B8%80%EC%9D%84-%EC%A2%80-%EC%8D%A8%EB%B4%90%EC%95%BC%EA%B2%A0%EB%8B%A4./</link>
+				<pubDate>Fri, 25 Dec 2026 23:41:59 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/%EB%8B%A4%EC%8B%9C-%EA%B8%80%EC%9D%84-%EC%A2%80-%EC%8D%A8%EB%B4%90%EC%95%BC%EA%B2%A0%EB%8B%A4./</guid>
+				<description>&lt;p&gt;그동안 바쁘기도 바빴고, 내 부족한 능력으로 글을 쓴다는 것이 큰 의미가 없다는 생각이 들어서 한 동안 글을 쓰지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;하지만 AI로 포스팅을 만들어내보면서 생각이 바뀌었다.&lt;/p&gt;&#xA;&lt;p&gt;첫 번째는 내가 기술 포스팅을 할 때 제일 시간이 많이 들어가는 부분이 적절한 예시였는데, 이게 순식간에 끝나니 부담이 많이 줄었다.&lt;br&gt;&#xA;그래서 긴 글을 쓰는 것도 출퇴근길에 지하철에서라도 논리 구조를 생각해 보고 짧게 AI에게 초안과 메모, 자료조사를 시키면 점심에는 그걸 다듬을 수 있고, 저녁에는 포스팅을 올릴 수 있겠다 싶었다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Pure UI로 짜면 UI도 테스트할 수 있다</title>
 				<link>https://ezaurum.com/2026/12/Pure-UI%EB%A1%9C-%EC%A7%9C%EB%A9%B4-UI%EB%8F%84-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8B%A4/</link>

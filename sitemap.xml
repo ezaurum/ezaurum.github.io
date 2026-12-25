@@ -2,16 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://ezaurum.com/tags/AI/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://ezaurum.com/categories/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T23:41:59+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T23:41:59+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/post/</loc>
+    <lastmod>2026-12-25T23:41:59+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/2026/12/%EB%8B%A4%EC%8B%9C-%EA%B8%80%EC%9D%84-%EC%A2%80-%EC%8D%A8%EB%B4%90%EC%95%BC%EA%B2%A0%EB%8B%A4./</loc>
+    <lastmod>2026-12-25T23:41:59+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/categories/%EC%9D%BC%EC%83%81/</loc>
+    <lastmod>2026-12-25T23:41:59+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/AI/</loc>
     <lastmod>2026-12-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/Pure-UI/</loc>
@@ -93,9 +99,6 @@
     <lastmod>2024-01-02T13:17:22+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/%EC%83%88%ED%95%B4%EB%AA%A9%ED%91%9C/</loc>
-    <lastmod>2024-01-02T13:17:22+09:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/categories/%EC%9D%BC%EC%83%81/</loc>
     <lastmod>2024-01-02T13:17:22+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/retrospective/2023-full-year/</loc>
