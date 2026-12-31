@@ -18,7 +18,7 @@
 
     <title>Vue 프로젝트에서 import에서 @가 인식되지 않는 경우 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="Settings-&gt;Javascript-&gt;Webpack 에서 node_modules/@vue/cli-service/webpack.config.js 를 설정해 주면 된다. 참고">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/">
     <meta property="og:url" content="https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/">
@@ -26,9 +26,18 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Vue 프로젝트에서 import에서 @가 인식되지 않는 경우">
-    
+    <meta property="og:description" content="Settings-&gt;Javascript-&gt;Webpack 에서 node_modules/@vue/cli-service/webpack.config.js 를 설정해 주면 된다. 참고">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2019-02-04T21:13:18&#43;09:00">
+    <meta property="article:modified_time" content="2019-02-04T21:13:18&#43;09:00">
+    <meta property="article:tag" content="vue">
+    <meta property="article:tag" content="alias">
+    <meta property="article:tag" content="intelliJ">
+    <meta property="article:tag" content="import">
+    <meta property="article:tag" content="@">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2019-02-04T21:13:18+09:00","datePublished":"2019-02-04T21:13:18+09:00","description":"Settings-\u003eJavascript-\u003eWebpack 에서 node_modules/@vue/cli-service/webpack.config.js 를 설정해 주면 된다. 참고","headline":"Vue 프로젝트에서 import에서 @가 인식되지 않는 경우","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["vue","alias","intelliJ","import","@"],"mainEntityOfPage":"https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/","url":"https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/","name":"Vue 프로젝트에서 import에서 @가 인식되지 않는 경우","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +70,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -112,6 +119,10 @@
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/vue/">vue</a></li><li><a href="/tags/alias/">alias</a></li><li><a href="/tags/intelliJ/">intelliJ</a></li><li><a href="/tags/import/">import</a></li><li><a href="/tags/@/">@</a></li></ul>
@@ -126,7 +137,7 @@
     
     
     <nav class="post-nav" aria-label="이전/다음 글">
-        <a class="prev" href="/2019/01/2019%EB%85%84-%EB%AA%A9%ED%91%9C/"><small>← 이전 글</small>2019년 목표</a>
+        <a class="prev" href="/2018/08/%EC%97%AC%EB%9F%AC-Github-%EA%B3%84%EC%A0%95-SSH%EB%A1%9C-%EC%A0%91%EA%B7%BC/"><small>← 이전 글</small>여러 Github 계정 SSH로 접근</a>
         <a class="next" href="/2019/09/%ED%99%8D%EC%BD%A9-%EC%97%AC%ED%96%89/"><small>다음 글 →</small>홍콩 여행</a>
     </nav>
     

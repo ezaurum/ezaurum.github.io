@@ -18,7 +18,7 @@
 
     <title>다른 프레임으로 폼 값 전송 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="자바스크립트 이용 window.open(&#34;title&#34;, &#34;frameName&#34;, &#34;width=600, height=400, scrollbars=yes&#34;); document.form1.action = &#34;action.php&#34;; document.form1.target = …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/">
     <meta property="og:url" content="https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/">
@@ -26,9 +26,18 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="다른 프레임으로 폼 값 전송">
-    
+    <meta property="og:description" content="자바스크립트 이용 window.open(&#34;title&#34;, &#34;frameName&#34;, &#34;width=600, height=400, scrollbars=yes&#34;); document.form1.action = &#34;action.php&#34;; document.form1.target = …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2009-09-19T00:00:00Z">
+    <meta property="article:modified_time" content="2009-09-19T00:00:00Z">
+    <meta property="article:tag" content="form">
+    <meta property="article:tag" content="해결법">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="javascript">
+    <meta property="article:tag" content="web">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-09-19T00:00:00Z","datePublished":"2009-09-19T00:00:00Z","description":"자바스크립트 이용 window.open(\"title\", \"frameName\", \"width=600, height=400, scrollbars=yes\"); document.form1.action = \"action.php\"; document.form1.target = …","headline":"다른 프레임으로 폼 값 전송","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["form","해결법","일상","javascript","web"],"mainEntityOfPage":"https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/","url":"https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/","name":"다른 프레임으로 폼 값 전송","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +70,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -116,6 +123,10 @@ document.form1.submit();</code></pre>
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EB%A0%88%EC%8B%9C%ED%94%BC/">레시피</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/form/">form</a></li><li><a href="/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/">해결법</a></li><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/javascript/">javascript</a></li><li><a href="/tags/web/">web</a></li></ul>
@@ -130,8 +141,8 @@ document.form1.submit();</code></pre>
     
     
     <nav class="post-nav" aria-label="이전/다음 글">
-        <a class="prev" href="/2009/09/%EC%A0%84%EC%97%90-%EC%95%8C%EB%B0%94%EB%A1%9C-%EB%A7%8C%EB%93%A4%EC%97%88%EB%8D%98-%ED%99%88%ED%94%BC%EA%B0%80-%EC%9E%88%EB%8A%94%EB%8D%B0/"><small>← 이전 글</small>전에 알바로 만들었던 홈피가 있는데</a>
-        <a class="next" href="/2009/09/%E6%81%8B%E3%81%AF%E6%88%A6%E4%BA%89ver.-%E3%83%AD%E3%82%B7%E3%82%A2%E4%BA%BA/"><small>다음 글 →</small>「恋は戦争」ver. ロシア人</a>
+        <a class="prev" href="/2009/09/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4%EC%97%90%EC%84%9C-UTF-8%EC%9D%B4-euc-kr%EB%A1%9C-%EB%82%98%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0/"><small>← 이전 글</small>워드프레스에서 UTF-8이 euc-kr로 나오는 경우</a>
+        <a class="next" href="/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/"><small>다음 글 →</small>CSS옆으로 누운 品자형 만들기</a>
     </nav>
     
     

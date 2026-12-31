@@ -113,19 +113,5 @@
 				<guid>https://ezaurum.com/2012/05/Spring-application-context-schema-version-%EC%A7%80%EC%A0%95/</guid>
 				<description>&lt;p&gt;스프링 어플리케이션 콘텍스트 파일 처음에 스키마를 지정해 주는데, 스키마 파일 버전 지정 안 하면 그냥 알아서 가져온다.&lt;br&gt;&#xA;링크 들어가서 파일 직접 받아보니 최신(현재 3.1)과 버전 지정 안 한 파일이 똑같다. 최신버전으로 자동 갱신 되는 듯.&lt;br&gt;&#xA;그러니 모를 때는 귀찮게 검색하지 말고 그냥 적으면 되겠다.&lt;br&gt;&#xA;출처 - &lt;a href=&#34;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&#34;&gt;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
-			<item>
-				<title>성과물 2011년 8월 말</title>
-				<link>https://ezaurum.com/2011/08/%EC%84%B1%EA%B3%BC%EB%AC%BC-2011%EB%85%84-8%EC%9B%94-%EB%A7%90/</link>
-				<pubDate>Sun, 28 Aug 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/08/%EC%84%B1%EA%B3%BC%EB%AC%BC-2011%EB%85%84-8%EC%9B%94-%EB%A7%90/</guid>
-				<description>&lt;p&gt;spring+hibernate로 짠 게시판 2개.&lt;br&gt;&#xA;하나는 TDD적용(100%는 아님), 하나는 미적용.&lt;br&gt;&#xA;기간은 똑같이 2주 걸렸지만, 역시 TDD 적용한 쪽이 상태가 낫다.&lt;br&gt;&#xA;두 번째 건 RESTful하게 @MVC로 해 봤음.&lt;br&gt;&#xA;어느 정도 확장성도 있고&amp;hellip;&lt;br&gt;&#xA;다음번 물건은 좀 더 괜찮은 걸로!&lt;/p&gt;&#xA;&lt;p&gt;아, 추가로 토비의 스프링3 완독 정도가 있겠군.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>성과물 2010년 6월 말</title>
-				<link>https://ezaurum.com/2010/06/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-6%EC%9B%94-%EB%A7%90/</link>
-				<pubDate>Wed, 30 Jun 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/06/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-6%EC%9B%94-%EB%A7%90/</guid>
-				<description>&lt;p&gt;이미 있는 홈페이지에서 팝업으로 폼을 입력받아 그 결과 처리&lt;/p&gt;&#xA;&lt;p&gt;실 소요시간 16시간 정도.&lt;/p&gt;&#xA;&lt;p&gt;간단한 작업 이지만, 프레임워크에 대한 이해가 없어서 꽤 오래 걸렸다.&lt;/p&gt;&#xA;&lt;p&gt;소득 - iBatis, Struts에 대한 이해가 조금 늘었다.&lt;/p&gt;&#xA;&lt;p&gt;역시 프로젝트를 하면서 이해하는 쪽이 빠르다. - 또한 가르쳐줄 사람이 있는 쪽이 훨씬 빠르다.&lt;/p&gt;&#xA;&lt;p&gt;ZPD에 대한 생각을 하게 되었다.&lt;/p&gt;&#xA;&lt;p&gt;그것과 관련해서 인강이 쓸모없지는 않구나 하는 생각을 하였다.  - 그래서 PMP에 대한 구매욕구가 생겼다.&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>

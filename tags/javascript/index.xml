@@ -51,20 +51,6 @@
 				<description>&lt;p&gt;input.value = textarea.innerHTML;&lt;br&gt;&#xA;이라는 구문이 실행될 때, innerHTML안에 tag가 있으면 &amp;gt;가  &amp;amp;gt;로, &amp;lt;가 &amp;amp;lt;로 바뀐다.&lt;br&gt;&#xA;(IE6에서 확인)&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>오늘의 교훈</title>
-				<link>https://ezaurum.com/2010/05/%EC%98%A4%EB%8A%98%EC%9D%98-%EA%B5%90%ED%9B%88/</link>
-				<pubDate>Fri, 14 May 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/05/%EC%98%A4%EB%8A%98%EC%9D%98-%EA%B5%90%ED%9B%88/</guid>
-				<description>&lt;p&gt;잠을 자자&lt;br&gt;&#xA;충분히&lt;br&gt;&#xA;푹&lt;/p&gt;&#xA;&lt;p&gt;오 분만에 해결책이 안 보이면 좀 걷자.&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;.이름만 적어야 하는데 괄호까지 같이 적어서 콜을 해 버렸어&amp;hellip;&lt;br&gt;&#xA;&amp;hellip;그게 왜 안 되는지 세시간을 찾았다&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;. 덕분에 jQuery에 대해 좀 더 알았음.&lt;/p&gt;&#xA;&lt;p&gt;.ready - DOM 객체가 메모리에 만들어졌을 때 - 이미지나 동영상 등은 로드되는 중일 수 있음.&lt;br&gt;&#xA;.load - 페이지가 render된 이후 - 정말 로드가 다 끝났을 때.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>성과물 2010년 4월 말</title>
-				<link>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-4%EC%9B%94-%EB%A7%90/</link>
-				<pubDate>Wed, 05 May 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-4%EC%9B%94-%EB%A7%90/</guid>
-				<description>&lt;p&gt;게시판 위에 올라가는 작은 장식용 소품 제작.&lt;br&gt;&#xA;타이머를 이용, 자동으로 목록에 있는 사진이 다른 것으로 전환된다.&lt;br&gt;&#xA;사진 갯수가 늘거나 줄어도 javascript는 변경이 필요없다.&lt;br&gt;&#xA;마우스를 가져다 대면 멈추고 떼면 다시 돌아가고, 클릭하면 팝업.&lt;br&gt;&#xA;실 제작 시간 - 약 하루.&lt;/p&gt;&#xA;&lt;p&gt;소득&lt;br&gt;&#xA;jQuery라는 것의 유용성을 알게 되다.&lt;br&gt;&#xA;javascript를 좀 더 체계적으로 연습해야겠다는 생각이 들었다.&lt;br&gt;&#xA;flash를 몰라도 된다는 &lt;del datetime=&#34;2010-05-05T10:01:11+00:00&#34;&gt;억지&lt;/del&gt;&lt;ins datetime=&#34;2010-05-05T10:01:11+00:00&#34;&gt;자신감&lt;/ins&gt;이 들었다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>다른 프레임으로 폼 값 전송</title>
 				<link>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</link>
 				<pubDate>Sat, 19 Sep 2009 00:00:00 +0000</pubDate>

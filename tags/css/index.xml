@@ -71,40 +71,5 @@
 				<guid>https://ezaurum.com/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/</guid>
 				<description>&lt;p&gt;옆으로 누운 品자형 만들기&lt;br&gt;&#xA;&lt;img class=&#34;alignnone size-full wp-image-976&#34; title=&#34;옆으로 누운 品자형 레이아웃&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/07/Untitled-11.png&#34; alt=&#34;&#34; width=&#34;296&#34; height=&#34;42&#34; /&gt;&lt;br&gt;&#xA;이런 걸 만들려고 한다.&lt;/p&gt;&#xA;&lt;p&gt;방안 1 -div를 3개만 쓰는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;float:left;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;height:20px;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#first {height:40px;}&lt;/p&gt;&#xA;&lt;p&gt;#second{&lt;br&gt;&#xA;width:140px;&lt;br&gt;&#xA;background:green;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#last{&lt;br&gt;&#xA;width:140px;&lt;/p&gt;&#xA;&lt;p&gt;position:relative;&lt;br&gt;&#xA;left:-140px;&lt;br&gt;&#xA;top:20px;&lt;/p&gt;&#xA;&lt;p&gt;background:yellow;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;/p&gt;&#xA;&lt;div id=&#34;first&#34;&gt;길다란 가변형 문자열&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;second&#34;&gt;고정폭/고정높이&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;last&#34;&gt;고정폭&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&amp;lt;/body&amp;gt;&#xD;&#xA;&amp;lt;/html&amp;gt;&#xD;&#xA;문제점 - 부모 element가 보이는 것보다 좀 더-div#last의 폭이 추가된만큼- 커야 한다.&#xD;&#xA;&lt;p&gt;방안 2 -div를 4개 쓰는 경우, 즉 부모 엘리먼트를 하나 두는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;}&lt;/p&gt;</description>
 			</item>
-			<item>
-				<title>성과물 2010년 5월 말</title>
-				<link>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-5%EC%9B%94-%EB%A7%90/</link>
-				<pubDate>Sun, 30 May 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-5%EC%9B%94-%EB%A7%90/</guid>
-				<description>&lt;p&gt;이미 있는 홈페이지의 예약 화면 변경.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;id를 입력하면 ajax를 이용하여 사용자 이름과 나이를 알아내고-개인정보 유출이겠지만 몰라-나이가 많은 경우, 시력이 안 좋은 사람을 위한 특대크기 폰트 적용.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;이유는 잘 알&lt;br&gt;&#xA;수 없지만 화상 키보드도 구현. jQuery와 css 를 활용. 하지만 이미지로 덕지덕지해서 접근성 나쁨.&lt;/p&gt;&#xA;&lt;p&gt;소요시간은 거의 3주. 대부분은 쓸데없는 디자인 태클.&lt;/p&gt;&#xA;&lt;p&gt;로직에 대한 소요시간 총 사흘 정도. 한글 인코딩&lt;br&gt;&#xA;문제 때문에 하루 잡아먹음.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;소득&#34;&gt;소득&lt;/h3&gt;&#xA;&lt;p&gt;jQuery에 대한 연습이 되었음.&lt;br&gt;&#xA;특히 ajax. xml과 데이터 직렬화에 대한 이해.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>성과물 2010년 4월 초</title>
-				<link>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-4%EC%9B%94-%EC%B4%88/</link>
-				<pubDate>Wed, 05 May 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/05/%EC%84%B1%EA%B3%BC%EB%AC%BC-2010%EB%85%84-4%EC%9B%94-%EC%B4%88/</guid>
-				<description>&lt;p&gt;전시용 홈페이지 제작&lt;br&gt;&#xA;JSP로 막 발랐음.&lt;br&gt;&#xA;실 제작기간 - 한나절. 4-5시간 가량.&lt;br&gt;&#xA;게시판류는 있는 것을 모두 iframe으로 가져다 씀.&lt;br&gt;&#xA;만든 것은 메뉴를 class로 만들어서 추가, 삭제가 용의하게 한 부분 뿐.&lt;br&gt;&#xA;실 작업시간의 대부분은 CSS노가다.&lt;br&gt;&#xA;메인 네비게이션은 다른쪽에서 flash로 만들어 줌.&lt;br&gt;&#xA;디자인도 거기서 해 줬음.&lt;/p&gt;&#xA;&lt;p&gt;소득&lt;br&gt;&#xA;JSP 내부에서 클래스를 생성하면 그 안의 어트리뷰트들은 모두 public이다.&lt;br&gt;&#xA;css도 framework나 그 비슷한 틀 짜는 사이트 등을 활용하는 게 좋겠다.&lt;br&gt;&#xA;struts2를 좀 연습해 뒀으면 더 빨리 했을텐데.&lt;br&gt;&#xA;sql쿼리나 oracle에 대한 이해가 더 필요하다.&lt;br&gt;&#xA;역시 자주하면 손이 좀 빨라진다.&lt;br&gt;&#xA;작업할 때는 전화를 안 받는 게 효율적이다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>CSS의 힘</title>
-				<link>https://ezaurum.com/2009/02/CSS%EC%9D%98-%ED%9E%98/</link>
-				<pubDate>Wed, 11 Feb 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/02/CSS%EC%9D%98-%ED%9E%98/</guid>
-				<description>&lt;p&gt;어디서 찾았는지 기억이 안 나지만, CSS의 위력을 보여주는 gif&lt;br&gt;&#xA;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2009/02/designline-openair.gif&#34; alt=&#34;designline-openair&#34; title=&#34;designline-openair&#34; width=&#34;512&#34; height=&#34;384&#34; class=&#34;alignnone size-full wp-image-516&#34; /&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>이것이 공부다</title>
-				<link>https://ezaurum.com/2009/02/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EA%B3%B5%EB%B6%80%EB%8B%A4/</link>
-				<pubDate>Thu, 05 Feb 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/02/%EC%9D%B4%EA%B2%83%EC%9D%B4-%EA%B3%B5%EB%B6%80%EB%8B%A4/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://designyoutrust.com/2009/01/10/sexy-css-tips/&#34;&gt;Sexy CSS tips&lt;/a&gt;&lt;br&gt;&#xA;주의집중을 매우 효율적으로 이끌어내는 물건&lt;br&gt;&#xA;내용에도 충실하다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>세상엔 좋은 사람들이 참 많다.</title>
-				<link>https://ezaurum.com/2008/03/%EC%84%B8%EC%83%81%EC%97%94-%EC%A2%8B%EC%9D%80-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%B4-%EC%B0%B8-%EB%A7%8E%EB%8B%A4./</link>
-				<pubDate>Fri, 07 Mar 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/03/%EC%84%B8%EC%83%81%EC%97%94-%EC%A2%8B%EC%9D%80-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%B4-%EC%B0%B8-%EB%A7%8E%EB%8B%A4./</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://webdizen.new21.net/blog/entry/무료-웹사이트-템플릿-Free-XHTMLCSS-Templates&#34;&gt;무료 웹사이트 템플릿 사이트를 모아놓은 곳&lt;/a&gt;&lt;br&gt;&#xA;나 같은 디자인盲 에게는 그저 감사할 따름&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>

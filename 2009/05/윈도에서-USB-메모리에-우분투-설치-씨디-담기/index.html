@@ -18,7 +18,7 @@
 
     <title>윈도에서 USB 메모리에 우분투 설치 씨디 담기 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="이 사이트의 내용 참고. 준비물 - 7zip %drive% – drive 문자 format %drive%: /FS:fat32 /V:Ubuntu8 /Q 7z x .iso -x!bin -x!programs -x!isolinuxisolinux.txt -x![BOOT] …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/">
     <meta property="og:url" content="https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/">
@@ -26,9 +26,17 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="윈도에서 USB 메모리에 우분투 설치 씨디 담기">
-    
+    <meta property="og:description" content="이 사이트의 내용 참고. 준비물 - 7zip %drive% – drive 문자 format %drive%: /FS:fat32 /V:Ubuntu8 /Q 7z x .iso -x!bin -x!programs -x!isolinuxisolinux.txt -x![BOOT] …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2009-05-26T00:00:00Z">
+    <meta property="article:modified_time" content="2009-05-26T00:00:00Z">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="linux">
+    <meta property="article:tag" content="Ubuntu">
+    <meta property="article:tag" content="usb">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-05-26T00:00:00Z","datePublished":"2009-05-26T00:00:00Z","description":"이 사이트의 내용 참고. 준비물 - 7zip %drive% – drive 문자 format %drive%: /FS:fat32 /V:Ubuntu8 /Q 7z x .iso -x!bin -x!programs -x!isolinuxisolinux.txt -x![BOOT] …","headline":"윈도에서 USB 메모리에 우분투 설치 씨디 담기","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["일상","linux","Ubuntu","usb"],"mainEntityOfPage":"https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/","url":"https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/","name":"윈도에서 USB 메모리에 우분투 설치 씨디 담기","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +69,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -126,6 +132,10 @@ call %drive%:makeboot.bat</p>
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/linux/">linux</a></li><li><a href="/tags/Ubuntu/">Ubuntu</a></li><li><a href="/tags/usb/">usb</a></li></ul>
@@ -141,7 +151,7 @@ call %drive%:makeboot.bat</p>
     
     <nav class="post-nav" aria-label="이전/다음 글">
         <a class="prev" href="/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/"><small>← 이전 글</small>Lisp로 주문 외기 - 9 -</a>
-        <a class="next" href="/2009/05/%EB%B2%88%EC%97%AD-%ED%95%98%EB%82%98%EB%A5%BC-%EB%81%9D%EB%83%88%EB%8B%A4./"><small>다음 글 →</small>번역 하나를 끝냈다.</a>
+        <a class="next" href="/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-10-%EC%B6%94%EA%B0%80/"><small>다음 글 →</small>Lisp로 주문 외기 - 10 - 추가</a>
     </nav>
     
     

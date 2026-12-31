@@ -37,20 +37,6 @@
 				<description>&lt;ul&gt;&#xD;&#xA;&lt;li&gt;모든 것에 의미있는 히스토리가 있어야 한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;log, history 들은 AOP로 구현해야 한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;필연적으로 데이터가 많아지므로 async&amp;amp;big data를 고려.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;사용하는 객체는 UUID 류의 인덱스가 붙어 있는 게 편하다. 그러잖으면 검색이 계속 일어나야 함. hash든 뭐든 즉시 찾을 수 있게 하자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;JSON-object 변환시, 상황에 따라 내부 object를 다 변환할지 id만 뽑아올지를 생각해보자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;AWS S3에서 파일이 없어도 403이 뜬다. 보안상 당연한가...&lt;/li&gt;&#xD;&#xA;&lt;li&gt;switch 문에 케이스가 줄줄 붙어 있으면 제거해 보자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;요구 사항 명세, 문서와 테스트 케이스가 같으면 좋다. BDD?&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
-				<title>8월 넷째 주 정리</title>
-				<link>https://ezaurum.com/2012/08/8%EC%9B%94-%EB%84%B7%EC%A7%B8-%EC%A3%BC-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Fri, 24 Aug 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/08/8%EC%9B%94-%EB%84%B7%EC%A7%B8-%EC%A3%BC-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;Test case를 만들자. 힘들어도 일단 하나씩 하고 보자.&lt;/li&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;테스트 케이스가 없으면 대규모 수정은 손대지 말 것. 늪이 된다.&amp;lt;/li&amp;gt;&#xD;&#xA;&#xD;&#xA;&amp;lt;li&amp;gt;상대는 바보가 아니다. 내가 뭔가 해서 분위기를 띄워야 한다는 생각을 말자. 편안하게 얘기해야 상대도 편안하다.&amp;lt;/li&amp;gt;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;li&gt;클래스 패키징이 잘 되었는가를 판별할 때, import가 얼마나 쓰이나를 생각할 것.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;위와 같은 이유로, 기능과 변경 이유를 생각해 볼 것.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;어쨌든 생각하고 움직이자.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;</description>
-			</item>
-			<item>
-				<title>성과물 2011년 8월 말</title>
-				<link>https://ezaurum.com/2011/08/%EC%84%B1%EA%B3%BC%EB%AC%BC-2011%EB%85%84-8%EC%9B%94-%EB%A7%90/</link>
-				<pubDate>Sun, 28 Aug 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/08/%EC%84%B1%EA%B3%BC%EB%AC%BC-2011%EB%85%84-8%EC%9B%94-%EB%A7%90/</guid>
-				<description>&lt;p&gt;spring+hibernate로 짠 게시판 2개.&lt;br&gt;&#xA;하나는 TDD적용(100%는 아님), 하나는 미적용.&lt;br&gt;&#xA;기간은 똑같이 2주 걸렸지만, 역시 TDD 적용한 쪽이 상태가 낫다.&lt;br&gt;&#xA;두 번째 건 RESTful하게 @MVC로 해 봤음.&lt;br&gt;&#xA;어느 정도 확장성도 있고&amp;hellip;&lt;br&gt;&#xA;다음번 물건은 좀 더 괜찮은 걸로!&lt;/p&gt;&#xA;&lt;p&gt;아, 추가로 토비의 스프링3 완독 정도가 있겠군.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>지속적인 통합</title>
 				<link>https://ezaurum.com/2011/08/%EC%A7%80%EC%86%8D%EC%A0%81%EC%9D%B8-%ED%86%B5%ED%95%A9/</link>
 				<pubDate>Thu, 25 Aug 2011 00:00:00 +0000</pubDate>

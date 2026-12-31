@@ -18,7 +18,7 @@
 
     <title>Junit 4 시작하기 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="며칠 전에 TDD를 시작 하겠다고 한 바, 시작은 하는데, 기왕 하는 거 깔끔하게 정리도 해 보자는 생각에 포스팅도 하기로 했다. 더 자세한 내용은 이 기사를 참고 또한 이걸 왜 해야 하는지에 대한 것은 여기를 참고 일단 새 프로젝트를 하나 만들어 보자. 당연히 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/">
     <meta property="og:url" content="https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/">
@@ -26,9 +26,20 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Junit 4 시작하기">
-    
+    <meta property="og:description" content="며칠 전에 TDD를 시작 하겠다고 한 바, 시작은 하는데, 기왕 하는 거 깔끔하게 정리도 해 보자는 생각에 포스팅도 하기로 했다. 더 자세한 내용은 이 기사를 참고 또한 이걸 왜 해야 하는지에 대한 것은 여기를 참고 일단 새 프로젝트를 하나 만들어 보자. 당연히 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2010-08-10T00:00:00Z">
+    <meta property="article:modified_time" content="2010-08-10T00:00:00Z">
+    <meta property="article:tag" content="BDD">
+    <meta property="article:tag" content="공부">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="java">
+    <meta property="article:tag" content="jUnit">
+    <meta property="article:tag" content="jUnit4">
+    <meta property="article:tag" content="TDD">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2010-08-10T00:00:00Z","datePublished":"2010-08-10T00:00:00Z","description":"며칠 전에 TDD를 시작 하겠다고 한 바, 시작은 하는데, 기왕 하는 거 깔끔하게 정리도 해 보자는 생각에 포스팅도 하기로 했다. 더 자세한 내용은 이 기사를 참고 또한 이걸 왜 해야 하는지에 대한 것은 여기를 참고 일단 새 프로젝트를 하나 만들어 보자. 당연히 …","headline":"Junit 4 시작하기","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["BDD","공부","일상","java","jUnit","jUnit4","TDD"],"mainEntityOfPage":"https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/","url":"https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/","name":"Junit 4 시작하기","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +72,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -156,6 +165,10 @@
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EA%B3%B5%EB%B6%80/">공부</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/BDD/">BDD</a></li><li><a href="/tags/%EA%B3%B5%EB%B6%80/">공부</a></li><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/java/">java</a></li><li><a href="/tags/jUnit/">jUnit</a></li><li><a href="/tags/jUnit4/">jUnit4</a></li><li><a href="/tags/TDD/">TDD</a></li></ul>
@@ -171,7 +184,7 @@
     
     <nav class="post-nav" aria-label="이전/다음 글">
         <a class="prev" href="/2010/08/jUnit4-annotations/"><small>← 이전 글</small>jUnit4 annotations</a>
-        <a class="next" href="/2010/08/%EC%A0%81%EC%9E%AC%EC%A0%81%EC%86%8C/"><small>다음 글 →</small>적재적소</a>
+        <a class="next" href="/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/"><small>다음 글 →</small>input.value = textarea.innerHTML 의 작동</a>
     </nav>
     
     

@@ -18,7 +18,7 @@
 
     <title>String, StringBuilder, StringBuffer 중 뭘 써야 할까? - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html 값이 변하지 않으면 불변객체 String String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/">
     <meta property="og:url" content="https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/">
@@ -26,9 +26,20 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="String, StringBuilder, StringBuffer 중 뭘 써야 할까?">
-    
+    <meta property="og:description" content="출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html 값이 변하지 않으면 불변객체 String String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2011-12-10T00:00:00Z">
+    <meta property="article:modified_time" content="2011-12-10T00:00:00Z">
+    <meta property="article:tag" content="공부">
+    <meta property="article:tag" content="java">
+    <meta property="article:tag" content="Programming">
+    <meta property="article:tag" content="String">
+    <meta property="article:tag" content="StringBuffer">
+    <meta property="article:tag" content="StringBuilder">
+    <meta property="article:tag" content="synchronization">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2011-12-10T00:00:00Z","datePublished":"2011-12-10T00:00:00Z","description":"출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html 값이 변하지 않으면 불변객체 String String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 …","headline":"String, StringBuilder, StringBuffer 중 뭘 써야 할까?","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["공부","java","Programming","String","StringBuffer","StringBuilder","synchronization"],"mainEntityOfPage":"https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/","url":"https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/","name":"String, StringBuilder, StringBuffer 중 뭘 써야 할까?","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +72,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -126,6 +135,10 @@ StringBuilder랑 synchronization 빼고는 동일
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EA%B3%B5%EB%B6%80/">공부</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/%EA%B3%B5%EB%B6%80/">공부</a></li><li><a href="/tags/java/">java</a></li><li><a href="/tags/Programming/">Programming</a></li><li><a href="/tags/String/">String</a></li><li><a href="/tags/StringBuffer/">StringBuffer</a></li><li><a href="/tags/StringBuilder/">StringBuilder</a></li><li><a href="/tags/synchronization/">synchronization</a></li></ul>
@@ -141,7 +154,7 @@ StringBuilder랑 synchronization 빼고는 동일
     
     <nav class="post-nav" aria-label="이전/다음 글">
         <a class="prev" href="/2011/11/PL-SQL-for-%EB%AC%B8/"><small>← 이전 글</small>PL/SQL for 문</a>
-        <a class="next" href="/2012/03/%EC%9E%90%EC%A3%BC-%ED%8F%AC%EC%8A%A4%ED%8C%85-%ED%95%98%EC%9E%90/"><small>다음 글 →</small>자주 포스팅  하자</a>
+        <a class="next" href="/2012/03/Java-Enum/"><small>다음 글 →</small>Java Enum</a>
     </nav>
     
     

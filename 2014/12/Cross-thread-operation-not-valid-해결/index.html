@@ -18,7 +18,7 @@
 
     <title>Cross-thread operation not valid 해결 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="출처 - 스택오버플로우 private void OnAction(string v) { richTextBox1.AppendText(v &#43; Environment.NewLine); richTextBox1.ScrollToCaret(); } public void …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/">
     <meta property="og:url" content="https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/">
@@ -26,9 +26,19 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Cross-thread operation not valid 해결">
-    
+    <meta property="og:description" content="출처 - 스택오버플로우 private void OnAction(string v) { richTextBox1.AppendText(v &#43; Environment.NewLine); richTextBox1.ScrollToCaret(); } public void …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2014-12-05T00:00:00Z">
+    <meta property="article:modified_time" content="2014-12-05T00:00:00Z">
+    <meta property="article:tag" content="c-sharp">
+    <meta property="article:tag" content="cross-thread">
+    <meta property="article:tag" content="정리">
+    <meta property="article:tag" content="Programming">
+    <meta property="article:tag" content="richbox">
+    <meta property="article:tag" content="windows programming">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2014-12-05T00:00:00Z","datePublished":"2014-12-05T00:00:00Z","description":"출처 - 스택오버플로우 private void OnAction(string v) { richTextBox1.AppendText(v + Environment.NewLine); richTextBox1.ScrollToCaret(); } public void …","headline":"Cross-thread operation not valid 해결","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["c-sharp","cross-thread","정리","Programming","richbox","windows programming"],"mainEntityOfPage":"https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/","url":"https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/","name":"Cross-thread operation not valid 해결","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +71,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -121,6 +129,10 @@ public void AddText(string value)
 </div>
 
 <footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
     
     
     <div class="post-terms"><span>태그</span>

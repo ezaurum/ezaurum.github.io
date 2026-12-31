@@ -18,7 +18,7 @@
 
     <title>Outline의 처리에 있어 4개 브라우저의 차이 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다. IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.) 대각선 없다. FF - 내용이 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/">
     <meta property="og:url" content="https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/">
@@ -26,9 +26,22 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Outline의 처리에 있어 4개 브라우저의 차이">
-    
+    <meta property="og:description" content="Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다. IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.) 대각선 없다. FF - 내용이 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2010-08-16T00:00:00Z">
+    <meta property="article:modified_time" content="2010-08-16T00:00:00Z">
+    <meta property="article:tag" content="chrome">
+    <meta property="article:tag" content="css">
+    <meta property="article:tag" content="FF">
+    <meta property="article:tag" content="ie">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="Opera">
+    <meta property="article:tag" content="outline">
+    <meta property="article:tag" content="rendergin 순서">
+    <meta property="article:tag" content="web">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2010-08-16T00:00:00Z","datePublished":"2010-08-16T00:00:00Z","description":"Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다. IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.) 대각선 없다. FF - 내용이 …","headline":"Outline의 처리에 있어 4개 브라우저의 차이","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["chrome","css","FF","ie","일상","Opera","outline","rendergin 순서","web"],"mainEntityOfPage":"https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/","url":"https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/","name":"Outline의 처리에 있어 4개 브라우저의 차이","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +74,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -141,6 +152,10 @@ margin:5px;<br>
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/chrome/">chrome</a></li><li><a href="/tags/css/">css</a></li><li><a href="/tags/FF/">FF</a></li><li><a href="/tags/ie/">ie</a></li><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/Opera/">Opera</a></li><li><a href="/tags/outline/">outline</a></li><li><a href="/tags/rendergin-%EC%88%9C%EC%84%9C/">rendergin 순서</a></li><li><a href="/tags/web/">web</a></li></ul>
@@ -155,8 +170,8 @@ margin:5px;<br>
     
     
     <nav class="post-nav" aria-label="이전/다음 글">
-        <a class="prev" href="/2010/08/%EC%9C%97%EB%AA%B8-%EC%9D%BC%EC%9C%BC%ED%82%A4%EA%B8%B0-100%EA%B0%9C/"><small>← 이전 글</small>윗몸 일으키기 100개</a>
-        <a class="next" href="/2010/08/%EB%82%B4%EA%B0%80-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%B4%EC%84%9C-%EB%A8%B9%EA%B3%A0-%EC%82%B4-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C/"><small>다음 글 →</small>내가 프로그래밍을 해서 먹고 살 수 있을까</a>
+        <a class="prev" href="/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/"><small>← 이전 글</small>input.value = textarea.innerHTML 의 작동</a>
+        <a class="next" href="/2010/08/css-img-%EC%97%AC%EB%B0%B1/"><small>다음 글 →</small>css img 여백</a>
     </nav>
     
     

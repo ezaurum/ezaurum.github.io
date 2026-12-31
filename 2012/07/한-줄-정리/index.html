@@ -18,7 +18,7 @@
 
     <title>한 줄 정리 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="@OneToOne 에서는 Lazy 페칭이 안 먹음">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/">
     <meta property="og:url" content="https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/">
@@ -26,9 +26,18 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="한 줄 정리">
-    
+    <meta property="og:description" content="@OneToOne 에서는 Lazy 페칭이 안 먹음">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2012-07-01T00:00:00Z">
+    <meta property="article:modified_time" content="2012-07-01T00:00:00Z">
+    <meta property="article:tag" content="hibernate">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="jpa">
+    <meta property="article:tag" content="lazy">
+    <meta property="article:tag" content="orm">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2012-07-01T00:00:00Z","datePublished":"2012-07-01T00:00:00Z","description":"@OneToOne 에서는 Lazy 페칭이 안 먹음","headline":"한 줄 정리","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["hibernate","일상","jpa","lazy","orm"],"mainEntityOfPage":"https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/","url":"https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/","name":"한 줄 정리","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +70,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -111,6 +118,10 @@
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/hibernate/">hibernate</a></li><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/jpa/">jpa</a></li><li><a href="/tags/lazy/">lazy</a></li><li><a href="/tags/orm/">orm</a></li></ul>
@@ -126,7 +137,7 @@
     
     <nav class="post-nav" aria-label="이전/다음 글">
         <a class="prev" href="/2012/07/%ED%95%9C%EC%A4%84-%EC%A0%95%EB%A6%AC/"><small>← 이전 글</small>한줄 정리</a>
-        <a class="next" href="/2012/07/6%EC%9B%94-%EB%A7%88%EC%A7%80%EB%A7%89-%EC%A3%BC-%EC%A0%95%EB%A6%AC/"><small>다음 글 →</small>6월 마지막 주 정리</a>
+        <a class="next" href="/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/"><small>다음 글 →</small>파일 이름에 하이픈을 써야 할까 언더라인을 써야 할까</a>
     </nav>
     
     

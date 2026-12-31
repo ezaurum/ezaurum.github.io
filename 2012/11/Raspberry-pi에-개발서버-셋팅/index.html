@@ -18,7 +18,7 @@
 
     <title>Raspberry pi에 개발서버 셋팅 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다. 동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다. 파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/">
     <meta property="og:url" content="https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/">
@@ -26,9 +26,18 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Raspberry pi에 개발서버 셋팅">
-    
+    <meta property="og:description" content="일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다. 동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다. 파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2012-11-25T00:00:00Z">
+    <meta property="article:modified_time" content="2012-11-25T00:00:00Z">
+    <meta property="article:tag" content="dev">
+    <meta property="article:tag" content="개발">
+    <meta property="article:tag" content="설정">
+    <meta property="article:tag" content="linux">
+    <meta property="article:tag" content="raspberry pi">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2012-11-25T00:00:00Z","datePublished":"2012-11-25T00:00:00Z","description":"일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다. 동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다. 파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시 …","headline":"Raspberry pi에 개발서버 셋팅","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["dev","개발","설정","linux","raspberry pi"],"mainEntityOfPage":"https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/","url":"https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/","name":"Raspberry pi에 개발서버 셋팅","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +70,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -126,6 +133,10 @@ rasp-config를 실행해서 해도 어지간한 건 다 되었다.
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/dev/">dev</a></li><li><a href="/tags/%EA%B0%9C%EB%B0%9C/">개발</a></li><li><a href="/tags/%EC%84%A4%EC%A0%95/">설정</a></li><li><a href="/tags/linux/">linux</a></li><li><a href="/tags/raspberry-pi/">raspberry pi</a></li></ul>
@@ -141,7 +152,7 @@ rasp-config를 실행해서 해도 어지간한 건 다 되었다.
     
     <nav class="post-nav" aria-label="이전/다음 글">
         <a class="prev" href="/2012/11/Vitual-box-%EA%B0%80%EC%83%81-%EB%A8%B8%EC%8B%A0-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8B%A4%ED%96%89/"><small>← 이전 글</small>Vitual box 가상 머신 백그라운드 실행</a>
-        <a class="next" href="/2012/11/%EC%98%A4%EB%9E%9C%EB%A7%8C%EC%97%90-%EC%B2%A0%EC%95%BC-%ED%95%98%EA%B3%A0-%EB%8A%90%EB%82%80-%EC%A0%90/"><small>다음 글 →</small>오랜만에 철야 하고 느낀 점</a>
+        <a class="next" href="/2012/12/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-AVD-config-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC/"><small>다음 글 →</small>안드로이드 AVD config 관련 에러 처리</a>
     </nav>
     
     

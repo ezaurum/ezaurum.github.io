@@ -18,7 +18,7 @@
 
     <title>매크로가 아니다 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/">
     <meta property="og:url" content="https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/">
@@ -26,9 +26,17 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="매크로가 아니다">
-    
+    <meta property="og:description" content="라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2009-04-21T00:00:00Z">
+    <meta property="article:modified_time" content="2009-04-21T00:00:00Z">
+    <meta property="article:tag" content="casting-spels">
+    <meta property="article:tag" content="번역">
+    <meta property="article:tag" content="결과물">
+    <meta property="article:tag" content="LISP">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-04-21T00:00:00Z","datePublished":"2009-04-21T00:00:00Z","description":"라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …","headline":"매크로가 아니다","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/","url":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/","name":"매크로가 아니다","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +69,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -123,6 +129,10 @@
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EA%B3%B5%EB%B6%80/">공부</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/casting-spels/">casting-spels</a></li><li><a href="/tags/%EB%B2%88%EC%97%AD/">번역</a></li><li><a href="/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/">결과물</a></li><li><a href="/tags/LISP/">LISP</a></li></ul>
@@ -137,8 +147,8 @@
     
     
     <nav class="post-nav" aria-label="이전/다음 글">
-        <a class="prev" href="/2009/04/%EC%95%85%EB%8B%B9%EC%9D%80-%ED%98%BC%EC%9E%90-%EB%8B%A4%EB%8B%88%EC%A7%80-%EC%95%8A%EB%8A%94%EB%8B%A4./"><small>← 이전 글</small>악당은 혼자 다니지 않는다.</a>
-        <a class="next" href="/2009/04/%EB%95%A1%EA%B0%95/"><small>다음 글 →</small>땡강</a>
+        <a class="prev" href="/2009/02/%EA%B4%80%EA%B3%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%A0%95%EA%B7%9C%ED%99%94/"><small>← 이전 글</small>관계 데이터 베이스의 정규화</a>
+        <a class="next" href="/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/"><small>다음 글 →</small>Lisp로 주문 외기 - 8 -</a>
     </nav>
     
     

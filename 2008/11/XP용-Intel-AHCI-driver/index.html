@@ -18,7 +18,7 @@
 
     <title>XP용 Intel AHCI driver - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="XP란 게 SATA2를 제대로 지원하지는 못한다. AHCI를 쓰려고 많은 삽질을 했는데, 일하다가 AHCI 모드로 XP가 깔린 놋북을 복구해야 할 일이 생겼다. 요즘 학교에 또 만연하는 로그온 실패를 유발하는 바이러스다. 그런데 문제가, 일반 XP씨디를 이용해서 손상된 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/">
     <meta property="og:url" content="https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/">
@@ -26,9 +26,22 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="XP용 Intel AHCI driver">
-    
+    <meta property="og:description" content="XP란 게 SATA2를 제대로 지원하지는 못한다. AHCI를 쓰려고 많은 삽질을 했는데, 일하다가 AHCI 모드로 XP가 깔린 놋북을 복구해야 할 일이 생겼다. 요즘 학교에 또 만연하는 로그온 실패를 유발하는 바이러스다. 그런데 문제가, 일반 XP씨디를 이용해서 손상된 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2008-11-20T00:00:00Z">
+    <meta property="article:modified_time" content="2008-11-20T00:00:00Z">
+    <meta property="article:tag" content="ahci">
+    <meta property="article:tag" content="driver">
+    <meta property="article:tag" content="fdd">
+    <meta property="article:tag" content="intel">
+    <meta property="article:tag" content="설치">
+    <meta property="article:tag" content="해결법">
+    <meta property="article:tag" content="raid">
+    <meta property="article:tag" content="windows-xp">
+    <meta property="article:tag" content="XP">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2008-11-20T00:00:00Z","datePublished":"2008-11-20T00:00:00Z","description":"XP란 게 SATA2를 제대로 지원하지는 못한다. AHCI를 쓰려고 많은 삽질을 했는데, 일하다가 AHCI 모드로 XP가 깔린 놋북을 복구해야 할 일이 생겼다. 요즘 학교에 또 만연하는 로그온 실패를 유발하는 바이러스다. 그런데 문제가, 일반 XP씨디를 이용해서 손상된 …","headline":"XP용 Intel AHCI driver","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["ahci","driver","fdd","intel","설치","해결법","raid","windows-xp","XP"],"mainEntityOfPage":"https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/","url":"https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/","name":"XP용 Intel AHCI driver","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +74,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -116,6 +127,10 @@
 </div>
 
 <footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EB%A0%88%EC%8B%9C%ED%94%BC/">레시피</a></li></ul>
+    </div>
     
     
     <div class="post-terms"><span>태그</span>

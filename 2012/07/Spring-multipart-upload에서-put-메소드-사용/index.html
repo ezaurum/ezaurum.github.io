@@ -18,7 +18,7 @@
 
     <title>Spring multipart upload에서 put 메소드 사용 - Ezaurum&#39;s Blog</title>
     
-    
+    <meta name="description" content="org.apache.commons.fileupload.FileUploadBase 에서 multipart를 POST만 인식하게 되어 있으므로, 그냥은 안 된다. 자꾸 파라마터가 없다는 에러를 보게 될 것. 해결방법은 당연히 스택오버플로우에… 이 링크 참조 이 방법으로 …">
     <meta name="author" content="Ezaurum">
     <link rel="canonical" href="https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/">
     <meta property="og:url" content="https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/">
@@ -26,9 +26,21 @@
     <meta property="og:site_name" content="Ezaurum&#39;s Blog">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Spring multipart upload에서 put 메소드 사용">
-    
+    <meta property="og:description" content="org.apache.commons.fileupload.FileUploadBase 에서 multipart를 POST만 인식하게 되어 있으므로, 그냥은 안 된다. 자꾸 파라마터가 없다는 에러를 보게 될 것. 해결방법은 당연히 스택오버플로우에… 이 링크 참조 이 방법으로 …">
     <meta property="og:image" content="https://ezaurum.com/icon-512.png">
     <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2012-07-11T00:00:00Z">
+    <meta property="article:modified_time" content="2012-07-11T00:00:00Z">
+    <meta property="article:tag" content="해결법">
+    <meta property="article:tag" content="multipart">
+    <meta property="article:tag" content="Programming">
+    <meta property="article:tag" content="put">
+    <meta property="article:tag" content="REST">
+    <meta property="article:tag" content="Spring">
+    <meta property="article:tag" content="upload">
+    <meta property="article:tag" content="web">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2012-07-11T00:00:00Z","datePublished":"2012-07-11T00:00:00Z","description":"org.apache.commons.fileupload.FileUploadBase 에서 multipart를 POST만 인식하게 되어 있으므로, 그냥은 안 된다. 자꾸 파라마터가 없다는 에러를 보게 될 것. 해결방법은 당연히 스택오버플로우에… 이 링크 참조 이 방법으로 …","headline":"Spring multipart upload에서 put 메소드 사용","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["해결법","multipart","Programming","put","REST","Spring","upload","web"],"mainEntityOfPage":"https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/","url":"https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/","name":"Spring multipart upload에서 put 메소드 사용","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
@@ -61,8 +73,6 @@
         <a href="/bug/">버그일기</a>
         
     
-        
-        <a href="/retrospective/">회고</a>
         
     
     
@@ -115,6 +125,10 @@
 
 <footer class="post-footer">
     
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EB%A0%88%EC%8B%9C%ED%94%BC/">레시피</a></li></ul>
+    </div>
+    
     
     <div class="post-terms"><span>태그</span>
         <ul class="chips"><li><a href="/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/">해결법</a></li><li><a href="/tags/multipart/">multipart</a></li><li><a href="/tags/Programming/">Programming</a></li><li><a href="/tags/put/">put</a></li><li><a href="/tags/REST/">REST</a></li><li><a href="/tags/Spring/">Spring</a></li><li><a href="/tags/upload/">upload</a></li><li><a href="/tags/web/">web</a></li></ul>
@@ -129,8 +143,8 @@
     
     
     <nav class="post-nav" aria-label="이전/다음 글">
-        <a class="prev" href="/2012/07/7%EC%9B%94-%EC%B2%AB%EC%A7%B8-%EC%A3%BC-%EC%A0%95%EB%A6%AC/"><small>← 이전 글</small>7월 첫째 주 정리</a>
-        <a class="next" href="/2012/07/12/%EC%9A%B4%EB%8F%99%EC%9D%BC%EA%B8%B0/"><small>다음 글 →</small>운동일기</a>
+        <a class="prev" href="/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-JSP%EB%A5%BC-%EC%97%B4-%EB%95%8C-JSP-editor%EA%B0%80-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%EC%97%B4%EB%A6%AC%EA%B2%8C-%ED%95%98%EA%B8%B0/"><small>← 이전 글</small>이클립스에서 JSP를 열 때 JSP editor가 기본으로 열리게 하기</a>
+        <a class="next" href="/2012/07/Request-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%ED%8C%8C%EB%9D%BC%EB%A7%88%ED%84%B0%EB%A1%9C-%EB%B0%9B%EC%95%84%EC%98%A4%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%B0%B8%EC%A1%B0%ED%95%98%EA%B8%B0/"><small>다음 글 →</small>Request 객체를 파라마터로 받아오지 않고 참조하기</a>
     </nav>
     
     
