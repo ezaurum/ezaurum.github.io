@@ -1,1 +1,202 @@
-<!DOCTYPE html><html lang="ko"><head><title>https://ezaurum.com/2026/12/헷갈려서-적어-뒀던-것들/</title><link rel="canonical" href="https://ezaurum.com/2026/12/헷갈려서-적어-뒀던-것들/"><meta name="robots" content="noindex"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=https://ezaurum.com/2026/12/헷갈려서-적어-뒀던-것들/"></head></html>
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="naver-site-verification" content="899a2d1b67ecf9530c497acc88185e0eaf9f52d3" />
+    
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2CGK6CJGRS"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2CGK6CJGRS');
+</script>
+
+
+    <title>Designing a Beautiful REST&#43;JSON API - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="원문 링크 설명이 잘 되어 있는 영상. 개인적으로 포인트를 좀 잡아본다. 에러 HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이. ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라. 캐시 - ETag 가능하면 세션 사용을 피할 것. 기본적으로 객체가 콜 …">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/">
+    <meta property="og:url" content="https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="Designing a Beautiful REST&#43;JSON API">
+    <meta property="og:description" content="원문 링크 설명이 잘 되어 있는 영상. 개인적으로 포인트를 좀 잡아본다. 에러 HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이. ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라. 캐시 - ETag 가능하면 세션 사용을 피할 것. 기본적으로 객체가 콜 …">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2012-08-04T00:00:00Z">
+    <meta property="article:modified_time" content="2012-08-04T00:00:00Z">
+    <meta property="article:tag" content="API">
+    <meta property="article:tag" content="ETag">
+    <meta property="article:tag" content="http">
+    <meta property="article:tag" content="일상">
+    <meta property="article:tag" content="JSON">
+    <meta property="article:tag" content="POST">
+    <meta property="article:tag" content="Programming">
+    <meta property="article:tag" content="put">
+    <meta property="article:tag" content="RESTful">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2012-08-04T00:00:00Z","datePublished":"2012-08-04T00:00:00Z","description":"원문 링크 설명이 잘 되어 있는 영상. 개인적으로 포인트를 좀 잡아본다. 에러 HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이. ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라. 캐시 - ETag 가능하면 세션 사용을 피할 것. 기본적으로 객체가 콜 …","headline":"Designing a Beautiful REST+JSON API","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["API","ETag","http","일상","JSON","POST","Programming","put","RESTful"],"mainEntityOfPage":"https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/","url":"https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/","name":"Designing a Beautiful REST+JSON API","position":3}]}</script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    </head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-title" href="/">Ezaurum&#39;s Blog</a>
+        
+<nav class="site-nav" aria-label="사이트 메뉴">
+    
+        
+        <a href="/post/" aria-current="page">글</a>
+        
+    
+        
+        <a href="/reading/">독서</a>
+        
+    
+        
+        <a href="/recipe/">레시피</a>
+        
+    
+        
+        <a href="/bug/">버그일기</a>
+        
+    
+        
+    
+    
+        
+        
+        <a href="/series/">시리즈</a>
+        
+    
+        
+        
+        <a href="/categories/">카테고리</a>
+        
+    
+        
+        
+        <a href="/tags/">태그</a>
+        
+    
+    
+        <a href="/about/">About</a>
+    
+        <a href="/tools/">사용하는 툴</a>
+    
+        <a href="/pragmatic-programmer/">실용주의 프로그래머</a>
+    
+</nav>
+
+    </div>
+</header>
+
+
+<main class="wrap">
+
+<article class="post">
+<header class="post-header">
+    <h1 class="page-title">Designing a Beautiful REST&#43;JSON API</h1>
+    <div class="post-meta">
+        <time datetime="2012-08-04">2012년 8월 4일</time>
+        <a href="/post/">글</a>
+        
+    </div>
+</header>
+
+<div class="post-body"><p><a href="http://marakana.com/s/designing_a_beautiful_rest_json_api_video,1221/index.html">원문 링크</a><br>
+설명이 잘 되어 있는 영상.<br>
+개인적으로 포인트를 좀 잡아본다.<br>
+에러<br>
+HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이.<br>
+ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라.<br>
+캐시 - ETag<br>
+가능하면 세션 사용을 피할 것.<br>
+기본적으로 객체가 콜렉션이나 하위 객체를 포함하면, 그걸 다 뿌려주지 말고, 하위객체나 콜렉션에 대한 링크를 제공<br>
+파라마터를 이용해서 객체를 다 뿌릴지 말지를 결정. GET /object?expand=true<br>
+파라마터를 이용해서 필터링과 페이지구분. offset, limit사용.<br>
+페이지 제공하는 경우 next, prev 링크 제공<br>
+다대다 관계의 경우, 조인된 한 행을 하나의 객체로 보고 필요에 따라 필터링<br>
+MEDIA TYPE<br>
+포맷+파싱룰<br>
+request - Accept header<br>
+respons - content-type header<br>
+media type에 변수 넣기<br>
+application/foo+json;bar=baz<br>
+ISO 8601 UTC를 쓰라<br>
+POST vs PUT<br>
+POST는 멱등아님 - 전체 대체<br>
+PUT은 멱등 - 업데이트 or 전체 대체<br>
+app/collection/instance<br>
+POST로 전체 대체를 하는 경우, 부모 자원에다가 요청을 보내면 된다.<br>
+POST /app/collection -&gt; 결과는 201 created. 생성된 주소를 location에 담아서 보내준다.</p>
+</div>
+
+<footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
+    
+    <div class="post-terms"><span>태그</span>
+        <ul class="chips"><li><a href="/tags/API/">API</a></li><li><a href="/tags/ETag/">ETag</a></li><li><a href="/tags/http/">http</a></li><li><a href="/tags/%EC%9D%BC%EC%83%81/">일상</a></li><li><a href="/tags/JSON/">JSON</a></li><li><a href="/tags/POST/">POST</a></li><li><a href="/tags/Programming/">Programming</a></li><li><a href="/tags/put/">put</a></li><li><a href="/tags/RESTful/">RESTful</a></li></ul>
+    </div>
+    
+
+    
+    
+
+    
+    
+    
+    
+    <nav class="post-nav" aria-label="이전/다음 글">
+        <a class="prev" href="/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/"><small>← 이전 글</small>자바로 함께 프로젝트를 시작할 때 유의점</a>
+        <a class="next" href="/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/"><small>다음 글 →</small>리눅스 콘솔에서 한글이 안 될 때</a>
+    </nav>
+    
+    
+</footer>
+</article>
+
+
+<div class="adsense">
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3471055249244195"
+     data-ad-slot="7282877318"
+     data-ad-format="auto"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">© Ezaurum 2001-2026</div>
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>

@@ -12,9 +12,23 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Tue, 08 Mar 2011 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 04 Aug 2012 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/%EC%9D%BC%EC%83%81/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Designing a Beautiful REST&#43;JSON API</title>
+				<link>https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://marakana.com/s/designing_a_beautiful_rest_json_api_video,1221/index.html&#34;&gt;원문 링크&lt;/a&gt;&lt;br&gt;&#xA;설명이 잘 되어 있는 영상.&lt;br&gt;&#xA;개인적으로 포인트를 좀 잡아본다.&lt;br&gt;&#xA;에러&lt;br&gt;&#xA;HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이.&lt;br&gt;&#xA;ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라.&lt;br&gt;&#xA;캐시 - ETag&lt;br&gt;&#xA;가능하면 세션 사용을 피할 것.&lt;br&gt;&#xA;기본적으로 객체가 콜렉션이나 하위 객체를 포함하면, 그걸 다 뿌려주지 말고, 하위객체나 콜렉션에 대한 링크를 제공&lt;br&gt;&#xA;파라마터를 이용해서 객체를 다 뿌릴지 말지를 결정. GET /object?expand=true&lt;br&gt;&#xA;파라마터를 이용해서 필터링과 페이지구분. offset, limit사용.&lt;br&gt;&#xA;페이지 제공하는 경우 next, prev 링크 제공&lt;br&gt;&#xA;다대다 관계의 경우, 조인된 한 행을 하나의 객체로 보고 필요에 따라 필터링&lt;br&gt;&#xA;MEDIA TYPE&lt;br&gt;&#xA;포맷+파싱룰&lt;br&gt;&#xA;request - Accept header&lt;br&gt;&#xA;respons - content-type header&lt;br&gt;&#xA;media type에 변수 넣기&lt;br&gt;&#xA;application/foo+json;bar=baz&lt;br&gt;&#xA;ISO 8601 UTC를 쓰라&lt;br&gt;&#xA;POST vs PUT&lt;br&gt;&#xA;POST는 멱등아님 - 전체 대체&lt;br&gt;&#xA;PUT은 멱등 - 업데이트 or 전체 대체&lt;br&gt;&#xA;app/collection/instance&lt;br&gt;&#xA;POST로 전체 대체를 하는 경우, 부모 자원에다가 요청을 보내면 된다.&lt;br&gt;&#xA;POST /app/collection -&amp;gt; 결과는 201 created. 생성된 주소를 location에 담아서 보내준다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>자바로 함께 프로젝트를 시작할 때 유의점</title>
+				<link>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;프레임워크 &lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;명명규칙 - 코딩 컨벤션?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;패키지 구조 -이래서 인터페이스가 중요한가? 일단 누가 어디서 뭘 호출할지가 정해져 있어야 서로 곤란하지 않다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;이슈 관리 툴 - 기능 추가 관리 툴&lt;/li&gt;&#xD;&#xA;&lt;li&gt;버전 관리 툴 - 무조건 머큐리얼이나 git. SVN 은 ...난 못 쓰겠다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;일할 시간 - 여러 명이서 일한다면 서로 정기적인 커뮤니케이션 할 시간 정도가 필요&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB 구조 - 프레임워크나 패키지 구조 정도에 좀 겹치질 수도 있다. ORM이면 클래스먼저, ERD먼저는 내 취향은 아님.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 언어 설정 - login만 해도...&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;결론적으로 중요한 건 역시 상호합의. 존중. 역시 인간의 문제구나... 정진해야지.</description>
+			</item>
 			<item>
 				<title>자바스크립트에서 카운트다운 타이머를 만들 때 유의점</title>
 				<link>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>

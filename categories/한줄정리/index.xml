@@ -23,6 +23,27 @@
 				<description>&lt;p&gt;Vue에서 특정 경우에만 나타나는 항목에 대해 validation을 하려면, &lt;code&gt;v-show&lt;/code&gt;말코 &lt;code&gt;v-if&lt;/code&gt;를 써서 꺼버리면 validation 이 아예 돌지 않는다.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>쿼리 결과를 CSV 파일로 생성</title>
+				<link>https://ezaurum.com/2019/05/%EC%BF%BC%EB%A6%AC-%EA%B2%B0%EA%B3%BC%EB%A5%BC-CSV-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%83%9D%EC%84%B1/</link>
+				<pubDate>Sun, 12 May 2019 01:54:01 +0900</pubDate>
+				<guid>https://ezaurum.com/2019/05/%EC%BF%BC%EB%A6%AC-%EA%B2%B0%EA%B3%BC%EB%A5%BC-CSV-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%83%9D%EC%84%B1/</guid>
+				<description>&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;select b.*, a.* from log_table a,&#xA;somehow_table b where a.id = b.id&#xA;and check_result=&amp;#39;Success&amp;#39; and a.column=123&#xA;INTO OUTFILE &amp;#39;orders.csv&amp;#39; FIELDS TERMINATED BY &amp;#39;,&amp;#39; ENCLOSED BY &amp;#39;&amp;#34;&amp;#39; LINES TERMINATED BY &amp;#39;\n&amp;#39;;&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>몽고 DB ISODate객체로 검색</title>
+				<link>https://ezaurum.com/2015/02/%EB%AA%BD%EA%B3%A0-DB-ISODate%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EA%B2%80%EC%83%89/</link>
+				<pubDate>Mon, 09 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2015/02/%EB%AA%BD%EA%B3%A0-DB-ISODate%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EA%B2%80%EC%83%89/</guid>
+				<description>&lt;p&gt;&lt;code&gt;db.logs.find({&amp;ldquo;timestamp&amp;rdquo;: { &amp;ldquo;$gte&amp;rdquo;: new Date(&amp;ldquo;2015-02-05&amp;rdquo;)}, &amp;ldquo;level&amp;rdquo;:&amp;ldquo;ERROR&amp;rdquo;}) &lt;/code&gt;&lt;br&gt;&#xA;$gte, $gt, $lt, $lte를 쓸 수 있고, new Date(&amp;ldquo;2015-02-01T00:00:00.000Z&amp;rdquo;) 형태로 검색한다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AWS RDS time_zone 셋팅</title>
+				<link>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</link>
+				<pubDate>Wed, 24 Dec 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</guid>
+				<description>&lt;p&gt;AWS RDS는 default_time_zone을 바꿀 수 없다. 그래서 각 연결마다 time_zone을 새로 셋팅해 주는 편법을 쓰는데, 모든 연결에 &lt;code&gt;SET time_zone = &amp;lsquo;Asia/Seoul&amp;rsquo;;&lt;/code&gt;을 설정하는 방법으로 같은 효과를 볼 수 있다.&lt;br&gt;&#xA;그러기 위해서는 init_connect에다가 값을 넣어주면 된다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.suz-lab.com/2011/03/rdsutc.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>MSSQL에서 유니코드 텍스트는 nvarchar로</title>
 				<link>https://ezaurum.com/2014/12/MSSQL%EC%97%90%EC%84%9C-%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%8A%94-nvarchar%EB%A1%9C/</link>
 				<pubDate>Mon, 01 Dec 2014 00:00:00 +0000</pubDate>
@@ -30,11 +51,32 @@
 				<description>&lt;p&gt;mssql에서 유니코드로 된 텍스트를 저장해야 하면 varchar대신 nvarchar를 쓰자.&lt;/p&gt;&#xA;&lt;p&gt;그래야 DB 관리툴이라든가 쿼리 등에서 문제가 없다.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>git 현재 날짜로 번들 만들어서 지정 디렉토리로 이동하는 스크립트</title>
+				<link>https://ezaurum.com/2013/11/git-%ED%98%84%EC%9E%AC-%EB%82%A0%EC%A7%9C%EB%A1%9C-%EB%B2%88%EB%93%A4-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%84%9C-%EC%A7%80%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EC%9D%B4%EB%8F%99%ED%95%98%EB%8A%94-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/11/git-%ED%98%84%EC%9E%AC-%EB%82%A0%EC%A7%9C%EB%A1%9C-%EB%B2%88%EB%93%A4-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%84%9C-%EC%A7%80%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EC%9D%B4%EB%8F%99%ED%95%98%EB%8A%94-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8/</guid>
+				<description>&lt;p&gt;date +%Y%m%d | xargs -i{} git bundle create {}.bundle &amp;ndash;all ; mv *.bundle [대상 디렉토리]&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Git에서 특정파일 임시로 커밋내역에서 제외하기</title>
+				<link>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;h2 id=&#34;출처&#34;&gt;출처&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34; title=&#34;Git에서 특정파일 임시로 커밋내역에서 제외하기&#34;&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34;&gt;http://blog.outsider.ne.kr/817&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://stackoverflow.com/questions/13630849/git-difference-between-assume-unchanged-and-skip-worktree&#34;&gt;스택오버플로우&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://fallengamer.livejournal.com/93321.html&#34;&gt;FallenGameR&amp;rsquo;s blog&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아플 때 유용함.&lt;br&gt;&#xA;local 에만 적용해야 하는 환경파일 수정할 때도 유용&lt;/p&gt;&#xA;&lt;h3 id=&#34;리모트-파일이-바뀌어서-pull을-할-때-주의점&#34;&gt;리모트 파일이 바뀌어서 pull을 할 때 주의점&lt;/h3&gt;&#xA;&lt;p&gt;기본적으로 컨플릭트가 나고, 해결 방법이 다르다&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;assumed-unchanged - stash 가능하지만, stash 하면 데이터 날아감&lt;/li&gt;&#xA;&lt;li&gt;skip-worktree - stash 불가능, 플래그 꺼 줘야 함&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;git-reset---hard를-하는-경우-주의점&#34;&gt;&lt;code&gt;git reset --hard&lt;/code&gt;를 하는 경우 주의점&lt;/h3&gt;&#xA;&lt;p&gt;결국 둘 다 파일은 바뀐다.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>java에서 arraylist 삭제하는 방법</title>
 				<link>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</guid>
 				<description>&lt;p&gt;iterator를 사용한다.&lt;/p&gt;&#xA;&lt;p&gt;참고 - removeAlll은 hashset과 arrayList가 구현이 다르게 되어 있다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>커밋된 xml 파일을 특정 디렉토리로 복사하기</title>
+				<link>https://ezaurum.com/2013/08/%EC%BB%A4%EB%B0%8B%EB%90%9C-xml-%ED%8C%8C%EC%9D%BC%EC%9D%84-%ED%8A%B9%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Sat, 24 Aug 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/08/%EC%BB%A4%EB%B0%8B%EB%90%9C-xml-%ED%8C%8C%EC%9D%BC%EC%9D%84-%ED%8A%B9%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;code&gt;git log -1 HEAD &amp;ndash;name-only &amp;ndash;oneline | grep .xml$ | xargs -i cp {} ~/changes/xml&lt;/code&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Spring mvc에서 로직에 이상이 없는데 406에러가 날 때</title>
@@ -56,6 +98,27 @@
 				<pubDate>Tue, 25 Jun 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/06/controller%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%EB%A9%94%EC%86%8C%EB%93%9C%EA%B0%80-List%EC%9D%84-%EB%B0%98%ED%99%98%ED%95%A0-%EB%95%8C/</guid>
 				<description>&lt;p&gt;@ResponseBody를 안 붙여 주면 [&amp;ldquo;bla&amp;rdquo;,&amp;ldquo;bla&amp;rdquo;]꼴이 아니라 {&amp;ldquo;stringList&amp;rdquo;:[&amp;ldquo;bloa&amp;rdquo;,&amp;ldquo;bloa&amp;rdquo;] 꼴로 반환된다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>jenkins-git 연동시 주의점</title>
+				<link>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;p&gt;git 서버에 public 키를 추가할 때, jenkins 유저로 들어가서 추가해야 함.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>scp만으로 git 서버에 key여럿 추가하기</title>
+				<link>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;del datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;&lt;a href=&#34;http://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;역시 누군가 뭘 해 놨을 줄 알았어.&lt;/del&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;다 필요 없는 짓이었다. ssh-copy-id 라는 명령어가&amp;hellip; OTL&amp;hellip; 역시 무식하면 몸이 고생.&lt;/ins&gt;&lt;br&gt;&#xA;&lt;code&gt;scp file_name &lt;a href=&#34;mailto:user@182.213.312.122&#34;&gt;user@182.213.312.122&lt;/a&gt;:path&lt;/code&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-06-17T12:37:17+00:00&#34;&gt;다 하고 나면 보안을 위해 파일 권한이 600으로 되어 있는지 확인할 것&lt;/ins&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/wiki.php/DocbookSgml/SSH-KLDP&#34;&gt;그 외 ssh에 대한 참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>json 요청 보내기</title>
+				<link>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</link>
+				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;code&gt;curl -v -H &amp;ldquo;Accept: application/json&amp;rdquo; -H &amp;ldquo;Content-type: application/json&amp;rdquo; -X POST -d &amp;lsquo;{&amp;ldquo;email&amp;rdquo;:&amp;ldquo;abesteail@mailcom&amp;rdquo;,&amp;ldquo;password&amp;rdquo;:&amp;ldquo;234234&amp;rdquo;}&amp;rsquo;  http://localhost:8080/json&lt;/code&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

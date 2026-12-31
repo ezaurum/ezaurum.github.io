@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Mon, 01 Dec 2014 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 24 Dec 2014 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AWS RDS time_zone 셋팅</title>
+				<link>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</link>
+				<pubDate>Wed, 24 Dec 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</guid>
+				<description>&lt;p&gt;AWS RDS는 default_time_zone을 바꿀 수 없다. 그래서 각 연결마다 time_zone을 새로 셋팅해 주는 편법을 쓰는데, 모든 연결에 &lt;code&gt;SET time_zone = &amp;lsquo;Asia/Seoul&amp;rsquo;;&lt;/code&gt;을 설정하는 방법으로 같은 효과를 볼 수 있다.&lt;br&gt;&#xA;그러기 위해서는 init_connect에다가 값을 넣어주면 된다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.suz-lab.com/2011/03/rdsutc.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>MSSQL에서 유니코드 텍스트는 nvarchar로</title>
 				<link>https://ezaurum.com/2014/12/MSSQL%EC%97%90%EC%84%9C-%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%8A%94-nvarchar%EB%A1%9C/</link>
@@ -30,11 +37,25 @@
 				<description>&lt;p&gt;C#에서 소켓 프로그래밍을 할 때, Socket.AcceptAsync로 연결하는데 다음과 같은 예외가 발생했다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;System.InvalidOperationException이(가) 처리되지 않았습니다.&#xD;&#xA;Message=AcceptSocket: 소켓을 바인딩하거나 연결하면 안 됩니다.&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;원인은 AcceptAsync이후에 같은 SocketAsyncEventArgs객체를 이용해 계속 Accept를 받으려고 했는데, SocketAsyncEventArgs.AcceptSocket 프로퍼티를 null로 초기화하지 않았기 때문이다.&lt;br&gt;&#xA;재사용하려면 AcceptSocket = null;을 넣어줄 것.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>Git에서 특정파일 임시로 커밋내역에서 제외하기</title>
+				<link>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;h2 id=&#34;출처&#34;&gt;출처&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34; title=&#34;Git에서 특정파일 임시로 커밋내역에서 제외하기&#34;&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34;&gt;http://blog.outsider.ne.kr/817&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://stackoverflow.com/questions/13630849/git-difference-between-assume-unchanged-and-skip-worktree&#34;&gt;스택오버플로우&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://fallengamer.livejournal.com/93321.html&#34;&gt;FallenGameR&amp;rsquo;s blog&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아플 때 유용함.&lt;br&gt;&#xA;local 에만 적용해야 하는 환경파일 수정할 때도 유용&lt;/p&gt;&#xA;&lt;h3 id=&#34;리모트-파일이-바뀌어서-pull을-할-때-주의점&#34;&gt;리모트 파일이 바뀌어서 pull을 할 때 주의점&lt;/h3&gt;&#xA;&lt;p&gt;기본적으로 컨플릭트가 나고, 해결 방법이 다르다&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;assumed-unchanged - stash 가능하지만, stash 하면 데이터 날아감&lt;/li&gt;&#xA;&lt;li&gt;skip-worktree - stash 불가능, 플래그 꺼 줘야 함&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;git-reset---hard를-하는-경우-주의점&#34;&gt;&lt;code&gt;git reset --hard&lt;/code&gt;를 하는 경우 주의점&lt;/h3&gt;&#xA;&lt;p&gt;결국 둘 다 파일은 바뀐다.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>java에서 arraylist 삭제하는 방법</title>
 				<link>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</guid>
 				<description>&lt;p&gt;iterator를 사용한다.&lt;/p&gt;&#xA;&lt;p&gt;참고 - removeAlll은 hashset과 arrayList가 구현이 다르게 되어 있다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>소스트리 사용시 저장소 접근 키를 자동으로 로드하게 하기</title>
+				<link>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;소스트리도 pageant를 이용하므로 이거와 같은 방식으로 하면 된다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>lombok intelliJ 컴파일 에러시</title>
@@ -44,11 +65,53 @@
 				<description>&lt;p&gt;ᅟSettings-&amp;gt;Compiler-&amp;gt;Annotation Processors 에서 Enable annotation processing 에 체크&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>scp만으로 git 서버에 key여럿 추가하기</title>
+				<link>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;del datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;&lt;a href=&#34;http://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;역시 누군가 뭘 해 놨을 줄 알았어.&lt;/del&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;다 필요 없는 짓이었다. ssh-copy-id 라는 명령어가&amp;hellip; OTL&amp;hellip; 역시 무식하면 몸이 고생.&lt;/ins&gt;&lt;br&gt;&#xA;&lt;code&gt;scp file_name &lt;a href=&#34;mailto:user@182.213.312.122&#34;&gt;user@182.213.312.122&lt;/a&gt;:path&lt;/code&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-06-17T12:37:17+00:00&#34;&gt;다 하고 나면 보안을 위해 파일 권한이 600으로 되어 있는지 확인할 것&lt;/ins&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/wiki.php/DocbookSgml/SSH-KLDP&#34;&gt;그 외 ssh에 대한 참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AWS ec2 open-jdk7으로 업그레이드</title>
+				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</guid>
+				<description>&lt;p&gt;일단 open jdk 7 을 설치한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo yum install java-1.7.0-openjdk&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;그 다음 java에 걸려 있는 심볼릭 링크를 바꿔줘야 하는데,&lt;br&gt;&#xA;/usr/bin/java -&amp;gt; /etc/alternatives/java -&amp;gt;  -&amp;gt; /usr/lib/jvm/(현재 jre)/bin/java&lt;br&gt;&#xA;이렇게 되어 있으므로,&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo ln -s /usr/lib/jvm/jre-1.7.0-openjdk.x86_64/bin/java /etc/alternatives/java7&#xD;&#xA;sudo mv /etc/alternatives/java7 /etc/alternatives/java&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;을 실행해서 심볼릭 링크를 바꿔준다. 지우고 다시 걸어도 되지만, 일단 지우고 거는 사이에 전 링크가 끊어지므로 가능한 영향을 적게 하기 위해서&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;ln -s /location/to/link2 newlink&lt;br&gt;&#xA;mv newlink linkname&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>bash 셀에서 변수 사용</title>
+				<link>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</guid>
+				<description>&lt;pre&gt;&lt;code&gt;#!/bin/sh -e&#xD;&#xA;TODAY=`date -u +%Y%m%d`&#xD;&#xA;REDIS_HOME=&#34;/usr/redis-2.6.13/src&#34;&#xD;&#xA;fileName=&#34;redis-&#34;$TODAY&#34;.log&#34;&#xD;&#xA;$REDIS_HOME/redis-server &amp;gt;&amp;gt; $REDIS_HOME/$fileName &amp;amp;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;보시다시피 그냥 변수이름=값 해주면 쓸 수 있고, $를 붙이면 값을 받아오고, 문자열과는 붙여놓으면 자동으로 달라붙는다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AWS RDS 인코딩 UTF-8으로 설정</title>
+				<link>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</link>
+				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</guid>
+				<description>&lt;p&gt;파라마터를 바꾼 다음, DB인스턴스를 리셋해야 한다. 있던 걸 자동으로 바꿔주는 건 아니다.&lt;br&gt;&#xA;이미 있는 데이터는 뺀 다음 다시 넣든지 해야 할 듯. 지금은 데이터가 없는 상태라 새로 만들기만 함.&lt;br&gt;&#xA;&lt;a href=&#34;http://serverfault.com/questions/364773/mysql-5-5-character-encoding-in-amazon-rds&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;일단 파라마터 그룹을 하나 만든다. 변경해야 할 것은 다음과 같다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;character_set_client = utf8&#xD;&#xA;character_set_connection = utf8&#xD;&#xA;character_set_database = utf8&#xD;&#xA;character_set_results = utf8&#xD;&#xA;character_set_server = utf8&#xD;&#xA;collation_connection = utf8_general_ci&#xD;&#xA;collation_server = utf8_general_ci&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;파라마터 그룹을 이걸로 바꾸고, 리셋을 해 준다. 그러면 그 다음부터 들어가는 값은 UTF-8으로 들어가게 된다.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>java -jar 옵션은 classpath를 무시한다</title>
 				<link>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</link>
 				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</guid>
 				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MENIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Sourcetree 에서 access right 에러</title>
+				<link>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</link>
+				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</guid>
+				<description>&lt;p&gt;windows용 sourcetree는 개인키를 ppk파일로 지정해 줘야 한다.&lt;br&gt;&#xA;그러니 git이 잘 돌아가고 있더라도 그대로는 저장소에 접근도 안 된다.&lt;/p&gt;&#xA;&lt;p&gt;그러니 tool 메뉴에서 Create or import SSH keys를 선택하면 putty 키 생성기가 뜨는데, 거기서 Conversions 메뉴의 Import key를 선택한다.&lt;br&gt;&#xA;git이 사용하는 개인키를 선택해서 불러오고, save private keyy를 이용해서 ppk파일을 저장해준다.&lt;/p&gt;&#xA;&lt;p&gt;다시 tool 메뉴에서 Launch SSH Agent를 클릭하면 ppk 파일을 지정하게 되고 그러면 문제는 모두 해결.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/15547331/sourcetree-for-windows-not-working&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>리눅스 콘솔에서 한글이 안 될 때</title>
+				<link>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</guid>
+				<description>&lt;p&gt;locale 값이 다 정상인데 화면에 한글이 다 깨져서 나온다면, 한글이 확실히 되는 OS에서 ssh 등으로 접속해 보라.&lt;/p&gt;&#xA;&lt;p&gt;OTL&amp;hellip;. 어차피 ssh로 접속해서만 쓸 건데&amp;hellip; 몇 시간 소모한 거지.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>input이나 textarea의 크기가 잘 맞지 않을 때</title>
@@ -77,6 +140,20 @@
 				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
 				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://ezaurum.com/2008/12/</link>
+				<pubDate>Mon, 08 Dec 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2008/12/</guid>
+				<description>&lt;p&gt;아마도 원인은 이 아래 링크&lt;br&gt;&#xA;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;http://kldp.org/node/92618&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;따라서, &lt;a href=&#34;http://jof4002.net/?CppKeywords/extern&#34;&gt;extern&lt;/a&gt; 키워드를 활용하도록 한다!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>소켓 프로그래밍을 할 때 read가 생각대로 작동하지 않는 경우</title>
+				<link>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
+				<pubDate>Thu, 04 Dec 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</guid>
+				<description>&lt;p&gt;&lt;ins datetime=&#34;2009-02-19T18:16:26+00:00&#34;&gt;기말고사용으로 채팅 프로그램을 만들던 중, close를 하지 않고, 연결을 유지한 채로 write함수로 EOF값 만을 보내서 대화 내용의 종결을 알리려고 했으나, 잘 작동하지 않았다.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;read는 socket 이 close되지 않으면 EOF를 읽더라도 1을 반환한다. 따라서 연결을 유지하고 read/write를 하려면 읽은 값이 EOF인지를 체크해준다!&lt;br&gt;&#xA;이거 알아내려고 이틀 밤 샜다. 젠장. 나만 병신인가.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;while (temp)&#xD;&#xA;{&#xD;&#xA;read(sockfd, &amp;amp;s, 1);&#xD;&#xA;if ( s == EOF) break;&#xD;&#xA;printf(&#34;%c&#34;,s);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;read 의 리턴값 - 기본적으로 실제로 읽은 바이트 수 만큼. 만일 파일 기술자가 socket 일 경우, 연결이 종료되어야 파일이 끝난 것으로 인식. 0을 리턴한&amp;hellip;&lt;br&gt;&#xA;이거 쓰고 보니 쪽팔리는데 당연한 거잖아.&lt;br&gt;&#xA;socket 형식의 파일일 경우는, &lt;strong&gt;연결 종료 = 파일 끝&lt;/strong&gt;인데&amp;hellip;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>외부 서버에서 프레임으로 문서를 읽게 하고 싶지 않을 때</title>

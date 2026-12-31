@@ -1,1 +1,184 @@
-<!DOCTYPE html><html lang="ko"><head><title>https://ezaurum.com/2026/12/Lisp로-텍스트-어드벤처-만들기/</title><link rel="canonical" href="https://ezaurum.com/2026/12/Lisp로-텍스트-어드벤처-만들기/"><meta name="robots" content="noindex"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=https://ezaurum.com/2026/12/Lisp로-텍스트-어드벤처-만들기/"></head></html>
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="naver-site-verification" content="899a2d1b67ecf9530c497acc88185e0eaf9f52d3" />
+    
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2CGK6CJGRS"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2CGK6CJGRS');
+</script>
+
+
+    <title>매크로가 아니다 - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/">
+    <meta property="og:url" content="https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="매크로가 아니다">
+    <meta property="og:description" content="라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2009-04-21T00:00:00Z">
+    <meta property="article:modified_time" content="2009-04-21T00:00:00Z">
+    <meta property="article:tag" content="casting-spels">
+    <meta property="article:tag" content="번역">
+    <meta property="article:tag" content="결과물">
+    <meta property="article:tag" content="LISP">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-04-21T00:00:00Z","datePublished":"2009-04-21T00:00:00Z","description":"라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다 …","headline":"매크로가 아니다","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/","url":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/","name":"매크로가 아니다","position":3}]}</script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    </head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-title" href="/">Ezaurum&#39;s Blog</a>
+        
+<nav class="site-nav" aria-label="사이트 메뉴">
+    
+        
+        <a href="/post/" aria-current="page">글</a>
+        
+    
+        
+        <a href="/reading/">독서</a>
+        
+    
+        
+        <a href="/recipe/">레시피</a>
+        
+    
+        
+        <a href="/bug/">버그일기</a>
+        
+    
+        
+    
+    
+        
+        
+        <a href="/series/">시리즈</a>
+        
+    
+        
+        
+        <a href="/categories/">카테고리</a>
+        
+    
+        
+        
+        <a href="/tags/">태그</a>
+        
+    
+    
+        <a href="/about/">About</a>
+    
+        <a href="/tools/">사용하는 툴</a>
+    
+        <a href="/pragmatic-programmer/">실용주의 프로그래머</a>
+    
+</nav>
+
+    </div>
+</header>
+
+
+<main class="wrap">
+
+<article class="post">
+<header class="post-header">
+    <h1 class="page-title">매크로가 아니다</h1>
+    <div class="post-meta">
+        <time datetime="2009-04-21">2009년 4월 21일</time>
+        <a href="/post/">글</a>
+        
+    </div>
+</header>
+
+<div class="post-body"><p>라이센스 - <a href="http://www.gnu.org/licenses/licenses.html#FDL">The GNU Free Documentation License</a><br>
+원저자 - <a href="mailto:lisperati@gmail.com">Conrad Barski, M.D.</a><br>
+원본 출처 - <a href="http://lisperati.com/casting.html"><a href="http://lisperati.com/casting.html">http://lisperati.com/casting.html</a></a></p>
+<p>이 강좌의 부분적 목적은 Lisp의 진짜 매크로라는 어려운 것에 관해 다룰 수 있는 방법에 대한 실험이었다. 종종, 매크로라는 것에 대한 개념을 다른 언어만 사용해 본 사람들에게 설명하려고 할 때면, &ldquo;아 그래! C++에도 매크로 같은 게 있다구!&ldquo;라는 반응을 보곤 한다. 그렇게 되면, &ldquo;진짜 매크로&quot;란 걸 설명하기가 아주 힘들어진다. 왜냐면 &ldquo;매크로&quot;란 말에 실려 있는 의미 때문이다. 무엇보다, &ldquo;진짜 매크로&quot;는 C++에 있는 그런 것, 수정된 코드를 컴파일러에게 알려주는 그런 방식과 전혀 같지 않다.</p>
+<p>&hellip;그러니 상상해 보라 만일 John McCarthy가 &ldquo;add&rdquo; 란 단어를 &ldquo;cons&quot;대신에 목록에 항목을 연결하기 위해 썼다고 하면, 어떻게 cons가 일어나는지를 설명하기가 매우 힘들어졌을 것이다. 그러니, 나는 이 글에서 매크로 대신에 새로운 용어를 시험해보기로 했다. SPEL, &ldquo;Semantic Program Enhancement Logic, 내용적 프로그램 확장 로직(용어 복잡하다;)&rdquo;, 좀 억지스런 면이 있지만, 이 용어는 많은 장점이 있다.</p>
+<p>1.Lisp 매크로가 Lisp 환영에서 바꿀 수 있는 그 마술같아 보이는 힘을 표현할 수 있다.<br>
+2.SPEL이라는 용어는 주문과 주문을 왼다는 은유를 사용해서 아주 다양한 방법으로 우아하게 프로그래밍 개념을 설명할 수 있다.<br>
+3.이 용어는 다른 언어의 매크로와 진짜 매크로 사이에 혼동을 방지한다.<br>
+4.spell이라는 용어에 실린 의미 부하는 매우 적다. &ldquo;(macro OR macros) programming -lisp -scheme&quot;라는 내용에 대한 구글 검색 결과는 28400 건이다. &ldquo;(macro OR macros) programming (lisp OR scheme)&rdquo; 라고 하는 걸 찾아보면 문제는 더 심각해진다. 395000건 밖에 안 된다! 그러니 바라건대, Lisp프로그래머라면, 이 새로운 용어를 지지하는 것을 고려하게 되기를. 물론, 어떤 새로운 문화 유전자도 성공 가능성은 매우 낮다. 라이브러리가 있거나 Lisp 를 구현하는 분이라면, 제발, 하던 걸 당장 내려놓고 라이브러리에 다음 한 줄을 추가하세요.<br>
+<code>(defmacro defspel (&amp;rest rest) `(defmacro ,@rest))</code></p>
+<p>그럼, 만사가 해결됐죠!</p>
+<p>:)</p>
+<p>&ndash; Conrad Barski, M.D.</p>
+</div>
+
+<footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EA%B3%B5%EB%B6%80/">공부</a></li></ul>
+    </div>
+    
+    
+    <div class="post-terms"><span>태그</span>
+        <ul class="chips"><li><a href="/tags/casting-spels/">casting-spels</a></li><li><a href="/tags/%EB%B2%88%EC%97%AD/">번역</a></li><li><a href="/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/">결과물</a></li><li><a href="/tags/LISP/">LISP</a></li></ul>
+    </div>
+    
+
+    
+    
+
+    
+    
+    
+    
+    <nav class="post-nav" aria-label="이전/다음 글">
+        <a class="prev" href="/2009/02/%EA%B4%80%EA%B3%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%A0%95%EA%B7%9C%ED%99%94/"><small>← 이전 글</small>관계 데이터 베이스의 정규화</a>
+        <a class="next" href="/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/"><small>다음 글 →</small>Lisp로 주문 외기 - 8 -</a>
+    </nav>
+    
+    
+</footer>
+</article>
+
+
+<div class="adsense">
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3471055249244195"
+     data-ad-slot="7282877318"
+     data-ad-format="auto"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">© Ezaurum 2001-2026</div>
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>

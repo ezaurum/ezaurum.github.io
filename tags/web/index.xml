@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Wed, 27 Jun 2018 14:46:48 +0900</lastBuildDate>
+			<lastBuildDate>Wed, 04 Mar 2020 16:04:22 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/web/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>쿠키에 대한 정리</title>
+				<link>https://ezaurum.com/2020/03/%EC%BF%A0%ED%82%A4%EC%97%90-%EB%8C%80%ED%95%9C-%EC%A0%95%EB%A6%AC/</link>
+				<pubDate>Wed, 04 Mar 2020 16:04:22 +0900</pubDate>
+				<guid>https://ezaurum.com/2020/03/%EC%BF%A0%ED%82%A4%EC%97%90-%EB%8C%80%ED%95%9C-%EC%A0%95%EB%A6%AC/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie&#34;&gt;MDN 문서&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;Max-Age&lt;/code&gt;가 있으면 퍼시스턴스 쿠키(지정 시간까지 유효), 없으면 세션 쿠키(브라우저 닫힐 때 없어짐). 값이 0이나 음수면 쿠키가 삭제됨.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;HttpOnly&lt;/code&gt;를 true로 두면 클라이언트에서 읽을 수 없음&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;Expires&lt;/code&gt;는 구버전(IE등)을 위한 것, &lt;code&gt;Max-Age&lt;/code&gt;를 쓰자&lt;br&gt;&#xA;&lt;a href=&#34;https://mrcoles.com/blog/cookies-max-age-vs-expires/&#34;&gt;쿠키에서 Max-Age와 Expires의 차이&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;메인 도메인을 지정하면 서브도메인도 매칭된다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;Secure&lt;/code&gt;는 HTTPS를 강제한다&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;Path&lt;/code&gt; 는 &lt;code&gt;/&lt;/code&gt;를 쓰면 하위 매칭&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;도메인당 쿠키는 50개 이하, 최대 4KiB(실제로는 4000byte 라고 생각하는 게 편함) 으로 두는게 구형 브라우저에서도 문제가 없다. 실제론 이것보다 더 쓸 수 있다.&lt;br&gt;&#xA;&lt;a href=&#34;https://stackoverflow.com/questions/640938/what-is-the-maximum-size-of-a-web-browsers-cookies-key&#34;&gt;브라우저 쿠키의 최대 크기&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
 			<item>
 				<title>Go 로 WASM 해보기</title>
 				<link>https://ezaurum.com/2018/06/Go-%EB%A1%9C-WASM-%ED%95%B4%EB%B3%B4%EA%B8%B0/</link>
@@ -23,11 +30,25 @@
 				<description>&lt;p&gt;&lt;a href=&#34;https://webassembly.org&#34;&gt;WASM&lt;/a&gt;은 WebAssembly의 약어로, 용어자체에서 보둣, 웹에서 ASM을 돌려보자는 프로젝트이다.&lt;br&gt;&#xA;여러 장점이 있다고 하는데, 일단 가장 크게 느껴지는 건 익숙한 언어로 웹프로그래밍을 할 수 있을거라는 기대감이다.&lt;/p&gt;&#xA;&lt;p&gt;이미 &lt;a href=&#34;https://webassembly.org/roadmap&#34;&gt;대부분의 브라우저에서 지원&lt;/a&gt; 해 주고 있고, Go에서도 1.10버전부터 정식 지원한다고 한다.&lt;br&gt;&#xA;일단 검색해보니 &lt;a href=&#34;httsp://blog.lazyhacker.com/2018/06/go-with-webassembly-early-examples.html&#34;&gt;참고 포스트&lt;/a&gt;가 하나 나와서 따라 해 봤다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;새 버전 go를 받아서 컴파일한다.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;11버전부터니,  &lt;a href=&#34;https://github.com/golang/go&#34;&gt;Go 저장소&lt;/a&gt;에서 clone한다.&lt;br&gt;&#xA;&lt;code&gt;git clone https://github.com/golang/go&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;그 다음 src 에서 all.bash를 실행한다.&lt;br&gt;&#xA;&lt;code&gt;./all.bash&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;그럼 컴파일이 되고, ../bin에 go 가 생겨 있을 것이다. 당연하게도 컴파일 결과는 파일 하나다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;helloworld를 찍어본다.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;script src=&#34;https://gist.github.com/ezaurum/d9086bf463fcf42455eaca67c7fb5358.js&#34;&gt;&lt;/script&gt; &#xA;&lt;p&gt;컴파일은 새로 받은 go로 해야 한다. 결과 파일 이름을 test.wasm으로 하면 이후 단계에서 타이핑이 줄어든다.&lt;br&gt;&#xA;&lt;code&gt;GOOS=js GOARCH=wasm ./go build -o test.wasm test.go&lt;/code&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>oAuth 정리</title>
+				<link>https://ezaurum.com/2015/01/oAuth-%EC%A0%95%EB%A6%AC/</link>
+				<pubDate>Mon, 05 Jan 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2015/01/oAuth-%EC%A0%95%EB%A6%AC/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://gamedevforever.com/201&#34;&gt;OAuth를 통해 보는 안전한 통신 프로토콜의 조건&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://helloworld.naver.com/helloworld/24942&#34;&gt;oAuth와 춤을&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://oauth.net&#34;&gt;oAuth 공식 사이트&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>웹 프로그래머를 위한 서블릿 컨테이너의 이해</title>
 				<link>https://ezaurum.com/2013/05/%EC%9B%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%84%9C%EB%B8%94%EB%A6%BF-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%9D%98-%EC%9D%B4%ED%95%B4/</link>
 				<pubDate>Thu, 09 May 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/05/%EC%9B%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%84%9C%EB%B8%94%EB%A6%BF-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%9D%98-%EC%9D%B4%ED%95%B4/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.hanb.co.kr/ebook/look.html?isbn=9788979149685&#34;&gt;이 책&lt;/a&gt;의 감상문 쓰기 이벤트에 응모해서 쓴 감상.&lt;br&gt;&#xA;웹 개발자로서 일을 하면서도 항상 이 서블렛이라는 게 찜찜했다.&lt;br&gt;&#xA;얘도 분명히 JVM에서 돌아가는 프로그램일 뿐인데, 어쩐지 콘솔 프로그램과는 전혀 다른 규칙이 적용되는 것 같고, 시원스레 설명된 책도 찾기 힘들었다.&lt;br&gt;&#xA;그래서 문제가 생기면 장님 문고리 잡듯 어찌어찌 해결해 왔는데, 하고도 찜찜했다.&lt;br&gt;&#xA;마치 콘솔 프로그램과 웹 프로그램 사이에는 깊은 서블릿이라는 강이 펼쳐져 있는데 눈을 감았다 뜨면 건너편으로 건너만 갈 수 있을 뿐, 강은 한 번도 보지 못한 것과 같았다.&lt;br&gt;&#xA;거기에 이 책이 다리가 되어 주었다.&lt;br&gt;&#xA;초반의 꼼꼼한 HTTP 설명부터, 서블릿을 이해하기 위한 모든 기초설명까지 모두 담겨 있었다.&lt;br&gt;&#xA;실습해 볼 수 있는 코드가 있는 것도 좋았고, 연습문제도 적절했다.&lt;br&gt;&#xA;예제소스에 대한 github 링크 같은게 있으면 더 좋았을텐데 없는게 아쉬웠다.&lt;br&gt;&#xA;지금 진행하는 프로젝트에 활용도 할 수 있을것 같고, 읽기만 했는데도 어쩐지 실력이 늘어난 것 같은, 좋은 책 특유의 착각이 들게 해 주는 책이었다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>파일 이름에 하이픈을 써야 할까 언더라인을 써야 할까</title>
+				<link>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</link>
+				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
+				<description>&lt;p&gt;새로 JSP 파일 하나를 만들려고 보니 이름 짓는데서 막혔다.&lt;br&gt;&#xA;한 단어로 되어 있으면 괜찮은데 세 단어, 줄인다면 두 단어를 써야 할 상황이었다.&lt;br&gt;&#xA;카멜표기법은 일단 집어치우고(여러 문제는 집어치우고, java바깥에서는 너무 이상하다. 확실히.)&lt;br&gt;&#xA;어쨌건 그러면 표준에 맞추는 게 원칙.&lt;br&gt;&#xA;convention으로 처음 찾아본 &lt;a href=&#34;http://java.sun.com/developer/technicalArticles/javaserverpages/code_convention/&#34;&gt;sun의 코딩 컨벤션&lt;/a&gt;은 별 도움이 안 되었다&amp;hellip; 왜 파일 이름이라면서 확장자만 말하는건데.&lt;br&gt;&#xA;본격 vs 를 이용해 싸움을 시키자 역시나 이미 많은 사람들이 논의를 했었다.&lt;br&gt;&#xA;&lt;a href=&#34;http://pixelposition.com/hyphens-underscores/&#34;&gt;링크 1&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.codinghorror.com/blog/2006/04/of-spaces-underscores-and-dashes.html&#34;&gt;링크 2&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://superuser.com/questions/117130/what-character-to-separate-words-in-filenames-dashes-periods-underscores&#34;&gt;링크 3&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.mattcutts.com/blog/dashes-vs-underscores/&#34;&gt;링크 4&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;결론은. 대시(하이픈)을 쓰자. 언더라인은 시프트 누르기도 귀찮아&amp;hellip;.&lt;/strong&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>High Performance Javascript</title>
@@ -70,6 +91,13 @@
 				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
 				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>IP network 주소</title>
+				<link>https://ezaurum.com/2010/08/IP-network-%EC%A3%BC%EC%86%8C/</link>
+				<pubDate>Tue, 03 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/08/IP-network-%EC%A3%BC%EC%86%8C/</guid>
+				<description>&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/host.png&#34; alt=&#34;ip 주소 구조&#34; title=&#34;host&#34; width=&#34;480&#34; height=&#34;316&#34; class=&#34;alignnone size-full wp-image-1032&#34; /&gt;&#xD;&#xA;&lt;p&gt;0### ####.xxxx xxxx.xxxx xxxx.xxxx xxxx A class(0-127) 네트워크 2^7 -2개, 각 네트워크마다 호스트 2^24-2개&lt;br&gt;&#xA;10## ####.#### ####.xxxx xxxx.xxxx xxxx B class(128-191) 네트워크 2^14-2개, 각 네트워크마다  호스트 2^16-2개&lt;br&gt;&#xA;110# ####.#### ####.#### ####.xxxx xxxx C class(192-223) 네트워크 2^21-2개, 각 네트워크마다  호스트 2^8-2개&lt;/p&gt;&#xA;&lt;p&gt;각 위치마다 빠지는 두 개는 네트워크부(#로 표시된 것)와 호스트부(x로 표시된 것)0과 1로 채운 2가지.&lt;br&gt;&#xA;네트워크부를 모두 0으로 채운 것은 이 네트워크 그 자체를 의미한다고 한다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/791/index.htm&#34;&gt;RFC 791&lt;/a&gt;참조&lt;br&gt;&#xA;네트워크부를 1로 채운 것은 &lt;a href=&#34;http://en.wikipedia.org/wiki/Broadcast_address&#34;&gt;브로드 캐스트 주소&lt;/a&gt;로 쓰인다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/922/index.htm&#34;&gt;RFC 922 참조&lt;/a&gt; 127.0.0.1은 보통 localhost(this machine, 지금 사용하고 있는 바로 그 기계)를 의미한다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>외부 서버에서 프레임으로 문서를 읽게 하고 싶지 않을 때</title>

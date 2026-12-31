@@ -12,22 +12,29 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 12:16:39 +0900</lastBuildDate>
+			<lastBuildDate>Wed, 15 Aug 2018 23:15:09 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/ssh/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>매번 다시 찾아보는 명령어들</title>
-				<link>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</guid>
-				<description>&lt;p&gt;한 번 찾아서 쓰고, 잊어버리고, 다음에 또 찾는 명령어들이다. 2013년부터 하나씩 적어 둔 걸 모았다. 그 사이에 바뀐 것과 잘못 적어 둔 것은 고쳤다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;git&#34;&gt;Git&lt;/h2&gt;&#xA;&lt;h3 id=&#34;gitignore에-넣었는데-계속-잡힐-때&#34;&gt;.gitignore에 넣었는데 계속 잡힐 때&lt;/h3&gt;&#xA;&lt;p&gt;이미 커밋한 파일은 &lt;code&gt;.gitignore&lt;/code&gt;에 넣어도 계속 추적한다. 추적만 끊고 다시 넣는다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git rm -r --cached .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ignore 다시 적용&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;내 파일은 그대로 남는데, 다른 사람이 이 커밋을 받으면 추적을 끊은 파일이 지워진다. 설정 파일 같은 거면 미리 말해 줘야 한다. 파일이 몇 개 안 되면 &lt;code&gt;.&lt;/code&gt; 대신 그 파일만 적는 게 낫다.&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>여러 Github 계정 SSH로 접근</title>
 				<link>https://ezaurum.com/2018/08/%EC%97%AC%EB%9F%AC-Github-%EA%B3%84%EC%A0%95-SSH%EB%A1%9C-%EC%A0%91%EA%B7%BC/</link>
 				<pubDate>Wed, 15 Aug 2018 23:15:09 +0900</pubDate>
 				<guid>https://ezaurum.com/2018/08/%EC%97%AC%EB%9F%AC-Github-%EA%B3%84%EC%A0%95-SSH%EB%A1%9C-%EC%A0%91%EA%B7%BC/</guid>
 				<description>&lt;p&gt;Github 계정이 두 개 이상인 경우, ssh 로 접근하기 위해서는 좀 다른 세팅이 필요하다.&lt;br&gt;&#xA;&lt;a href=&#34;https://medium.com/@trionkidnapper/ssh-keys-with-multiple-github-accounts-c67db56f191e&#34;&gt;참고링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;1다른-이름으로-키를-하나-만든다&#34;&gt;1.다른 이름으로 키를 하나 만든다&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;ssh-keygen -t rsa -b 4096 -C “your_email@example.com”&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;이러면 파일 이름을 물어볼텐데, 그걸 적당히 다른 이름으로 지정해 준다.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;id_rsa_personal&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;뭐 이런 식으로&lt;/p&gt;&#xA;&lt;h3 id=&#34;2만든-키를-github-계정에-등록한다&#34;&gt;2.만든 키를 Github 계정에 등록한다.&lt;/h3&gt;&#xA;&lt;h3 id=&#34;3git-이-ssh-키를-인식하게-한다&#34;&gt;3.Git 이 ssh 키를 인식하게 한다&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;~/.ssh/config &#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Git 은 이 파일을 가지고 ssh 키를 인식한다.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Host other.github.com&#xA;HostName github.com&#xA;PreferredAuthentications publickey&#xA;IdentityFile ~/.ssh/id_rsa_personal&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;여기서 other.github.com 이 포인트. 원하는 이름으로 도메인을 지정한다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>jenkins-git 연동시 주의점</title>
+				<link>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;p&gt;git 서버에 public 키를 추가할 때, jenkins 유저로 들어가서 추가해야 함.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>scp만으로 git 서버에 key여럿 추가하기</title>
+				<link>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;del datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;&lt;a href=&#34;http://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;역시 누군가 뭘 해 놨을 줄 알았어.&lt;/del&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;다 필요 없는 짓이었다. ssh-copy-id 라는 명령어가&amp;hellip; OTL&amp;hellip; 역시 무식하면 몸이 고생.&lt;/ins&gt;&lt;br&gt;&#xA;&lt;code&gt;scp file_name &lt;a href=&#34;mailto:user@182.213.312.122&#34;&gt;user@182.213.312.122&lt;/a&gt;:path&lt;/code&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-06-17T12:37:17+00:00&#34;&gt;다 하고 나면 보안을 위해 파일 권한이 600으로 되어 있는지 확인할 것&lt;/ins&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/wiki.php/DocbookSgml/SSH-KLDP&#34;&gt;그 외 ssh에 대한 참고 링크&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

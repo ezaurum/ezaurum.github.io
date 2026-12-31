@@ -12,15 +12,15 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 12:16:39 +0900</lastBuildDate>
+			<lastBuildDate>Fri, 03 May 2013 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/redis/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>매번 다시 찾아보는 명령어들</title>
-				<link>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</guid>
-				<description>&lt;p&gt;한 번 찾아서 쓰고, 잊어버리고, 다음에 또 찾는 명령어들이다. 2013년부터 하나씩 적어 둔 걸 모았다. 그 사이에 바뀐 것과 잘못 적어 둔 것은 고쳤다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;git&#34;&gt;Git&lt;/h2&gt;&#xA;&lt;h3 id=&#34;gitignore에-넣었는데-계속-잡힐-때&#34;&gt;.gitignore에 넣었는데 계속 잡힐 때&lt;/h3&gt;&#xA;&lt;p&gt;이미 커밋한 파일은 &lt;code&gt;.gitignore&lt;/code&gt;에 넣어도 계속 추적한다. 추적만 끊고 다시 넣는다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git rm -r --cached .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ignore 다시 적용&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;내 파일은 그대로 남는데, 다른 사람이 이 커밋을 받으면 추적을 끊은 파일이 지워진다. 설정 파일 같은 거면 미리 말해 줘야 한다. 파일이 몇 개 안 되면 &lt;code&gt;.&lt;/code&gt; 대신 그 파일만 적는 게 낫다.&lt;/p&gt;</description>
+				<title>redis benchmark 사용법</title>
+				<link>https://ezaurum.com/2013/05/redis-benchmark-%EC%82%AC%EC%9A%A9%EB%B2%95/</link>
+				<pubDate>Fri, 03 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/redis-benchmark-%EC%82%AC%EC%9A%A9%EB%B2%95/</guid>
+				<description>&lt;p&gt;redis 실제 사용할 때 성능 체크를 해 보는 간단한 방법&lt;br&gt;&#xA;&lt;code&gt;$ ./redis-benchmark -n 30 -r 32 -d 1024 -c 1000&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;-n 반복 횟수&lt;br&gt;&#xA;-r 키 길이(바이트)&lt;br&gt;&#xA;-d 데이터 길이(바이트)&lt;br&gt;&#xA;-c 동접 클라이언트 갯수&lt;/p&gt;&#xA;&lt;p&gt;코어2 듀오, 램 2기가 리눅스 민트에서 실험해 본 결과 대충 1666 request/s 고, 17ms안에 모든 응답이 돌아왔다.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -12,15 +12,29 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 12:16:39 +0900</lastBuildDate>
+			<lastBuildDate>Fri, 03 Apr 2020 19:44:59 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/mysql/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>매번 다시 찾아보는 명령어들</title>
-				<link>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</guid>
-				<description>&lt;p&gt;한 번 찾아서 쓰고, 잊어버리고, 다음에 또 찾는 명령어들이다. 2013년부터 하나씩 적어 둔 걸 모았다. 그 사이에 바뀐 것과 잘못 적어 둔 것은 고쳤다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;git&#34;&gt;Git&lt;/h2&gt;&#xA;&lt;h3 id=&#34;gitignore에-넣었는데-계속-잡힐-때&#34;&gt;.gitignore에 넣었는데 계속 잡힐 때&lt;/h3&gt;&#xA;&lt;p&gt;이미 커밋한 파일은 &lt;code&gt;.gitignore&lt;/code&gt;에 넣어도 계속 추적한다. 추적만 끊고 다시 넣는다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git rm -r --cached .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ignore 다시 적용&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;내 파일은 그대로 남는데, 다른 사람이 이 커밋을 받으면 추적을 끊은 파일이 지워진다. 설정 파일 같은 거면 미리 말해 줘야 한다. 파일이 몇 개 안 되면 &lt;code&gt;.&lt;/code&gt; 대신 그 파일만 적는 게 낫다.&lt;/p&gt;</description>
+				<title>mysql 사용자 추가</title>
+				<link>https://ezaurum.com/2020/04/mysql-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B6%94%EA%B0%80/</link>
+				<pubDate>Fri, 03 Apr 2020 19:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/2020/04/mysql-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B6%94%EA%B0%80/</guid>
+				<description>&lt;h3 id=&#34;목적&#34;&gt;목적&lt;/h3&gt;&#xA;&lt;p&gt;mysql 사용자 및 DB 추가&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-mysql&#34; data-lang=&#34;mysql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;CREATE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;DATABASE&lt;/span&gt; example;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;CREATE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;USER&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;user_name&amp;#39;&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;@&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;%&amp;#39;&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;IDENTIFIED&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;pass-word&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GRANT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;ALL&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;PRIVILEGES&lt;/span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; example.&lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;TO&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;user_name&amp;#39;&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;@&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;%&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>mySQL 전역 설정 변경</title>
+				<link>https://ezaurum.com/2013/05/mySQL-%EC%A0%84%EC%97%AD-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/mySQL-%EC%A0%84%EC%97%AD-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD/</guid>
+				<description>&lt;p&gt;이상하게 utf8으로 바꾸는데 안 바뀌어서, session과 global 양 쪽을 다 바꾸었다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;SET GLOBAL character_set_client = &#34;utf8&#34;, character_set_connection = &#34;utf8&#34;, character_set_database = &#34;utf8&#34;, character_set_results = &#34;utf8&#34; , character_set_server = &#34;utf8&#34;, collation_connection = &#34;utf8_general_ci&#34;, collation_server = &#34;utf8_general_ci&#34;;&#xD;&#xA;SET SESSION character_set_client = &#34;utf8&#34;, character_set_connection = &#34;utf8&#34;, character_set_database = &#34;utf8&#34;, character_set_results = &#34;utf8&#34; , character_set_server = &#34;utf8&#34;, collation_connection = &#34;utf8_general_ci&#34;, collation_server = &#34;utf8_general_ci&#34;;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이유를 모르니 찜찜하지만&amp;hellip; 여튼 해결. 그런데 콘솔에서 접근하면 collation_connection은 여전히  latin1_swedish_ci 으로 뜬다&amp;hellip; 뭐지&amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AWS RDS 인코딩 UTF-8으로 설정</title>
+				<link>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</link>
+				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</guid>
+				<description>&lt;p&gt;파라마터를 바꾼 다음, DB인스턴스를 리셋해야 한다. 있던 걸 자동으로 바꿔주는 건 아니다.&lt;br&gt;&#xA;이미 있는 데이터는 뺀 다음 다시 넣든지 해야 할 듯. 지금은 데이터가 없는 상태라 새로 만들기만 함.&lt;br&gt;&#xA;&lt;a href=&#34;http://serverfault.com/questions/364773/mysql-5-5-character-encoding-in-amazon-rds&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;일단 파라마터 그룹을 하나 만든다. 변경해야 할 것은 다음과 같다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;character_set_client = utf8&#xD;&#xA;character_set_connection = utf8&#xD;&#xA;character_set_database = utf8&#xD;&#xA;character_set_results = utf8&#xD;&#xA;character_set_server = utf8&#xD;&#xA;collation_connection = utf8_general_ci&#xD;&#xA;collation_server = utf8_general_ci&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;파라마터 그룹을 이걸로 바꾸고, 리셋을 해 준다. 그러면 그 다음부터 들어가는 값은 UTF-8으로 들어가게 된다.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

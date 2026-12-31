@@ -12,15 +12,15 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 11:57:54 +0900</lastBuildDate>
+			<lastBuildDate>Thu, 08 Apr 2021 22:34:33 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/%EB%B9%84%EB%8F%99%EA%B8%B0/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>헷갈려서 적어 뒀던 것들</title>
-				<link>https://ezaurum.com/2026/12/%ED%97%B7%EA%B0%88%EB%A0%A4%EC%84%9C-%EC%A0%81%EC%96%B4-%EB%92%80%EB%8D%98-%EA%B2%83%EB%93%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/2026/12/%ED%97%B7%EA%B0%88%EB%A0%A4%EC%84%9C-%EC%A0%81%EC%96%B4-%EB%92%80%EB%8D%98-%EA%B2%83%EB%93%A4/</guid>
-				<description>&lt;p&gt;2008년부터 헷갈릴 때마다 한 줄씩 적어 둔 메모가 있었다. 흩어져 있던 걸 모으면서 다시 읽어 보니 틀린 것도 있어서 고쳤다. 틀린 채로 십 년 넘게 올려 둔 것도 있다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;인증과-인가&#34;&gt;인증과 인가&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;인증(Authentication)은 누가 &amp;ldquo;내가 장동건인데~&amp;ldquo;라고 했을 때 진짜 장동건인지 확인하는 거다.&lt;/li&gt;&#xA;&lt;li&gt;인가(Authorization)는 그 사람이 그걸 해도 되는지 확인하는 거다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;예전 글에는 영어를 서로 바꿔 적어 놨다. 헷갈리지 말자고 쓴 글이었는데.&lt;/p&gt;&#xA;&lt;p&gt;HTTP 상태 코드도 헷갈리게 되어 있다. 401은 이름이 Unauthorized인데 인증이 안 됐다는 뜻이고, 누군지는 아는데 권한이 없으면 403 Forbidden이다.&lt;/p&gt;</description>
+				<title>Async/Sync vs Block/Non-Block</title>
+				<link>https://ezaurum.com/study/async-sync-vs-block-non-block/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/study/async-sync-vs-block-non-block/</guid>
+				<description>&lt;p&gt;옛날에 어느 N사 면접에서 나온 질문인데 대답이 명확하게 나오지 않아서 나중에 알아봐야지 하다가 말았던 것.&lt;/p&gt;&#xA;&lt;p&gt;결론은 결국 영어 공부였다. Async/Sync - Block/Non-Block 의 의미를 이해하면 될 문제였던 것.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;blocknon-block&#34;&gt;Block/Non-Block&lt;/h2&gt;&#xA;&lt;p&gt;Block/Non-Block 은 프로시저의 실행이 멈추는가를 표현하는 용어다.&lt;/p&gt;&#xA;&lt;p&gt;실행 중인 프로시저A가 다른 프로시저B를 호출 할 때, 호출된 프로시저B가 자기가 끝날 때까지 A 를 멈추면(Block) Block이고 안 멈추면(Non-Block) Non-Block이다.&lt;/p&gt;&#xA;&lt;p&gt;실제 구현된 프로그램 함수로 생각한다면 호출된 함수가 모든 작업이 끝난 다음에 return 하냐 작업이 끝나기 전에 return 하냐 하는 것을 생각하면 되겠다.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

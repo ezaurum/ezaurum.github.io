@@ -12,16 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 12:16:39 +0900</lastBuildDate>
+			<lastBuildDate>Wed, 17 Jan 2024 00:00:00 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/linux/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>매번 다시 찾아보는 명령어들</title>
-				<link>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</guid>
-				<description>&lt;p&gt;한 번 찾아서 쓰고, 잊어버리고, 다음에 또 찾는 명령어들이다. 2013년부터 하나씩 적어 둔 걸 모았다. 그 사이에 바뀐 것과 잘못 적어 둔 것은 고쳤다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;git&#34;&gt;Git&lt;/h2&gt;&#xA;&lt;h3 id=&#34;gitignore에-넣었는데-계속-잡힐-때&#34;&gt;.gitignore에 넣었는데 계속 잡힐 때&lt;/h3&gt;&#xA;&lt;p&gt;이미 커밋한 파일은 &lt;code&gt;.gitignore&lt;/code&gt;에 넣어도 계속 추적한다. 추적만 끊고 다시 넣는다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git rm -r --cached .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ignore 다시 적용&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;내 파일은 그대로 남는데, 다른 사람이 이 커밋을 받으면 추적을 끊은 파일이 지워진다. 설정 파일 같은 거면 미리 말해 줘야 한다. 파일이 몇 개 안 되면 &lt;code&gt;.&lt;/code&gt; 대신 그 파일만 적는 게 낫다.&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>Arch linux i3 환경에서 워크 스페이스 설정</title>
 				<link>https://ezaurum.com/2024/01/Arch-linux-i3-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%8C%ED%81%AC-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%84%A4%EC%A0%95/</link>
@@ -42,6 +35,48 @@
 				<pubDate>Sun, 10 Nov 2019 16:17:30 +0900</pubDate>
 				<guid>https://ezaurum.com/2019/11/Install-Arch-Linux/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;https://www.archlinux.org/&#34;&gt;아치 리눅스&lt;/a&gt;는 가볍고 이것저것 변경하기 좋은 리눅스 배포판이다.&lt;/p&gt;&#xA;&lt;h1 id=&#34;설치-전-준비물&#34;&gt;설치 전 준비물&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;USB, CD 등 부팅할 물건&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.archlinux.org/download/&#34;&gt;ISO 이미지&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;인터넷, 가능하면 유선환경을 추천(WIFI가 안 되는 경우가 있음)&lt;/li&gt;&#xA;&lt;li&gt;설치 중 문제해결을 위한 추가PC or 스마트폰&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://wiki.archlinux.org/index.php/Installation_guide_(%ED%95%9C%EA%B5%AD%EC%96%B4)&#34;&gt;아치 리눅스 설치 한국어 가이드&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;설치&#34;&gt;설치&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-이미지-usb에-굽기&#34;&gt;1. 이미지 usb에 굽기&lt;/h2&gt;&#xA;&lt;p&gt;일단 &lt;code&gt;lsblk&lt;/code&gt; 로 usb의 경로를 알아낸다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sda           8:0    &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;  14.9G  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; disk &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─sda1        8:1    &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;   609M  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part /run/media/ezaurum/ARCH_201905&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─sda2        8:2    &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;    64M  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nvme0n1     259:0    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; 953.9G  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; disk &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─nvme0n1p1 259:1    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;   500M  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─nvme0n1p2 259:2    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; 452.2G  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─nvme0n1p3 259:3    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;   512M  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part /boot&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─nvme0n1p4 259:4    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;     1K  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part &#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─nvme0n1p5 259:5    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; 492.7G  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part /&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─nvme0n1p6 259:6    &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;     8G  &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; part &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;SWAP&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;그러면 &lt;code&gt;dd&lt;/code&gt;를 이용해서 usb에 설치한다. sda대신 자기 환경에 맞춰서 경로를 변경해야 함&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>jenkins-git 연동시 주의점</title>
+				<link>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;p&gt;git 서버에 public 키를 추가할 때, jenkins 유저로 들어가서 추가해야 함.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>scp만으로 git 서버에 key여럿 추가하기</title>
+				<link>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;del datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;&lt;a href=&#34;http://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;역시 누군가 뭘 해 놨을 줄 알았어.&lt;/del&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;다 필요 없는 짓이었다. ssh-copy-id 라는 명령어가&amp;hellip; OTL&amp;hellip; 역시 무식하면 몸이 고생.&lt;/ins&gt;&lt;br&gt;&#xA;&lt;code&gt;scp file_name &lt;a href=&#34;mailto:user@182.213.312.122&#34;&gt;user@182.213.312.122&lt;/a&gt;:path&lt;/code&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-06-17T12:37:17+00:00&#34;&gt;다 하고 나면 보안을 위해 파일 권한이 600으로 되어 있는지 확인할 것&lt;/ins&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/wiki.php/DocbookSgml/SSH-KLDP&#34;&gt;그 외 ssh에 대한 참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>json 요청 보내기</title>
+				<link>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</link>
+				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;code&gt;curl -v -H &amp;ldquo;Accept: application/json&amp;rdquo; -H &amp;ldquo;Content-type: application/json&amp;rdquo; -X POST -d &amp;lsquo;{&amp;ldquo;email&amp;rdquo;:&amp;ldquo;abesteail@mailcom&amp;rdquo;,&amp;ldquo;password&amp;rdquo;:&amp;ldquo;234234&amp;rdquo;}&amp;rsquo;  http://localhost:8080/json&lt;/code&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>bash 셀에서 변수 사용</title>
+				<link>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</guid>
+				<description>&lt;pre&gt;&lt;code&gt;#!/bin/sh -e&#xD;&#xA;TODAY=`date -u +%Y%m%d`&#xD;&#xA;REDIS_HOME=&#34;/usr/redis-2.6.13/src&#34;&#xD;&#xA;fileName=&#34;redis-&#34;$TODAY&#34;.log&#34;&#xD;&#xA;$REDIS_HOME/redis-server &amp;gt;&amp;gt; $REDIS_HOME/$fileName &amp;amp;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;보시다시피 그냥 변수이름=값 해주면 쓸 수 있고, $를 붙이면 값을 받아오고, 문자열과는 붙여놓으면 자동으로 달라붙는다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Raspberry pi에 개발서버 셋팅</title>
+				<link>https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/</guid>
+				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다.&#xD;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/R4VovMDnsIE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xD;&#xA;동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다.&#xD;&#xA;파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시작하질 않아서 새로 파티션을 만들 때 이상한 위치가 잡혀서 숫자를 입력해 줘야 했다.&#xD;&#xA;sd카드를 빠른 걸 샀더니 의외로 금방 끝났다. 동영상은 4mb/s인데 내 껀 29.9mb/s...&#xD;&#xA;타이핑이 힘든 경우 &lt;a href=&#34;http://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition&#34;&gt;여기&lt;/a&gt;에서 복사.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&#xD;&#xA;초기 셋팅 &lt;a href=&#34;http://sonhc.tistory.com/433&#34;&gt;참고 링크&lt;/a&gt; 이거 따라서 다 했다. 여기서는 ssh를 설정했는데 나는 그냥 꽂고 ssh로 연결하니까 되더라. 설정이 달라진건지 내가 하고 잊은건지...&#xD;&#xA;rasp-config를 실행해서 해도 어지간한 건 다 되었다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;일단 이러면 제일 기초적인 건 끝난다.</description>
+			</item>
+			<item>
+				<title>리눅스 콘솔에서 한글이 안 될 때</title>
+				<link>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</guid>
+				<description>&lt;p&gt;locale 값이 다 정상인데 화면에 한글이 다 깨져서 나온다면, 한글이 확실히 되는 OS에서 ssh 등으로 접속해 보라.&lt;/p&gt;&#xA;&lt;p&gt;OTL&amp;hellip;. 어차피 ssh로 접속해서만 쓸 건데&amp;hellip; 몇 시간 소모한 거지.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

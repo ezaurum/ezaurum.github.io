@@ -12,261 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 16:20:04 +0900</lastBuildDate>
+			<lastBuildDate>Sat, 26 Dec 2026 00:49:12 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>javascript</title>
-				<link>https://ezaurum.com/tags/javascript/</link>
-				<pubDate>Thu, 31 Dec 2026 16:20:04 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/javascript/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>sweep-line</title>
-				<link>https://ezaurum.com/tags/sweep-line/</link>
-				<pubDate>Thu, 31 Dec 2026 16:20:04 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/sweep-line/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>알고리즘</title>
-				<link>https://ezaurum.com/tags/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/</link>
-				<pubDate>Thu, 31 Dec 2026 16:20:04 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>c</title>
-				<link>https://ezaurum.com/tags/c/</link>
-				<pubDate>Thu, 31 Dec 2026 16:19:04 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/c/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>정렬</title>
-				<link>https://ezaurum.com/tags/%EC%A0%95%EB%A0%AC/</link>
-				<pubDate>Thu, 31 Dec 2026 16:19:04 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%A0%95%EB%A0%AC/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>casting-spels</title>
-				<link>https://ezaurum.com/tags/casting-spels/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/casting-spels/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>LISP</title>
-				<link>https://ezaurum.com/tags/LISP/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/LISP/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>게임</title>
-				<link>https://ezaurum.com/tags/%EA%B2%8C%EC%9E%84/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EA%B2%8C%EC%9E%84/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>매크로</title>
-				<link>https://ezaurum.com/tags/%EB%A7%A4%ED%81%AC%EB%A1%9C/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%A7%A4%ED%81%AC%EB%A1%9C/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>번역</title>
-				<link>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>함수형 프로그래밍</title>
-				<link>https://ezaurum.com/tags/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D/</link>
-				<pubDate>Thu, 31 Dec 2026 13:28:33 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>aws</title>
-				<link>https://ezaurum.com/tags/aws/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/aws/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>cloudflare</title>
-				<link>https://ezaurum.com/tags/cloudflare/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/cloudflare/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>CloudFront</title>
-				<link>https://ezaurum.com/tags/CloudFront/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/CloudFront/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>EC2</title>
-				<link>https://ezaurum.com/tags/EC2/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/EC2/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>ecs</title>
-				<link>https://ezaurum.com/tags/ecs/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/ecs/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>RDS</title>
-				<link>https://ezaurum.com/tags/RDS/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/RDS/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>S3</title>
-				<link>https://ezaurum.com/tags/S3/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/S3/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>버그일기</title>
-				<link>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8%EC%9D%BC%EA%B8%B0/</link>
-				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8%EC%9D%BC%EA%B8%B0/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>bash</title>
-				<link>https://ezaurum.com/tags/bash/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/bash/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>curl</title>
-				<link>https://ezaurum.com/tags/curl/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/curl/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>git</title>
-				<link>https://ezaurum.com/tags/git/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/git/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>linux</title>
-				<link>https://ezaurum.com/tags/linux/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/linux/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>mysql</title>
-				<link>https://ezaurum.com/tags/mysql/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/mysql/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>redis</title>
-				<link>https://ezaurum.com/tags/redis/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/redis/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>ssh</title>
-				<link>https://ezaurum.com/tags/ssh/</link>
-				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/ssh/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>HTTP</title>
-				<link>https://ezaurum.com/tags/HTTP/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/HTTP/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>개발</title>
-				<link>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>공부</title>
-				<link>https://ezaurum.com/tags/%EA%B3%B5%EB%B6%80/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EA%B3%B5%EB%B6%80/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>비동기</title>
-				<link>https://ezaurum.com/tags/%EB%B9%84%EB%8F%99%EA%B8%B0/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%B9%84%EB%8F%99%EA%B8%B0/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>소켓</title>
-				<link>https://ezaurum.com/tags/%EC%86%8C%EC%BC%93/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%86%8C%EC%BC%93/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>이름</title>
-				<link>https://ezaurum.com/tags/%EC%9D%B4%EB%A6%84/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%9D%B4%EB%A6%84/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>인가</title>
-				<link>https://ezaurum.com/tags/%EC%9D%B8%EA%B0%80/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%9D%B8%EA%B0%80/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>인증</title>
-				<link>https://ezaurum.com/tags/%EC%9D%B8%EC%A6%9D/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%9D%B8%EC%A6%9D/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>쿠키</title>
-				<link>https://ezaurum.com/tags/%EC%BF%A0%ED%82%A4/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%BF%A0%ED%82%A4/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>포인터</title>
-				<link>https://ezaurum.com/tags/%ED%8F%AC%EC%9D%B8%ED%84%B0/</link>
-				<pubDate>Thu, 31 Dec 2026 11:57:54 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%8F%AC%EC%9D%B8%ED%84%B0/</guid>
-				<description></description>
-			</item>
 			<item>
 				<title>AI</title>
 				<link>https://ezaurum.com/tags/AI/</link>
@@ -286,6 +34,13 @@
 				<link>https://ezaurum.com/tags/Playwright/</link>
 				<pubDate>Sat, 26 Dec 2026 00:49:12 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/Playwright/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>개발</title>
+				<link>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</link>
+				<pubDate>Sat, 26 Dec 2026 00:49:12 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B0%9C%EB%B0%9C/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -345,6 +100,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title>linux</title>
+				<link>https://ezaurum.com/tags/linux/</link>
+				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/linux/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>tmux</title>
 				<link>https://ezaurum.com/tags/tmux/</link>
 				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
@@ -356,6 +118,181 @@
 				<link>https://ezaurum.com/tags/workspace/</link>
 				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/workspace/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>따라하기</title>
+				<link>https://ezaurum.com/tags/%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Tue, 06 Sep 2022 13:16:42 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>레시피</title>
+				<link>https://ezaurum.com/tags/%EB%A0%88%EC%8B%9C%ED%94%BC/</link>
+				<pubDate>Tue, 06 Sep 2022 13:16:42 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%A0%88%EC%8B%9C%ED%94%BC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>정리</title>
+				<link>https://ezaurum.com/tags/%EC%A0%95%EB%A6%AC/</link>
+				<pubDate>Tue, 06 Sep 2022 13:16:42 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A0%95%EB%A6%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>한줄정리</title>
+				<link>https://ezaurum.com/tags/%ED%95%9C%EC%A4%84%EC%A0%95%EB%A6%AC/</link>
+				<pubDate>Tue, 06 Sep 2022 13:16:42 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%95%9C%EC%A4%84%EC%A0%95%EB%A6%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Blocking</title>
+				<link>https://ezaurum.com/tags/Blocking/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/Blocking/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programming</title>
+				<link>https://ezaurum.com/tags/Programming/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/Programming/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>공부</title>
+				<link>https://ezaurum.com/tags/%EA%B3%B5%EB%B6%80/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B3%B5%EB%B6%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>멀티쓰레드</title>
+				<link>https://ezaurum.com/tags/%EB%A9%80%ED%8B%B0%EC%93%B0%EB%A0%88%EB%93%9C/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%A9%80%ED%8B%B0%EC%93%B0%EB%A0%88%EB%93%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>비동기</title>
+				<link>https://ezaurum.com/tags/%EB%B9%84%EB%8F%99%EA%B8%B0/</link>
+				<pubDate>Thu, 08 Apr 2021 22:34:33 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%B9%84%EB%8F%99%EA%B8%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sweep</title>
+				<link>https://ezaurum.com/tags/Sweep/</link>
+				<pubDate>Thu, 18 Mar 2021 13:49:20 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/Sweep/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>알고리즘</title>
+				<link>https://ezaurum.com/tags/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/</link>
+				<pubDate>Thu, 18 Mar 2021 13:49:20 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>줄세우기</title>
+				<link>https://ezaurum.com/tags/%EC%A4%84%EC%84%B8%EC%9A%B0%EA%B8%B0/</link>
+				<pubDate>Thu, 18 Mar 2021 13:49:20 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A4%84%EC%84%B8%EC%9A%B0%EA%B8%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>fk</title>
+				<link>https://ezaurum.com/tags/fk/</link>
+				<pubDate>Sun, 31 Jan 2021 13:11:01 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/fk/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>sql</title>
+				<link>https://ezaurum.com/tags/sql/</link>
+				<pubDate>Sun, 31 Jan 2021 13:11:01 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/sql/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>버그</title>
+				<link>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8/</link>
+				<pubDate>Sun, 31 Jan 2021 13:11:01 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>회고</title>
+				<link>https://ezaurum.com/tags/%ED%9A%8C%EA%B3%A0/</link>
+				<pubDate>Sun, 31 Jan 2021 13:11:01 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%9A%8C%EA%B3%A0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>cli</title>
+				<link>https://ezaurum.com/tags/cli/</link>
+				<pubDate>Sun, 14 Jun 2020 18:56:25 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/cli/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>스크린캡처</title>
+				<link>https://ezaurum.com/tags/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%BA%A1%EC%B2%98/</link>
+				<pubDate>Sun, 14 Jun 2020 18:56:25 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%BA%A1%EC%B2%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>cloudflare</title>
+				<link>https://ezaurum.com/tags/cloudflare/</link>
+				<pubDate>Wed, 13 May 2020 15:20:35 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/cloudflare/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>forwarding</title>
+				<link>https://ezaurum.com/tags/forwarding/</link>
+				<pubDate>Wed, 13 May 2020 15:20:35 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/forwarding/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>pagerule</title>
+				<link>https://ezaurum.com/tags/pagerule/</link>
+				<pubDate>Wed, 13 May 2020 15:20:35 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/pagerule/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>grep</title>
+				<link>https://ezaurum.com/tags/grep/</link>
+				<pubDate>Sun, 19 Apr 2020 20:41:52 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/grep/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>xargs</title>
+				<link>https://ezaurum.com/tags/xargs/</link>
+				<pubDate>Sun, 19 Apr 2020 20:41:52 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/xargs/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>문자열 검색</title>
+				<link>https://ezaurum.com/tags/%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89/</link>
+				<pubDate>Sun, 19 Apr 2020 20:41:52 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B2%80%EC%83%89/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>mysql</title>
+				<link>https://ezaurum.com/tags/mysql/</link>
+				<pubDate>Fri, 03 Apr 2020 19:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/mysql/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -380,24 +317,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>따라하기</title>
-				<link>https://ezaurum.com/tags/%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Tue, 31 Mar 2020 22:14:16 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%94%B0%EB%9D%BC%ED%95%98%EA%B8%B0/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>레시피</title>
-				<link>https://ezaurum.com/tags/%EB%A0%88%EC%8B%9C%ED%94%BC/</link>
-				<pubDate>Tue, 31 Mar 2020 22:14:16 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%A0%88%EC%8B%9C%ED%94%BC/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>정리</title>
-				<link>https://ezaurum.com/tags/%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Tue, 31 Mar 2020 22:14:16 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%A0%95%EB%A6%AC/</guid>
+				<title>javascript</title>
+				<link>https://ezaurum.com/tags/javascript/</link>
+				<pubDate>Thu, 26 Mar 2020 02:00:18 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/javascript/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -412,13 +335,6 @@
 				<link>https://ezaurum.com/tags/vue/</link>
 				<pubDate>Thu, 26 Mar 2020 02:00:18 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/vue/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>한줄정리</title>
-				<link>https://ezaurum.com/tags/%ED%95%9C%EC%A4%84%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Thu, 26 Mar 2020 02:00:18 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%95%9C%EC%A4%84%EC%A0%95%EB%A6%AC/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -443,6 +359,34 @@
 				<description></description>
 			</item>
 			<item>
+				<title>aws</title>
+				<link>https://ezaurum.com/tags/aws/</link>
+				<pubDate>Wed, 25 Mar 2020 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/aws/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cloudwatch</title>
+				<link>https://ezaurum.com/tags/Cloudwatch/</link>
+				<pubDate>Wed, 25 Mar 2020 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/Cloudwatch/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>cookie</title>
+				<link>https://ezaurum.com/tags/cookie/</link>
+				<pubDate>Wed, 04 Mar 2020 16:04:22 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/cookie/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>web</title>
+				<link>https://ezaurum.com/tags/web/</link>
+				<pubDate>Wed, 04 Mar 2020 16:04:22 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/web/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>i3wm</title>
 				<link>https://ezaurum.com/tags/i3wm/</link>
 				<pubDate>Fri, 10 Jan 2020 16:17:30 +0900</pubDate>
@@ -454,6 +398,111 @@
 				<link>https://ezaurum.com/tags/linux-desktop/</link>
 				<pubDate>Fri, 10 Jan 2020 16:17:30 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/linux-desktop/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>CloudFront</title>
+				<link>https://ezaurum.com/tags/CloudFront/</link>
+				<pubDate>Fri, 21 Jun 2019 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/CloudFront/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>PWA</title>
+				<link>https://ezaurum.com/tags/PWA/</link>
+				<pubDate>Fri, 21 Jun 2019 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/PWA/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>S3</title>
+				<link>https://ezaurum.com/tags/S3/</link>
+				<pubDate>Fri, 21 Jun 2019 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/S3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Website</title>
+				<link>https://ezaurum.com/tags/Website/</link>
+				<pubDate>Fri, 21 Jun 2019 09:44:59 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/Website/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AccessDenied</title>
+				<link>https://ezaurum.com/tags/AccessDenied/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/AccessDenied/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>bug</title>
+				<link>https://ezaurum.com/tags/bug/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/bug/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>DB</title>
+				<link>https://ezaurum.com/tags/DB/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/DB/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>max_connection</title>
+				<link>https://ezaurum.com/tags/max_connection/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/max_connection/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>RDS</title>
+				<link>https://ezaurum.com/tags/RDS/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/RDS/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>too many connection</title>
+				<link>https://ezaurum.com/tags/too-many-connection/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/too-many-connection/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>tx</title>
+				<link>https://ezaurum.com/tags/tx/</link>
+				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/tx/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>csv</title>
+				<link>https://ezaurum.com/tags/csv/</link>
+				<pubDate>Sun, 12 May 2019 01:54:01 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/csv/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>deploy</title>
+				<link>https://ezaurum.com/tags/deploy/</link>
+				<pubDate>Sat, 27 Apr 2019 11:38:00 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/deploy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>docker</title>
+				<link>https://ezaurum.com/tags/docker/</link>
+				<pubDate>Sat, 27 Apr 2019 11:38:00 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/docker/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ecs</title>
+				<link>https://ezaurum.com/tags/ecs/</link>
+				<pubDate>Sat, 27 Apr 2019 11:38:00 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/ecs/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -499,31 +548,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>버그</title>
-				<link>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8/</link>
-				<pubDate>Fri, 02 Nov 2018 02:08:41 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EB%B2%84%EA%B7%B8/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>회고</title>
-				<link>https://ezaurum.com/tags/%ED%9A%8C%EA%B3%A0/</link>
-				<pubDate>Fri, 02 Nov 2018 02:08:41 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%9A%8C%EA%B3%A0/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>304</title>
 				<link>https://ezaurum.com/tags/304/</link>
 				<pubDate>Wed, 19 Sep 2018 11:42:38 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/304/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>bug</title>
-				<link>https://ezaurum.com/tags/bug/</link>
-				<pubDate>Wed, 19 Sep 2018 11:42:38 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/bug/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -548,17 +576,17 @@
 				<description></description>
 			</item>
 			<item>
+				<title>ssh</title>
+				<link>https://ezaurum.com/tags/ssh/</link>
+				<pubDate>Wed, 15 Aug 2018 23:15:09 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/ssh/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>wasm</title>
 				<link>https://ezaurum.com/tags/wasm/</link>
 				<pubDate>Wed, 27 Jun 2018 14:46:48 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/wasm/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>web</title>
-				<link>https://ezaurum.com/tags/web/</link>
-				<pubDate>Wed, 27 Jun 2018 14:46:48 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/web/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -573,6 +601,20 @@
 				<link>https://ezaurum.com/tags/VueJS/</link>
 				<pubDate>Tue, 08 May 2018 00:16:20 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/VueJS/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>document</title>
+				<link>https://ezaurum.com/tags/document/</link>
+				<pubDate>Tue, 01 May 2018 23:36:26 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/document/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>gorm</title>
+				<link>https://ezaurum.com/tags/gorm/</link>
+				<pubDate>Tue, 01 May 2018 23:36:26 +0900</pubDate>
+				<guid>https://ezaurum.com/tags/gorm/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -723,6 +765,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title>parameter</title>
+				<link>https://ezaurum.com/tags/parameter/</link>
+				<pubDate>Fri, 29 Dec 2017 19:36:26 +0700</pubDate>
+				<guid>https://ezaurum.com/tags/parameter/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>지역정보</title>
 				<link>https://ezaurum.com/tags/%EC%A7%80%EC%97%AD%EC%A0%95%EB%B3%B4/</link>
 				<pubDate>Mon, 18 Dec 2017 17:22:52 +0700</pubDate>
@@ -772,6 +821,48 @@
 				<description></description>
 			</item>
 			<item>
+				<title>error</title>
+				<link>https://ezaurum.com/tags/error/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/error/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>exception</title>
+				<link>https://ezaurum.com/tags/exception/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/exception/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>에러</title>
+				<link>https://ezaurum.com/tags/%EC%97%90%EB%9F%AC/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%97%90%EB%9F%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>익셉션</title>
+				<link>https://ezaurum.com/tags/%EC%9D%B5%EC%85%89%EC%85%98/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%B5%EC%85%89%EC%85%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>패킷</title>
+				<link>https://ezaurum.com/tags/%ED%8C%A8%ED%82%B7/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%8C%A8%ED%82%B7/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>프로젝트</title>
+				<link>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/</link>
+				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>boracay</title>
 				<link>https://ezaurum.com/tags/boracay/</link>
 				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
@@ -804,6 +895,13 @@
 				<link>https://ezaurum.com/tags/%ED%9E%90%EB%A7%81/</link>
 				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/%ED%9E%90%EB%A7%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>c</title>
+				<link>https://ezaurum.com/tags/c/</link>
+				<pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/c/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -842,6 +940,27 @@
 				<description></description>
 			</item>
 			<item>
+				<title>mongodb</title>
+				<link>https://ezaurum.com/tags/mongodb/</link>
+				<pubDate>Mon, 09 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/mongodb/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>nosql</title>
+				<link>https://ezaurum.com/tags/nosql/</link>
+				<pubDate>Mon, 09 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/nosql/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>query</title>
+				<link>https://ezaurum.com/tags/query/</link>
+				<pubDate>Mon, 09 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/query/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>ArgumentException</title>
 				<link>https://ezaurum.com/tags/ArgumentException/</link>
 				<pubDate>Thu, 05 Feb 2015 00:00:00 +0000</pubDate>
@@ -863,6 +982,27 @@
 				<description></description>
 			</item>
 			<item>
+				<title>oauth</title>
+				<link>https://ezaurum.com/tags/oauth/</link>
+				<pubDate>Mon, 05 Jan 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/oauth/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>커링</title>
+				<link>https://ezaurum.com/tags/%EC%BB%A4%EB%A7%81/</link>
+				<pubDate>Thu, 25 Dec 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%BB%A4%EB%A7%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>해결법</title>
+				<link>https://ezaurum.com/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/</link>
+				<pubDate>Wed, 24 Dec 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>c-sharp</title>
 				<link>https://ezaurum.com/tags/c-sharp/</link>
 				<pubDate>Fri, 05 Dec 2014 00:00:00 +0000</pubDate>
@@ -874,13 +1014,6 @@
 				<link>https://ezaurum.com/tags/cross-thread/</link>
 				<pubDate>Fri, 05 Dec 2014 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/cross-thread/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Programming</title>
-				<link>https://ezaurum.com/tags/Programming/</link>
-				<pubDate>Fri, 05 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/tags/Programming/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -912,10 +1045,24 @@
 				<description></description>
 			</item>
 			<item>
-				<title>해결법</title>
-				<link>https://ezaurum.com/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/</link>
-				<pubDate>Mon, 01 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%95%B4%EA%B2%B0%EB%B2%95/</guid>
+				<title>CRUD</title>
+				<link>https://ezaurum.com/tags/CRUD/</link>
+				<pubDate>Mon, 18 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/CRUD/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>POST</title>
+				<link>https://ezaurum.com/tags/POST/</link>
+				<pubDate>Mon, 18 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/POST/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>put</title>
+				<link>https://ezaurum.com/tags/put/</link>
+				<pubDate>Mon, 18 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/put/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -933,6 +1080,48 @@
 				<description></description>
 			</item>
 			<item>
+				<title>definition</title>
+				<link>https://ezaurum.com/tags/definition/</link>
+				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/definition/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>목적</title>
+				<link>https://ezaurum.com/tags/%EB%AA%A9%EC%A0%81/</link>
+				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%AA%A9%EC%A0%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>이름</title>
+				<link>https://ezaurum.com/tags/%EC%9D%B4%EB%A6%84/</link>
+				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%B4%EB%A6%84/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>정의</title>
+				<link>https://ezaurum.com/tags/%EC%A0%95%EC%9D%98/</link>
+				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A0%95%EC%9D%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>패턴</title>
+				<link>https://ezaurum.com/tags/%ED%8C%A8%ED%84%B4/</link>
+				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%8C%A8%ED%84%B4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>.gitconfig</title>
+				<link>https://ezaurum.com/tags/.gitconfig/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/.gitconfig/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>AcceptAsync</title>
 				<link>https://ezaurum.com/tags/AcceptAsync/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
@@ -940,10 +1129,52 @@
 				<description></description>
 			</item>
 			<item>
+				<title>authentication</title>
+				<link>https://ezaurum.com/tags/authentication/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/authentication/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>authorization</title>
+				<link>https://ezaurum.com/tags/authorization/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/authorization/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Backup</title>
+				<link>https://ezaurum.com/tags/Backup/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/Backup/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>bundle</title>
+				<link>https://ezaurum.com/tags/bundle/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/bundle/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>collection</title>
 				<link>https://ezaurum.com/tags/collection/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/collection/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>date</title>
+				<link>https://ezaurum.com/tags/date/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/date/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>git</title>
+				<link>https://ezaurum.com/tags/git/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/git/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -975,6 +1206,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title>key</title>
+				<link>https://ezaurum.com/tags/key/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/key/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>list</title>
 				<link>https://ezaurum.com/tags/list/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
@@ -989,6 +1227,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title>pageant</title>
+				<link>https://ezaurum.com/tags/pageant/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/pageant/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>socket</title>
 				<link>https://ezaurum.com/tags/socket/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
@@ -1000,6 +1245,27 @@
 				<link>https://ezaurum.com/tags/SocketAsyncEventArgs/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/SocketAsyncEventArgs/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>sourcetree</title>
+				<link>https://ezaurum.com/tags/sourcetree/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/sourcetree/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>인가</title>
+				<link>https://ezaurum.com/tags/%EC%9D%B8%EA%B0%80/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%B8%EA%B0%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>인증</title>
+				<link>https://ezaurum.com/tags/%EC%9D%B8%EC%A6%9D/</link>
+				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%B8%EC%A6%9D/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -1066,6 +1332,55 @@
 				<description></description>
 			</item>
 			<item>
+				<title>authrized_keys</title>
+				<link>https://ezaurum.com/tags/authrized_keys/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/authrized_keys/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>jenkins</title>
+				<link>https://ezaurum.com/tags/jenkins/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/jenkins/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>scp</title>
+				<link>https://ezaurum.com/tags/scp/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/scp/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ssh-copy-id</title>
+				<link>https://ezaurum.com/tags/ssh-copy-id/</link>
+				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/ssh-copy-id/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>curl</title>
+				<link>https://ezaurum.com/tags/curl/</link>
+				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/curl/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>json request</title>
+				<link>https://ezaurum.com/tags/json-request/</link>
+				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/json-request/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>request</title>
+				<link>https://ezaurum.com/tags/request/</link>
+				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/request/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Servlet</title>
 				<link>https://ezaurum.com/tags/Servlet/</link>
 				<pubDate>Thu, 09 May 2013 00:00:00 +0000</pubDate>
@@ -1080,6 +1395,104 @@
 				<description></description>
 			</item>
 			<item>
+				<title>EC2</title>
+				<link>https://ezaurum.com/tags/EC2/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/EC2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>encoding</title>
+				<link>https://ezaurum.com/tags/encoding/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/encoding/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>openjdk</title>
+				<link>https://ezaurum.com/tags/openjdk/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/openjdk/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>upgrade</title>
+				<link>https://ezaurum.com/tags/upgrade/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/upgrade/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>utf8</title>
+				<link>https://ezaurum.com/tags/utf8/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/utf8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>benchmark</title>
+				<link>https://ezaurum.com/tags/benchmark/</link>
+				<pubDate>Fri, 03 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/benchmark/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>redis</title>
+				<link>https://ezaurum.com/tags/redis/</link>
+				<pubDate>Fri, 03 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/redis/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>bash</title>
+				<link>https://ezaurum.com/tags/bash/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/bash/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>log</title>
+				<link>https://ezaurum.com/tags/log/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/log/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>script</title>
+				<link>https://ezaurum.com/tags/script/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/script/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>shell</title>
+				<link>https://ezaurum.com/tags/shell/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/shell/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>변수</title>
+				<link>https://ezaurum.com/tags/%EB%B3%80%EC%88%98/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%B3%80%EC%88%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>amazon</title>
+				<link>https://ezaurum.com/tags/amazon/</link>
+				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/amazon/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>utf-8</title>
+				<link>https://ezaurum.com/tags/utf-8/</link>
+				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/utf-8/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>classpath</title>
 				<link>https://ezaurum.com/tags/classpath/</link>
 				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
@@ -1091,6 +1504,20 @@
 				<link>https://ezaurum.com/tags/jar/</link>
 				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/jar/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ppk</title>
+				<link>https://ezaurum.com/tags/ppk/</link>
+				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/ppk/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>개인키</title>
+				<link>https://ezaurum.com/tags/%EA%B0%9C%EC%9D%B8%ED%82%A4/</link>
+				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B0%9C%EC%9D%B8%ED%82%A4/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -1112,6 +1539,125 @@
 				<link>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8/</link>
 				<pubDate>Mon, 25 Mar 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>console</title>
+				<link>https://ezaurum.com/tags/console/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/console/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>dev</title>
+				<link>https://ezaurum.com/tags/dev/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/dev/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>raspberry pi</title>
+				<link>https://ezaurum.com/tags/raspberry-pi/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/raspberry-pi/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>terminal</title>
+				<link>https://ezaurum.com/tags/terminal/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/terminal/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>삽질</title>
+				<link>https://ezaurum.com/tags/%EC%82%BD%EC%A7%88/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%82%BD%EC%A7%88/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>설정</title>
+				<link>https://ezaurum.com/tags/%EC%84%A4%EC%A0%95/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%84%A4%EC%A0%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>한글</title>
+				<link>https://ezaurum.com/tags/%ED%95%9C%EA%B8%80/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%95%9C%EA%B8%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>API</title>
+				<link>https://ezaurum.com/tags/API/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/API/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ETag</title>
+				<link>https://ezaurum.com/tags/ETag/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/ETag/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>http</title>
+				<link>https://ezaurum.com/tags/http/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/http/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>RESTful</title>
+				<link>https://ezaurum.com/tags/RESTful/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/RESTful/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>일상</title>
+				<link>https://ezaurum.com/tags/%EC%9D%BC%EC%83%81/</link>
+				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%9D%BC%EC%83%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>project</title>
+				<link>https://ezaurum.com/tags/project/</link>
+				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/project/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>존중</title>
+				<link>https://ezaurum.com/tags/%EC%A1%B4%EC%A4%91/</link>
+				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A1%B4%EC%A4%91/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>협업</title>
+				<link>https://ezaurum.com/tags/%ED%98%91%EC%97%85/</link>
+				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%98%91%EC%97%85/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>code convention</title>
+				<link>https://ezaurum.com/tags/code-convention/</link>
+				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/code-convention/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>file name</title>
+				<link>https://ezaurum.com/tags/file-name/</link>
+				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/file-name/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -1318,13 +1864,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>일상</title>
-				<link>https://ezaurum.com/tags/%EC%9D%BC%EC%83%81/</link>
-				<pubDate>Tue, 08 Mar 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%9D%BC%EC%83%81/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>OTL</title>
 				<link>https://ezaurum.com/tags/OTL/</link>
 				<pubDate>Wed, 02 Mar 2011 00:00:00 +0000</pubDate>
@@ -1367,10 +1906,45 @@
 				<description></description>
 			</item>
 			<item>
-				<title>프로젝트</title>
-				<link>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/</link>
-				<pubDate>Wed, 02 Mar 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/</guid>
+				<title>C&#43;&#43;</title>
+				<link>https://ezaurum.com/tags/C&#43;&#43;/</link>
+				<pubDate>Mon, 17 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/C&#43;&#43;/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>정렬</title>
+				<link>https://ezaurum.com/tags/%EC%A0%95%EB%A0%AC/</link>
+				<pubDate>Mon, 17 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A0%95%EB%A0%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>퀵 정렬</title>
+				<link>https://ezaurum.com/tags/%ED%80%B5-%EC%A0%95%EB%A0%AC/</link>
+				<pubDate>Mon, 17 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%80%B5-%EC%A0%95%EB%A0%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>삽입 정렬</title>
+				<link>https://ezaurum.com/tags/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC/</link>
+				<pubDate>Fri, 14 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Bubble Sort</title>
+				<link>https://ezaurum.com/tags/Bubble-Sort/</link>
+				<pubDate>Thu, 13 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/Bubble-Sort/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>선택 정렬</title>
+				<link>https://ezaurum.com/tags/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC/</link>
+				<pubDate>Thu, 13 Jan 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -1409,10 +1983,108 @@
 				<description></description>
 			</item>
 			<item>
+				<title>퀴즈</title>
+				<link>https://ezaurum.com/tags/%ED%80%B4%EC%A6%88/</link>
+				<pubDate>Fri, 06 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%80%B4%EC%A6%88/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ip</title>
+				<link>https://ezaurum.com/tags/ip/</link>
+				<pubDate>Tue, 03 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/ip/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>IPv4</title>
+				<link>https://ezaurum.com/tags/IPv4/</link>
+				<pubDate>Tue, 03 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/IPv4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>casting-spels</title>
+				<link>https://ezaurum.com/tags/casting-spels/</link>
+				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/casting-spels/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>LISP</title>
+				<link>https://ezaurum.com/tags/LISP/</link>
+				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/LISP/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>결과물</title>
+				<link>https://ezaurum.com/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/</link>
+				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>번역</title>
+				<link>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</link>
+				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>관계데이터베이스</title>
+				<link>https://ezaurum.com/tags/%EA%B4%80%EA%B3%84%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/</link>
+				<pubDate>Fri, 27 Feb 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EA%B4%80%EA%B3%84%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>정규화</title>
+				<link>https://ezaurum.com/tags/%EC%A0%95%EA%B7%9C%ED%99%94/</link>
+				<pubDate>Fri, 27 Feb 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%A0%95%EA%B7%9C%ED%99%94/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>extern</title>
+				<link>https://ezaurum.com/tags/extern/</link>
+				<pubDate>Mon, 08 Dec 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/extern/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>read</title>
+				<link>https://ezaurum.com/tags/read/</link>
+				<pubDate>Thu, 04 Dec 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/read/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>frame</title>
 				<link>https://ezaurum.com/tags/frame/</link>
 				<pubDate>Tue, 25 Nov 2008 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/frame/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>pointer</title>
+				<link>https://ezaurum.com/tags/pointer/</link>
+				<pubDate>Mon, 24 Nov 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/pointer/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>배열</title>
+				<link>https://ezaurum.com/tags/%EB%B0%B0%EC%97%B4/</link>
+				<pubDate>Mon, 24 Nov 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EB%B0%B0%EC%97%B4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>포인터</title>
+				<link>https://ezaurum.com/tags/%ED%8F%AC%EC%9D%B8%ED%84%B0/</link>
+				<pubDate>Mon, 24 Nov 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%ED%8F%AC%EC%9D%B8%ED%84%B0/</guid>
 				<description></description>
 			</item>
 	</channel>
