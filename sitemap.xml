@@ -2,13 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ezaurum.com/tags/casting-spels/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/categories/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/LISP/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/2026/12/Lisp%EB%A1%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98-%EB%A7%8C%EB%93%A4%EA%B8%B0/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/post/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/%EA%B2%8C%EC%9E%84/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/categories/%EA%B3%B5%EB%B6%80/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/%EB%A7%A4%ED%81%AC%EB%A1%9C/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
+    <loc>https://ezaurum.com/tags/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D/</loc>
+    <lastmod>2026-12-31T13:28:33+09:00</lastmod>
+  </url><url>
     <loc>https://ezaurum.com/tags/aws/</loc>
     <lastmod>2026-12-31T12:17:39+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</loc>
-    <lastmod>2026-12-31T12:17:39+09:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/categories/</loc>
     <lastmod>2026-12-31T12:17:39+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/cloudflare/</loc>
@@ -23,19 +56,10 @@
     <loc>https://ezaurum.com/tags/ecs/</loc>
     <lastmod>2026-12-31T12:17:39+09:00</lastmod>
   </url><url>
-    <loc>https://ezaurum.com/</loc>
-    <lastmod>2026-12-31T12:17:39+09:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/post/</loc>
-    <lastmod>2026-12-31T12:17:39+09:00</lastmod>
-  </url><url>
     <loc>https://ezaurum.com/tags/RDS/</loc>
     <lastmod>2026-12-31T12:17:39+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/S3/</loc>
-    <lastmod>2026-12-31T12:17:39+09:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/tags/</loc>
     <lastmod>2026-12-31T12:17:39+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/categories/%EB%B2%84%EA%B7%B8%EC%9D%BC%EA%B8%B0/</loc>
@@ -177,9 +201,6 @@
     <lastmod>2021-03-18T13:49:20+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/Sweep/</loc>
-    <lastmod>2021-03-18T13:49:20+09:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/categories/%EA%B3%B5%EB%B6%80/</loc>
     <lastmod>2021-03-18T13:49:20+09:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/</loc>
@@ -922,51 +943,6 @@
   </url><url>
     <loc>https://ezaurum.com/tags/%ED%80%B4%EC%A6%88/</loc>
     <lastmod>2010-08-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/tags/casting-spels/</loc>
-    <lastmod>2009-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/tags/LISP/</loc>
-    <lastmod>2009-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-10-%EC%B6%94%EA%B0%80/</loc>
-    <lastmod>2009-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/</loc>
-    <lastmod>2009-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/tags/%EB%B2%88%EC%97%AD/</loc>
-    <lastmod>2009-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/</loc>
-    <lastmod>2009-05-25T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/</loc>
-    <lastmod>2009-05-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/04/%EB%A7%A4%ED%81%AC%EB%A1%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%8B%A4/</loc>
-    <lastmod>2009-04-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-7-/</loc>
-    <lastmod>2009-02-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-1-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-2-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-3-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-4-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-5-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-6-/</loc>
-    <lastmod>2009-02-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ezaurum.com/tags/frame/</loc>
     <lastmod>2008-11-25T00:00:00+00:00</lastmod>
