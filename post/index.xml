@@ -79,20 +79,6 @@
 				<description>&lt;p&gt;Go 는 순환참조에 대해 매우 민감하다. 컴파일조차 되지 않는다.&lt;/p&gt;&#xA;&lt;p&gt;그게 불편해서 프로젝트의 도메인을 모두 한 곳에 집어넣는 경우가 있는데, 해 보니 다음과 같은 문제가 있었다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;네임스페이스가 겹쳐서 이름 짓기가 이상해진다 - 프로그래밍 레벨에서 이벤트를 쓰고, 행사라는 의미로 이벤트를 쓰면 둘 중 하나는 바꿔야 한다. 핸들러에서 메소드 이름으로 도메인 객체를 구분해야 하므로 매우 길어진다. create면 될 것을 createApplicationEvent 가 되는 식.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;코드 복붙할 때 문제가 생긴다 - 자동 코드 생성기를 쓰든, 직접 복붙을 하든 1과 관련되어 패키지 이름이 겹치는 경우가 생기고, IDE의 리팩토링 툴을 쓰기도 곤란해진다. 복붙하다가 하나 고치는 걸 빼먹었다면? 마침 테스트 코드도 복붙하면서 안 고쳤다면? 끔찍하다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
 			</item>
 			<item>
-				<title>칭따오 여행</title>
-				<link>https://ezaurum.com/2020/03/%EC%B9%AD%EB%94%B0%EC%98%A4-%EC%97%AC%ED%96%89/</link>
-				<pubDate>Sun, 15 Mar 2020 12:42:34 +0900</pubDate>
-				<guid>https://ezaurum.com/2020/03/%EC%B9%AD%EB%94%B0%EC%98%A4-%EC%97%AC%ED%96%89/</guid>
-				<description>&lt;p&gt;2019년 12월에 2박3일 예정으로 칭따오 여행을 갔다.&lt;/p&gt;&#xA;&lt;p&gt;같이 간 동행자가 중국요리를 못 먹고 관심사가 심하게 달라서 제대로 여행을 못 한 게 아쉽다.&lt;/p&gt;&#xA;&lt;p&gt;비자 비용도 있고, 동남아 대비 비용이 많이 싼 것도 아니고(호텔은 쌌다) 사실 중국요리는 어느 나라에서나 먹을 수 있기도 하고, 별로 따뜻하지도 않으면서 영어가 제대로 안 되는 것도 있고(번역기는 매우 좋음) 해서 다시 갈 거 같지는 않다.&lt;/p&gt;&#xA;&lt;p&gt;중국에서 영문 상품은 모두 한자 병기가 되어 있다. 차도 그렇고.&lt;br&gt;&#xA;도로가 널찍널찍하고 건물도 크다. 하지만 뭔가 낡고 오래된 느낌. 실제로 그리 오래 되지 않았을텐데 말이지.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>홍콩 여행</title>
-				<link>https://ezaurum.com/2019/09/%ED%99%8D%EC%BD%A9-%EC%97%AC%ED%96%89/</link>
-				<pubDate>Fri, 13 Sep 2019 15:49:27 +0900</pubDate>
-				<guid>https://ezaurum.com/2019/09/%ED%99%8D%EC%BD%A9-%EC%97%AC%ED%96%89/</guid>
-				<description>&lt;p&gt;2018년 2월에 치앙마이에서 한국으로 돌아올 때 홍콩-마카오 코스를 거쳤다.&lt;br&gt;&#xA;입국장 통과하는데 한시간 반 걸렸다. 첨에 줄 서고 30분 기다려서 도착했는데 서류 하나 안 적어서 다시 30분 반복.&lt;br&gt;&#xA;한밤중에 도착해서 택시를 탔다. 차는 낡았는데 꽤 차가 크다는 인상이었다. 치앙마이에서 일본 차를 타고 다녀서 그럴지도.&lt;/p&gt;&#xA;&lt;p&gt;홍콩은 정말 건물이 높았다. 첫인상은&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;크다&lt;/li&gt;&#xA;&lt;li&gt;마천루&lt;/li&gt;&#xA;&lt;li&gt;공기 나빠&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;가로등이 버섯같이 서 있는 걸 보니 정말 공가 나쁘다는게 실감되었다.&lt;/p&gt;&#xA;&lt;p&gt;시가 나오는 풍경이었어.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;하늘을 끌어내리고&#xA;별을 손 쥐어 땅에 뿌린다.&#xA;&#xA;별은 크게 자라 하늘에 닿지 못하고&#xA;썩어들어간다.&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;전체적으로 시끄럽고, 비싸고, 방은 작고, 볼 건 없었다.&lt;br&gt;&#xA;쇼핑을 하면 좋을 수도 있을텐데, 내 취향은 아니었어.&lt;br&gt;&#xA;역시 사이버 펑크 세계관은 바깥에서 보는 거지 실제로 겪는 게 아니구나 싶었다.&lt;br&gt;&#xA;홍콩은 돈 많~ 이 벌어서오는 걸로.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>Vue 프로젝트에서 import에서 @가 인식되지 않는 경우</title>
 				<link>https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
 				<pubDate>Mon, 04 Feb 2019 21:13:18 +0900</pubDate>

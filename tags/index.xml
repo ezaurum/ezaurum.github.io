@@ -443,13 +443,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>중국</title>
-				<link>https://ezaurum.com/tags/%EC%A4%91%EA%B5%AD/</link>
-				<pubDate>Sun, 15 Mar 2020 12:42:34 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%A4%91%EA%B5%AD/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>i3wm</title>
 				<link>https://ezaurum.com/tags/i3wm/</link>
 				<pubDate>Fri, 10 Jan 2020 16:17:30 +0900</pubDate>
@@ -461,20 +454,6 @@
 				<link>https://ezaurum.com/tags/linux-desktop/</link>
 				<pubDate>Fri, 10 Jan 2020 16:17:30 +0900</pubDate>
 				<guid>https://ezaurum.com/tags/linux-desktop/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>여행</title>
-				<link>https://ezaurum.com/tags/%EC%97%AC%ED%96%89/</link>
-				<pubDate>Fri, 13 Sep 2019 15:49:27 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%EC%97%AC%ED%96%89/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>홍콩</title>
-				<link>https://ezaurum.com/tags/%ED%99%8D%EC%BD%A9/</link>
-				<pubDate>Fri, 13 Sep 2019 15:49:27 +0900</pubDate>
-				<guid>https://ezaurum.com/tags/%ED%99%8D%EC%BD%A9/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -811,6 +790,13 @@
 				<link>https://ezaurum.com/tags/%EB%B0%94%EB%8B%A4/</link>
 				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/tags/%EB%B0%94%EB%8B%A4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>여행</title>
+				<link>https://ezaurum.com/tags/%EC%97%AC%ED%96%89/</link>
+				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/tags/%EC%97%AC%ED%96%89/</guid>
 				<description></description>
 			</item>
 			<item>

@@ -51,13 +51,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>여행기</title>
-				<link>https://ezaurum.com/categories/%EC%97%AC%ED%96%89%EA%B8%B0/</link>
-				<pubDate>Sun, 15 Mar 2020 12:42:34 +0900</pubDate>
-				<guid>https://ezaurum.com/categories/%EC%97%AC%ED%96%89%EA%B8%B0/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Toy</title>
 				<link>https://ezaurum.com/categories/Toy/</link>
 				<pubDate>Wed, 27 Jun 2018 14:46:48 +0900</pubDate>
@@ -83,6 +76,13 @@
 				<link>https://ezaurum.com/categories/%EB%8F%85%EC%84%9C%EA%B8%B0%EB%A1%9D/</link>
 				<pubDate>Wed, 26 Jul 2017 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/categories/%EB%8F%85%EC%84%9C%EA%B8%B0%EB%A1%9D/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>여행기</title>
+				<link>https://ezaurum.com/categories/%EC%97%AC%ED%96%89%EA%B8%B0/</link>
+				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/categories/%EC%97%AC%ED%96%89%EA%B8%B0/</guid>
 				<description></description>
 			</item>
 	</channel>
