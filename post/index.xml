@@ -265,7 +265,7 @@
 				<link>https://ezaurum.com/2014/08/CRUD%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EB%8A%94-Http-Method/</link>
 				<pubDate>Mon, 18 Aug 2014 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2014/08/CRUD%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EB%8A%94-Http-Method/</guid>
-				<description>&lt;p&gt;Create = Add ≒ AddOrUpdate = Put&lt;br&gt;&#xA;Read = Get&lt;br&gt;&#xA;Update = Post&lt;br&gt;&#xA;Delete&lt;/p&gt;&#xA;&lt;p&gt;순전히 Put/Post 구분을 위해&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;2026-12-31 덧붙임&lt;/p&gt;&#xA;&lt;p&gt;보통은 만들기가 POST, 고치기가 PUT이다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Create = POST&lt;/li&gt;&#xA;&lt;li&gt;Read = GET&lt;/li&gt;&#xA;&lt;li&gt;Update = PUT (일부만 고칠 때는 PATCH)&lt;/li&gt;&#xA;&lt;li&gt;Delete = DELETE&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;둘을 나누는 기준은 멱등이다. 같은 요청을 여러 번 보내도 한 번 보낸 것과 서버 상태가 같으면 멱등이라고 한다.&lt;/p&gt;&#xA;&lt;p&gt;PUT은 멱등이다. &lt;code&gt;PUT /posts/1&lt;/code&gt;은 1번 글을 보낸 내용으로 통째로 바꾸라는 뜻이라, 두 번 보내도 1번 글은 같은 내용이다. 1번 글이 없으면 새로 만들 수도 있다. 위에 AddOrUpdate라고 적은 게 이 경우다.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Create = Add ≒ AddOrUpdate = Put&lt;br&gt;&#xA;Read = Get&lt;br&gt;&#xA;Update = Post&lt;br&gt;&#xA;Delete&lt;/p&gt;&#xA;&lt;p&gt;순전히 Put/Post 구분을 위해&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;2026-12-31 덧붙임&lt;/p&gt;&#xA;&lt;p&gt;보통은 만들기가 POST, 고치기가 PUT이다.&lt;br&gt;&#xA;PUT은 멱등이라 같은 요청을 여러 번 보내도 결과가 같다. POST는 멱등이 아니라서 두 번 보내면 두 개 생길 수 있다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>제대로 된 이름</title>
