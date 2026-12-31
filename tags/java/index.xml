@@ -44,13 +44,6 @@
 				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MENIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>자바로 함께 프로젝트를 시작할 때 유의점</title>
-				<link>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
-				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;프레임워크 &lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;명명규칙 - 코딩 컨벤션?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;패키지 구조 -이래서 인터페이스가 중요한가? 일단 누가 어디서 뭘 호출할지가 정해져 있어야 서로 곤란하지 않다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;이슈 관리 툴 - 기능 추가 관리 툴&lt;/li&gt;&#xD;&#xA;&lt;li&gt;버전 관리 툴 - 무조건 머큐리얼이나 git. SVN 은 ...난 못 쓰겠다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;일할 시간 - 여러 명이서 일한다면 서로 정기적인 커뮤니케이션 할 시간 정도가 필요&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB 구조 - 프레임워크나 패키지 구조 정도에 좀 겹치질 수도 있다. ORM이면 클래스먼저, ERD먼저는 내 취향은 아님.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 언어 설정 - login만 해도...&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;결론적으로 중요한 건 역시 상호합의. 존중. 역시 인간의 문제구나... 정진해야지.</description>
-			</item>
-			<item>
 				<title>Java Enum</title>
 				<link>https://ezaurum.com/2012/03/Java-Enum/</link>
 				<pubDate>Mon, 26 Mar 2012 00:00:00 +0000</pubDate>
