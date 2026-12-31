@@ -12,36 +12,15 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Sun, 31 Jan 2021 13:11:01 +0900</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 12:17:39 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/categories/%EB%B2%84%EA%B7%B8%EC%9D%BC%EA%B8%B0/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>테이블 생성 시 Foreign key constraint is incorrectly formed 에러 발생</title>
-				<link>https://ezaurum.com/bug/create-table-faield/</link>
-				<pubDate>Sun, 31 Jan 2021 13:11:01 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/create-table-faield/</guid>
-				<description>&lt;p&gt;문제상황 - 틀린 게 없는데 테이블 생성 시 Foreign key constraint is incorrectly formed 가 계속 나올 때&lt;/p&gt;&#xA;&lt;p&gt;원인 - A 테이블에서 B 테이블의 a 에 대해서 FK를 만들었을 때, B테이블을 새로 생성하려면 A테이블의 이전 FK에 지정된 컬럼값과 새로 만들 값이 동일해야 한다.&lt;br&gt;&#xA;B 테이블을 지우고 나도 A 테이블에 있는 a에 대한 FK는 유지됨&lt;/p&gt;&#xA;&lt;p&gt;해결방안 - A테이블의 FK를 삭제 후 재생성&lt;br&gt;&#xA;재발 방지를 위해 - 테이블을 삭제할 때는 참조하는 FK를 모두 지우고 해 볼것&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>CloudFront에서 웹사이트 연동을 위해 S3의 파일을 불러올 때 Access Denied가 날 때</title>
-				<link>https://ezaurum.com/bug/cloud-front-access-denied/</link>
-				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/cloud-front-access-denied/</guid>
-				<description>&lt;h2 id=&#34;문제-상황&#34;&gt;문제 상황&lt;/h2&gt;&#xA;&lt;p&gt;CloudFront 를 웹사이트로 쓰기로 하고 S3의 파일을 연동했는데 메인 화면에서 AccessDenied가 뜸&lt;br&gt;&#xA;읽기 권한은 있는 상태&lt;/p&gt;&#xA;&lt;h2 id=&#34;문제-원인&#34;&gt;문제 원인&lt;/h2&gt;&#xA;&lt;p&gt;CloudFront의 ᅟDefaultObject가 지정되지 않았다.&lt;br&gt;&#xA;목록을 읽어오는 권한은 없으니 AccessDenied가 뜬 것&lt;/p&gt;&#xA;&lt;h2 id=&#34;재발-방지를-위해&#34;&gt;재발 방지를 위해&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;가끔 하는 작업은 진행 순서표 등을 이용해서 보고 따라한다.&lt;/li&gt;&#xA;&lt;li&gt;작업을 하면 진행 순서표를 만든다.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-			</item>
-			<item>
-				<title>too many connection</title>
-				<link>https://ezaurum.com/bug/too-many-connections/</link>
-				<pubDate>Thu, 20 Jun 2019 22:31:05 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/too-many-connections/</guid>
-				<description>&lt;h1 id=&#34;현상&#34;&gt;현상&lt;/h1&gt;&#xA;&lt;p&gt;일정 시간마다 ajax로 내용을 리프레시 해 주는 게시판에서 사용자 200여명이 넘어가자 DB엑세스 시 too many connection이 발생하고 연결을 하지 못하는 현상 발생&lt;/p&gt;&#xA;&lt;p&gt;DB, API 서버의 cpu/mem 부하는 20% 전후인 상태&lt;/p&gt;&#xA;&lt;p&gt;리셋 등으로 해결이 안 되고, 도커 컨테이너 늘려서도 해결이 안 됨&lt;/p&gt;&#xA;&lt;p&gt;지속되는 경우 리퀘스트도 쌓이고 file open max 값이 넘어가서 사용 불가&lt;/p&gt;&#xA;&lt;h1 id=&#34;원인&#34;&gt;원인&lt;/h1&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;DB 처리량보다 부하 심함&#xA;&lt;ol&gt;&#xA;&lt;li&gt;IO 부분이 보틀넥으로 보임&lt;/li&gt;&#xA;&lt;li&gt;도커 인스턴스가 값싼 거고 DB도 값싼 인스턴스&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;커넥션이 늘어남&lt;/li&gt;&#xA;&lt;li&gt;실제 DB 커넥션이 45개 전후&#xA;&lt;ol&gt;&#xA;&lt;li&gt;RDS에서 가장 작은 인스턴스를 사용했는데 전체 DB 메모리 양과 CPU 사용량을 가지고 연결수 계산&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;도커 컨테이너의 Max Connection은 50&#xA;&lt;ol&gt;&#xA;&lt;li&gt;이전 네이버에서 직접 배포 때 잡은 설정 그대로&lt;/li&gt;&#xA;&lt;li&gt;RDS 인스턴스가 여러 개 일 때는 괜찮았음&lt;/li&gt;&#xA;&lt;li&gt;제일 작은 걸로 바꾸고 인스턴스도 줄여둔 상태&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;이미 늘어난 컨넥션은 없어지지 않고 CPU 사용량은 그리 많지 않음&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h1 id=&#34;재현&#34;&gt;재현&lt;/h1&gt;&#xA;&lt;p&gt;봇을 만들어서 로그인, 화면 리프레시를 하게 하니 100명 전후가 몰려서 접근시 문제 발생&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>배포 이후 변경이 안 되는 문제</title>
-				<link>https://ezaurum.com/bug/deploy-bug-not-changed/</link>
-				<pubDate>Sat, 27 Apr 2019 11:38:00 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/deploy-bug-not-changed/</guid>
-				<description>&lt;p&gt;문제 상황 - 버그를 고치고 배포했는데 고쳐지지 않았다&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 - ECS에서 배포하면서 Task에서 docker 버전을 지정하고 안 바꿨다&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 한 번 해서 안 되면 한 단계 더 들어가서 원인을 찾자&lt;/p&gt;</description>
+				<title>AWS 쓰다가 막혔던 것들</title>
+				<link>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</link>
+				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</guid>
+				<description>&lt;p&gt;AWS를 쓰면서 막혔던 걸 모았다. 콘솔 화면은 자주 바뀌니까 뭘 눌렀는지보다 왜 그랬는지를 남긴다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;cpu는-노는데-too-many-connections&#34;&gt;CPU는 노는데 too many connections&lt;/h2&gt;&#xA;&lt;p&gt;일정 시간마다 화면을 새로 고치는 게시판이 있었다. 사용자가 200명쯤 넘어가니까 DB에서 too many connections가 나고 아무도 못 들어왔다.&lt;/p&gt;&#xA;&lt;p&gt;DB도 API 서버도 CPU와 메모리는 20% 정도였다. 껐다 켜도 안 되고, 컨테이너를 늘려도 안 됐다.&lt;/p&gt;&#xA;&lt;p&gt;원인은 숫자가 안 맞는 거였다. RDS는 최대 연결 수를 인스턴스 메모리로 계산하는데, 비용을 아낀다고 제일 작은 걸로 바꿔 놔서 45개 정도밖에 안 됐다. 그런데 컨테이너 하나가 연결을 50개까지 쓰게 되어 있었다. 큰 DB를 여러 대 쓰던 때 잡아 둔 설정이 그대로 남아 있었다. 컨테이너를 늘리면 연결을 더 달라고 하니 더 안 되는 게 당연했다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AJAX 요청응답이 왔는데 JSON parse에러가 났는데 정상 작동</title>
@@ -77,20 +56,6 @@
 				<pubDate>Tue, 08 May 2018 00:16:20 +0900</pubDate>
 				<guid>https://ezaurum.com/bug/vue-conflict-js-literal/</guid>
 				<description>&lt;p&gt;문제상황 - VueJS를 시작하면서, go와 template이 겹쳐서 &lt;code&gt;${  }&lt;/code&gt;로 구분자를 변경해서 작업중이었는데, 이상하게도 한 컴포넌트에서 계속 row 가 undefined라는 에러가 떴음.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;let reserveRow = `&amp;lt;li&amp;gt;${row.reserveName} - ${row.reservePhone}&amp;lt;/li&amp;gt;`&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;문제 원인 - &lt;code&gt;${ }&lt;/code&gt; 가 ES2016의 템플릿 리터럴에서 사용하는 구분자었다. 그래서 VueJS가 번역하기 전에 JS가 번역해버려서 에러가 났던 것.&lt;/p&gt;&#xA;&lt;p&gt;해결방안 - 문서를 꼼꼼히, 그리고 실제로 go template과 겹치는 부분에서만 구분자를 변경하자.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>GORM에서 Many To Many 값을 제대로 가져오지 못하는 문제</title>
-				<link>https://ezaurum.com/bug/gorm-related-bug/</link>
-				<pubDate>Tue, 01 May 2018 23:36:26 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/gorm-related-bug/</guid>
-				<description>&lt;p&gt;문제 상황 - &lt;a href=&#34;http://gorm.io/docs/many_to_many.html&#34;&gt;GORM 문서&lt;/a&gt;대로 했는데 제대로 값이 불려오지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 - 문서에서는 &lt;code&gt;db.Model(&amp;amp;language).Related(&amp;amp;users)&lt;/code&gt;식으로 하면 된다고 했는데, 실제로는 &lt;code&gt;db.Model(&amp;amp;language).Related(&amp;amp;users,&amp;quot;Users&amp;quot;)&lt;/code&gt; 식으로 프로퍼티 이름을 적어줘야 했다. 연관 테이블을 쓰는 게 두 개 이상이라 문제가 생긴 모양.&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 일단 소스를 뒤지자&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>인수 전달이 잘못된 문제</title>
-				<link>https://ezaurum.com/bug/2017-12-29-bug-diary/</link>
-				<pubDate>Fri, 29 Dec 2017 19:36:26 +0700</pubDate>
-				<guid>https://ezaurum.com/bug/2017-12-29-bug-diary/</guid>
-				<description>&lt;p&gt;문제 상황 - 에러가 없는데 DB에 자료가 기록되지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 -&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;func (dbm *Manager) transaction(action TransactionHandlerFunc, targets ...interface{})&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;를 &lt;code&gt;tranaction(action)&lt;/code&gt; 형태로 호출하고는 왜 안되는지를 못 찾아서 2시간 허비.&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 인수를 먼저 확인하자.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

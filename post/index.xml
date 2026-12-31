@@ -12,9 +12,23 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 31 Dec 2026 11:57:54 +0900</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 12:17:39 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/post/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AWS 쓰다가 막혔던 것들</title>
+				<link>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</link>
+				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</guid>
+				<description>&lt;p&gt;AWS를 쓰면서 막혔던 걸 모았다. 콘솔 화면은 자주 바뀌니까 뭘 눌렀는지보다 왜 그랬는지를 남긴다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;cpu는-노는데-too-many-connections&#34;&gt;CPU는 노는데 too many connections&lt;/h2&gt;&#xA;&lt;p&gt;일정 시간마다 화면을 새로 고치는 게시판이 있었다. 사용자가 200명쯤 넘어가니까 DB에서 too many connections가 나고 아무도 못 들어왔다.&lt;/p&gt;&#xA;&lt;p&gt;DB도 API 서버도 CPU와 메모리는 20% 정도였다. 껐다 켜도 안 되고, 컨테이너를 늘려도 안 됐다.&lt;/p&gt;&#xA;&lt;p&gt;원인은 숫자가 안 맞는 거였다. RDS는 최대 연결 수를 인스턴스 메모리로 계산하는데, 비용을 아낀다고 제일 작은 걸로 바꿔 놔서 45개 정도밖에 안 됐다. 그런데 컨테이너 하나가 연결을 50개까지 쓰게 되어 있었다. 큰 DB를 여러 대 쓰던 때 잡아 둔 설정이 그대로 남아 있었다. 컨테이너를 늘리면 연결을 더 달라고 하니 더 안 되는 게 당연했다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>매번 다시 찾아보는 명령어들</title>
+				<link>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</link>
+				<pubDate>Thu, 31 Dec 2026 12:16:39 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EC%8B%9C-%EC%B0%BE%EC%95%84%EB%B3%B4%EB%8A%94-%EB%AA%85%EB%A0%B9%EC%96%B4%EB%93%A4/</guid>
+				<description>&lt;p&gt;한 번 찾아서 쓰고, 잊어버리고, 다음에 또 찾는 명령어들이다. 2013년부터 하나씩 적어 둔 걸 모았다. 그 사이에 바뀐 것과 잘못 적어 둔 것은 고쳤다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;git&#34;&gt;Git&lt;/h2&gt;&#xA;&lt;h3 id=&#34;gitignore에-넣었는데-계속-잡힐-때&#34;&gt;.gitignore에 넣었는데 계속 잡힐 때&lt;/h3&gt;&#xA;&lt;p&gt;이미 커밋한 파일은 &lt;code&gt;.gitignore&lt;/code&gt;에 넣어도 계속 추적한다. 추적만 끊고 다시 넣는다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git rm -r --cached .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git add .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git commit -m &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ignore 다시 적용&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;내 파일은 그대로 남는데, 다른 사람이 이 커밋을 받으면 추적을 끊은 파일이 지워진다. 설정 파일 같은 거면 미리 말해 줘야 한다. 파일이 몇 개 안 되면 &lt;code&gt;.&lt;/code&gt; 대신 그 파일만 적는 게 낫다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>헷갈려서 적어 뒀던 것들</title>
 				<link>https://ezaurum.com/2026/12/%ED%97%B7%EA%B0%88%EB%A0%A4%EC%84%9C-%EC%A0%81%EC%96%B4-%EB%92%80%EB%8D%98-%EA%B2%83%EB%93%A4/</link>
@@ -261,13 +275,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/8738767/backgroundworker-cross-thread-operation-not-valid&#34;&gt;출처 - 스택오버플로우&lt;/a&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;private void OnAction(string v)&#xD;&#xA;{&#xD;&#xA;richTextBox1.AppendText(v + Environment.NewLine);&#xD;&#xA;richTextBox1.ScrollToCaret();&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public void AddText(string value)&#xD;&#xA;{&#xD;&#xA;    richTextBox1.Invoke((Action) OnAction, value);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;기본적으로 invoke를 이용하면 해당 문제를 막을 수 있음.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>.gitconfig 설정</title>
-				<link>https://ezaurum.com/2013/11/.gitconfig-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/.gitconfig-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;지금 쓰는 설정 백업용&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;[user]&#xD;&#xA;&#x9;name = 이름&#xD;&#xA;&#x9;email = 메일&#xD;&#xA;[color]&#xD;&#xA;&#x9;ui = true&#xD;&#xA;[alias]&#xD;&#xA;&#x9;ci = commit&#xD;&#xA;&#x9;undo = reset&#xD;&#xA;&#x9;s = status&#xD;&#xA;&#x9;co = checkout&#xD;&#xA;&#x9;a = add&#xD;&#xA;[core]&#xD;&#xA;&#x9;editor = vi&#xD;&#xA;[merge]&#xD;&#xA;&#x9;tool = vimdiff&#xD;&#xA;[diff]&#xD;&#xA;&#x9;algorithm = patience&#xD;&#xA;[push]&#xD;&#xA;&#x9;default = simple&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;색은 칼라로 나오는 게 좋고, alias는 한 자라도 덜 치려면 꼭 해 두는 게 좋다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>C# Socket.AcceptAsync에서 invalidOperationException이 날 때</title>
 				<link>https://ezaurum.com/2013/11/C%23-Socket.AcceptAsync%EC%97%90%EC%84%9C-invalidOperationException%EC%9D%B4-%EB%82%A0-%EB%95%8C/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
@@ -275,74 +282,11 @@
 				<description>&lt;p&gt;C#에서 소켓 프로그래밍을 할 때, Socket.AcceptAsync로 연결하는데 다음과 같은 예외가 발생했다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;System.InvalidOperationException이(가) 처리되지 않았습니다.&#xD;&#xA;Message=AcceptSocket: 소켓을 바인딩하거나 연결하면 안 됩니다.&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;원인은 AcceptAsync이후에 같은 SocketAsyncEventArgs객체를 이용해 계속 Accept를 받으려고 했는데, SocketAsyncEventArgs.AcceptSocket 프로퍼티를 null로 초기화하지 않았기 때문이다.&lt;br&gt;&#xA;재사용하려면 AcceptSocket = null;을 넣어줄 것.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>소스트리 사용시 저장소 접근 키를 자동으로 로드하게 하기</title>
-				<link>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;소스트리도 pageant를 이용하므로 이거와 같은 방식으로 하면 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>AWS ec2 open-jdk7으로 업그레이드</title>
-				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
-				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</guid>
-				<description>&lt;p&gt;일단 open jdk 7 을 설치한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo yum install java-1.7.0-openjdk&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;그 다음 java에 걸려 있는 심볼릭 링크를 바꿔줘야 하는데,&lt;br&gt;&#xA;/usr/bin/java -&amp;gt; /etc/alternatives/java -&amp;gt;  -&amp;gt; /usr/lib/jvm/(현재 jre)/bin/java&lt;br&gt;&#xA;이렇게 되어 있으므로,&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo ln -s /usr/lib/jvm/jre-1.7.0-openjdk.x86_64/bin/java /etc/alternatives/java7&#xD;&#xA;sudo mv /etc/alternatives/java7 /etc/alternatives/java&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;을 실행해서 심볼릭 링크를 바꿔준다. 지우고 다시 걸어도 되지만, 일단 지우고 거는 사이에 전 링크가 끊어지므로 가능한 영향을 적게 하기 위해서&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;ln -s /location/to/link2 newlink&lt;br&gt;&#xA;mv newlink linkname&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>mySQL 전역 설정 변경</title>
-				<link>https://ezaurum.com/2013/05/mySQL-%EC%A0%84%EC%97%AD-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD/</link>
-				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/mySQL-%EC%A0%84%EC%97%AD-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD/</guid>
-				<description>&lt;p&gt;이상하게 utf8으로 바꾸는데 안 바뀌어서, session과 global 양 쪽을 다 바꾸었다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;SET GLOBAL character_set_client = &#34;utf8&#34;, character_set_connection = &#34;utf8&#34;, character_set_database = &#34;utf8&#34;, character_set_results = &#34;utf8&#34; , character_set_server = &#34;utf8&#34;, collation_connection = &#34;utf8_general_ci&#34;, collation_server = &#34;utf8_general_ci&#34;;&#xD;&#xA;SET SESSION character_set_client = &#34;utf8&#34;, character_set_connection = &#34;utf8&#34;, character_set_database = &#34;utf8&#34;, character_set_results = &#34;utf8&#34; , character_set_server = &#34;utf8&#34;, collation_connection = &#34;utf8_general_ci&#34;, collation_server = &#34;utf8_general_ci&#34;;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이유를 모르니 찜찜하지만&amp;hellip; 여튼 해결. 그런데 콘솔에서 접근하면 collation_connection은 여전히  latin1_swedish_ci 으로 뜬다&amp;hellip; 뭐지&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>redis benchmark 사용법</title>
-				<link>https://ezaurum.com/2013/05/redis-benchmark-%EC%82%AC%EC%9A%A9%EB%B2%95/</link>
-				<pubDate>Fri, 03 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/redis-benchmark-%EC%82%AC%EC%9A%A9%EB%B2%95/</guid>
-				<description>&lt;p&gt;redis 실제 사용할 때 성능 체크를 해 보는 간단한 방법&lt;br&gt;&#xA;&lt;code&gt;$ ./redis-benchmark -n 30 -r 32 -d 1024 -c 1000&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;-n 반복 횟수&lt;br&gt;&#xA;-r 키 길이(바이트)&lt;br&gt;&#xA;-d 데이터 길이(바이트)&lt;br&gt;&#xA;-c 동접 클라이언트 갯수&lt;/p&gt;&#xA;&lt;p&gt;코어2 듀오, 램 2기가 리눅스 민트에서 실험해 본 결과 대충 1666 request/s 고, 17ms안에 모든 응답이 돌아왔다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>bash 셀에서 변수 사용</title>
-				<link>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;#!/bin/sh -e&#xD;&#xA;TODAY=`date -u +%Y%m%d`&#xD;&#xA;REDIS_HOME=&#34;/usr/redis-2.6.13/src&#34;&#xD;&#xA;fileName=&#34;redis-&#34;$TODAY&#34;.log&#34;&#xD;&#xA;$REDIS_HOME/redis-server &amp;gt;&amp;gt; $REDIS_HOME/$fileName &amp;amp;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;보시다시피 그냥 변수이름=값 해주면 쓸 수 있고, $를 붙이면 값을 받아오고, 문자열과는 붙여놓으면 자동으로 달라붙는다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>AWS RDS 인코딩 UTF-8으로 설정</title>
-				<link>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;파라마터를 바꾼 다음, DB인스턴스를 리셋해야 한다. 있던 걸 자동으로 바꿔주는 건 아니다.&lt;br&gt;&#xA;이미 있는 데이터는 뺀 다음 다시 넣든지 해야 할 듯. 지금은 데이터가 없는 상태라 새로 만들기만 함.&lt;br&gt;&#xA;&lt;a href=&#34;http://serverfault.com/questions/364773/mysql-5-5-character-encoding-in-amazon-rds&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;일단 파라마터 그룹을 하나 만든다. 변경해야 할 것은 다음과 같다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;character_set_client = utf8&#xD;&#xA;character_set_connection = utf8&#xD;&#xA;character_set_database = utf8&#xD;&#xA;character_set_results = utf8&#xD;&#xA;character_set_server = utf8&#xD;&#xA;collation_connection = utf8_general_ci&#xD;&#xA;collation_server = utf8_general_ci&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;파라마터 그룹을 이걸로 바꾸고, 리셋을 해 준다. 그러면 그 다음부터 들어가는 값은 UTF-8으로 들어가게 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>java -jar 옵션은 classpath를 무시한다</title>
 				<link>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</link>
 				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</guid>
 				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MENIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
-			</item>
-			<item>
-				<title>Sourcetree 에서 access right 에러</title>
-				<link>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</link>
-				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</guid>
-				<description>&lt;p&gt;windows용 sourcetree는 개인키를 ppk파일로 지정해 줘야 한다.&lt;br&gt;&#xA;그러니 git이 잘 돌아가고 있더라도 그대로는 저장소에 접근도 안 된다.&lt;/p&gt;&#xA;&lt;p&gt;그러니 tool 메뉴에서 Create or import SSH keys를 선택하면 putty 키 생성기가 뜨는데, 거기서 Conversions 메뉴의 Import key를 선택한다.&lt;br&gt;&#xA;git이 사용하는 개인키를 선택해서 불러오고, save private keyy를 이용해서 ppk파일을 저장해준다.&lt;/p&gt;&#xA;&lt;p&gt;다시 tool 메뉴에서 Launch SSH Agent를 클릭하면 ppk 파일을 지정하게 되고 그러면 문제는 모두 해결.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/15547331/sourcetree-for-windows-not-working&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Raspberry pi에 개발서버 셋팅</title>
-				<link>https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/</link>
-				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/11/Raspberry-pi%EC%97%90-%EA%B0%9C%EB%B0%9C%EC%84%9C%EB%B2%84-%EC%85%8B%ED%8C%85/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다.&#xD;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/R4VovMDnsIE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xD;&#xA;동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다.&#xD;&#xA;파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시작하질 않아서 새로 파티션을 만들 때 이상한 위치가 잡혀서 숫자를 입력해 줘야 했다.&#xD;&#xA;sd카드를 빠른 걸 샀더니 의외로 금방 끝났다. 동영상은 4mb/s인데 내 껀 29.9mb/s...&#xD;&#xA;타이핑이 힘든 경우 &lt;a href=&#34;http://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition&#34;&gt;여기&lt;/a&gt;에서 복사.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&#xD;&#xA;초기 셋팅 &lt;a href=&#34;http://sonhc.tistory.com/433&#34;&gt;참고 링크&lt;/a&gt; 이거 따라서 다 했다. 여기서는 ssh를 설정했는데 나는 그냥 꽂고 ssh로 연결하니까 되더라. 설정이 달라진건지 내가 하고 잊은건지...&#xD;&#xA;rasp-config를 실행해서 해도 어지간한 건 다 되었다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;일단 이러면 제일 기초적인 건 끝난다.</description>
-			</item>
-			<item>
-				<title>리눅스 콘솔에서 한글이 안 될 때</title>
-				<link>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</link>
-				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;locale 값이 다 정상인데 화면에 한글이 다 깨져서 나온다면, 한글이 확실히 되는 OS에서 ssh 등으로 접속해 보라.&lt;/p&gt;&#xA;&lt;p&gt;OTL&amp;hellip;. 어차피 ssh로 접속해서만 쓸 건데&amp;hellip; 몇 시간 소모한 거지.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Java Enum</title>

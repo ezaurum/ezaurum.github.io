@@ -12,15 +12,15 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Wed, 08 May 2013 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 12:17:39 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/EC2/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>AWS ec2 open-jdk7으로 업그레이드</title>
-				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
-				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</guid>
-				<description>&lt;p&gt;일단 open jdk 7 을 설치한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo yum install java-1.7.0-openjdk&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;그 다음 java에 걸려 있는 심볼릭 링크를 바꿔줘야 하는데,&lt;br&gt;&#xA;/usr/bin/java -&amp;gt; /etc/alternatives/java -&amp;gt;  -&amp;gt; /usr/lib/jvm/(현재 jre)/bin/java&lt;br&gt;&#xA;이렇게 되어 있으므로,&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo ln -s /usr/lib/jvm/jre-1.7.0-openjdk.x86_64/bin/java /etc/alternatives/java7&#xD;&#xA;sudo mv /etc/alternatives/java7 /etc/alternatives/java&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;을 실행해서 심볼릭 링크를 바꿔준다. 지우고 다시 걸어도 되지만, 일단 지우고 거는 사이에 전 링크가 끊어지므로 가능한 영향을 적게 하기 위해서&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;ln -s /location/to/link2 newlink&lt;br&gt;&#xA;mv newlink linkname&lt;/p&gt;</description>
+				<title>AWS 쓰다가 막혔던 것들</title>
+				<link>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</link>
+				<pubDate>Thu, 31 Dec 2026 12:17:39 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/AWS-%EC%93%B0%EB%8B%A4%EA%B0%80-%EB%A7%89%ED%98%94%EB%8D%98-%EA%B2%83%EB%93%A4/</guid>
+				<description>&lt;p&gt;AWS를 쓰면서 막혔던 걸 모았다. 콘솔 화면은 자주 바뀌니까 뭘 눌렀는지보다 왜 그랬는지를 남긴다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;cpu는-노는데-too-many-connections&#34;&gt;CPU는 노는데 too many connections&lt;/h2&gt;&#xA;&lt;p&gt;일정 시간마다 화면을 새로 고치는 게시판이 있었다. 사용자가 200명쯤 넘어가니까 DB에서 too many connections가 나고 아무도 못 들어왔다.&lt;/p&gt;&#xA;&lt;p&gt;DB도 API 서버도 CPU와 메모리는 20% 정도였다. 껐다 켜도 안 되고, 컨테이너를 늘려도 안 됐다.&lt;/p&gt;&#xA;&lt;p&gt;원인은 숫자가 안 맞는 거였다. RDS는 최대 연결 수를 인스턴스 메모리로 계산하는데, 비용을 아낀다고 제일 작은 걸로 바꿔 놔서 45개 정도밖에 안 됐다. 그런데 컨테이너 하나가 연결을 50개까지 쓰게 되어 있었다. 큰 DB를 여러 대 쓰던 때 잡아 둔 설정이 그대로 남아 있었다. 컨테이너를 늘리면 연결을 더 달라고 하니 더 안 되는 게 당연했다.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
