@@ -17,6 +17,28 @@
 
 
     <title>CLI로 클라우드 와치 로그 보기 - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="목적 aws cli 로 cloudwatch 로그 보기 방법(윈도에서 awslogs가 안 먹을때) 로그 그룹 이름으로 로그 스트림들을 얻어온다 aws logs describe-log-streams --log-group-name /log/group/name 받아온 JSON …">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2020/03/CLI%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%99%80%EC%B9%98-%EB%A1%9C%EA%B7%B8-%EB%B3%B4%EA%B8%B0/">
+    <meta property="og:url" content="https://ezaurum.com/2020/03/CLI%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%99%80%EC%B9%98-%EB%A1%9C%EA%B7%B8-%EB%B3%B4%EA%B8%B0/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="CLI로 클라우드 와치 로그 보기">
+    <meta property="og:description" content="목적 aws cli 로 cloudwatch 로그 보기 방법(윈도에서 awslogs가 안 먹을때) 로그 그룹 이름으로 로그 스트림들을 얻어온다 aws logs describe-log-streams --log-group-name /log/group/name 받아온 JSON …">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2020-03-25T09:44:59&#43;09:00">
+    <meta property="article:modified_time" content="2020-03-25T09:44:59&#43;09:00">
+    <meta property="article:tag" content="레시피">
+    <meta property="article:tag" content="따라하기">
+    <meta property="article:tag" content="정리">
+    <meta property="article:tag" content="aws">
+    <meta property="article:tag" content="Cloudwatch">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2020-03-25T09:44:59+09:00","datePublished":"2020-03-25T09:44:59+09:00","description":"목적 aws cli 로 cloudwatch 로그 보기 방법(윈도에서 awslogs가 안 먹을때) 로그 그룹 이름으로 로그 스트림들을 얻어온다 aws logs describe-log-streams --log-group-name /log/group/name 받아온 JSON …","headline":"CLI로 클라우드 와치 로그 보기","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["레시피","따라하기","정리","aws","Cloudwatch"],"mainEntityOfPage":"https://ezaurum.com/2020/03/CLI%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%99%80%EC%B9%98-%EB%A1%9C%EA%B7%B8-%EB%B3%B4%EA%B8%B0/","url":"https://ezaurum.com/2020/03/CLI%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%99%80%EC%B9%98-%EB%A1%9C%EA%B7%B8-%EB%B3%B4%EA%B8%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/recipe/","name":"레시피","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2020/03/CLI%EB%A1%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%99%80%EC%B9%98-%EB%A1%9C%EA%B7%B8-%EB%B3%B4%EA%B8%B0/","name":"CLI로 클라우드 와치 로그 보기","position":3}]}</script>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/favicon.ico" sizes="32x32">

@@ -17,6 +17,27 @@
 
 
     <title>Git에서 특정파일 임시로 커밋내역에서 제외하기 - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="출처 http://blog.outsider.ne.kr/817 스택오버플로우 FallenGameR’s blog Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아 …">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/">
+    <meta property="og:url" content="https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="Git에서 특정파일 임시로 커밋내역에서 제외하기">
+    <meta property="og:description" content="출처 http://blog.outsider.ne.kr/817 스택오버플로우 FallenGameR’s blog Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아 …">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2013-11-24T00:00:00Z">
+    <meta property="article:modified_time" content="2013-11-24T00:00:00Z">
+    <meta property="article:tag" content="git">
+    <meta property="article:tag" content="한줄정리">
+    <meta property="article:tag" content="해결법">
+    <meta property="article:tag" content="Programming">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2013-11-24T00:00:00Z","datePublished":"2013-11-24T00:00:00Z","description":"출처 http://blog.outsider.ne.kr/817 스택오버플로우 FallenGameR’s blog Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아 …","headline":"Git에서 특정파일 임시로 커밋내역에서 제외하기","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["git","한줄정리","해결법","Programming"],"mainEntityOfPage":"https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/","url":"https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/recipe/","name":"레시피","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/","name":"Git에서 특정파일 임시로 커밋내역에서 제외하기","position":3}]}</script>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/favicon.ico" sizes="32x32">

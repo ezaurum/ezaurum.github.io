@@ -17,6 +17,29 @@
 
 
     <title>Spring mvc에서 로직에 이상이 없는데 406에러가 날 때 - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="JSON변환 중, 필드의 jsonProperty가 서로 겹치면 406이 뜬다.">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/">
+    <meta property="og:url" content="https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="Spring mvc에서 로직에 이상이 없는데 406에러가 날 때">
+    <meta property="og:description" content="JSON변환 중, 필드의 jsonProperty가 서로 겹치면 406이 뜬다.">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2013-07-22T00:00:00Z">
+    <meta property="article:modified_time" content="2013-07-22T00:00:00Z">
+    <meta property="article:tag" content="한줄정리">
+    <meta property="article:tag" content="jackson">
+    <meta property="article:tag" content="JSON">
+    <meta property="article:tag" content="MVC">
+    <meta property="article:tag" content="POJO">
+    <meta property="article:tag" content="Spring">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2013-07-22T00:00:00Z","datePublished":"2013-07-22T00:00:00Z","description":"JSON변환 중, 필드의 jsonProperty가 서로 겹치면 406이 뜬다.","headline":"Spring mvc에서 로직에 이상이 없는데 406에러가 날 때","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["한줄정리","jackson","JSON","MVC","POJO","Spring"],"mainEntityOfPage":"https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/","url":"https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/recipe/","name":"레시피","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/","name":"Spring mvc에서 로직에 이상이 없는데 406에러가 날 때","position":3}]}</script>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
