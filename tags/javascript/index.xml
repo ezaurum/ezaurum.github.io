@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 26 Mar 2020 02:00:18 +0900</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 16:20:04 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>겹치는 걸 셀 때는 선을 긋고 민다</title>
+				<link>https://ezaurum.com/2026/12/%EA%B2%B9%EC%B9%98%EB%8A%94-%EA%B1%B8-%EC%85%80-%EB%95%8C%EB%8A%94-%EC%84%A0%EC%9D%84-%EA%B8%8B%EA%B3%A0-%EB%AF%BC%EB%8B%A4/</link>
+				<pubDate>Thu, 31 Dec 2026 16:20:04 +0900</pubDate>
+				<guid>https://ezaurum.com/2026/12/%EA%B2%B9%EC%B9%98%EB%8A%94-%EA%B1%B8-%EC%85%80-%EB%95%8C%EB%8A%94-%EC%84%A0%EC%9D%84-%EA%B8%8B%EA%B3%A0-%EB%AF%BC%EB%8B%A4/</guid>
+				<description>&lt;p&gt;푸는 데 오래 걸린 문제가 두 개 있다. 2010년에 네 시간 걸린 사각형 넓이 문제하고, 2021년에 여섯 시간 넘게 걸린 추석 트래픽 문제다. 트래픽 문제를 풀면서 찾아본 방법으로 사각형 문제도 풀린다. 선을 하나 긋고 왼쪽에서 오른쪽으로 밀면서, 뭔가 바뀌는 데서만 멈춰서 보면 된다. 스위프 라인(sweep line)이라고 한다.&lt;/p&gt;&#xA;&lt;h2 id=&#34;추석-트래픽&#34;&gt;추석 트래픽&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://school.programmers.co.kr/learn/courses/30/lessons/17676&#34;&gt;2018 카카오 블라인드 테스트 문제&lt;/a&gt;다. 요청이 끝난 시각과 걸린 시간이 적힌 로그가 최대 2000줄 있고, 1초 동안 처리한 요청이 제일 많을 때 몇 개인지 구한다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Vue에서 form 조건부 validation</title>
 				<link>https://ezaurum.com/2020/03/Vue%EC%97%90%EC%84%9C-form-%EC%A1%B0%EA%B1%B4%EB%B6%80-validation/</link>
