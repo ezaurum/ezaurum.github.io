@@ -37,20 +37,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://gamedevforever.com/201&#34;&gt;OAuth를 통해 보는 안전한 통신 프로토콜의 조건&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://helloworld.naver.com/helloworld/24942&#34;&gt;oAuth와 춤을&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://oauth.net&#34;&gt;oAuth 공식 사이트&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Jackson이 null 인 프로퍼티를 빼고 Serialize하게 하기</title>
-				<link>https://ezaurum.com/2013/07/Jackson%EC%9D%B4-null-%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EB%A5%BC-%EB%B9%BC%EA%B3%A0-Serialize%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Thu, 25 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/Jackson%EC%9D%B4-null-%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EB%A5%BC-%EB%B9%BC%EA%B3%A0-Serialize%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;클래스 선언부에 다음을 추가&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;@JsonSerialize(include = JsonSerialize.Inclusion.NON_NULL)&#xD;&#xA;public class Blabla { ... }&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;상속도 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>gradle에서 jetty 9 쓰기</title>
-				<link>https://ezaurum.com/2013/05/gradle%EC%97%90%EC%84%9C-jetty-9-%EC%93%B0%EA%B8%B0/</link>
-				<pubDate>Thu, 23 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/gradle%EC%97%90%EC%84%9C-jetty-9-%EC%93%B0%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://issues.gradle.org/browse/GRADLE-1956&#34;&gt;gradle에 plugin으로 사용되는 jetty는 jetty 9이 아니다.&lt;/a&gt;&lt;br&gt;&#xA;그러므로 WebApplicationInitializer를 써서 만든 앱은 돌아가지 않는다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://issues.gradle.org/browse/GRADLE-1956?focusedCommentId=17019&amp;amp;page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-17019&#34;&gt;저 이슈 말미의 커멘트&lt;/a&gt;에 나온 방법으로 해결. 이걸로 6시간 넘게 잡아먹었다&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>웹 프로그래머를 위한 서블릿 컨테이너의 이해</title>
 				<link>https://ezaurum.com/2013/05/%EC%9B%B9-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%84%9C%EB%B8%94%EB%A6%BF-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%9D%98-%EC%9D%B4%ED%95%B4/</link>
 				<pubDate>Thu, 09 May 2013 00:00:00 +0000</pubDate>
@@ -58,67 +44,11 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.hanb.co.kr/ebook/look.html?isbn=9788979149685&#34;&gt;이 책&lt;/a&gt;의 감상문 쓰기 이벤트에 응모해서 쓴 감상.&lt;br&gt;&#xA;웹 개발자로서 일을 하면서도 항상 이 서블렛이라는 게 찜찜했다.&lt;br&gt;&#xA;얘도 분명히 JVM에서 돌아가는 프로그램일 뿐인데, 어쩐지 콘솔 프로그램과는 전혀 다른 규칙이 적용되는 것 같고, 시원스레 설명된 책도 찾기 힘들었다.&lt;br&gt;&#xA;그래서 문제가 생기면 장님 문고리 잡듯 어찌어찌 해결해 왔는데, 하고도 찜찜했다.&lt;br&gt;&#xA;마치 콘솔 프로그램과 웹 프로그램 사이에는 깊은 서블릿이라는 강이 펼쳐져 있는데 눈을 감았다 뜨면 건너편으로 건너만 갈 수 있을 뿐, 강은 한 번도 보지 못한 것과 같았다.&lt;br&gt;&#xA;거기에 이 책이 다리가 되어 주었다.&lt;br&gt;&#xA;초반의 꼼꼼한 HTTP 설명부터, 서블릿을 이해하기 위한 모든 기초설명까지 모두 담겨 있었다.&lt;br&gt;&#xA;실습해 볼 수 있는 코드가 있는 것도 좋았고, 연습문제도 적절했다.&lt;br&gt;&#xA;예제소스에 대한 github 링크 같은게 있으면 더 좋았을텐데 없는게 아쉬웠다.&lt;br&gt;&#xA;지금 진행하는 프로젝트에 활용도 할 수 있을것 같고, 읽기만 했는데도 어쩐지 실력이 늘어난 것 같은, 좋은 책 특유의 착각이 들게 해 주는 책이었다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Request 객체를 파라마터로 받아오지 않고 참조하기</title>
-				<link>https://ezaurum.com/2012/07/Request-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%ED%8C%8C%EB%9D%BC%EB%A7%88%ED%84%B0%EB%A1%9C-%EB%B0%9B%EC%95%84%EC%98%A4%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%B0%B8%EC%A1%B0%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Fri, 13 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/Request-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%ED%8C%8C%EB%9D%BC%EB%A7%88%ED%84%B0%EB%A1%9C-%EB%B0%9B%EC%95%84%EC%98%A4%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%B0%B8%EC%A1%B0%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://static.springsource.org/spring/docs/2.0.x/api/org/springframework/web/context/request/RequestContextHolder.html&#34;&gt;RequestContextHolder&lt;/a&gt;를 쓰면 됨.&lt;br&gt;&#xA;쓰레드에다가 필요 정보가 다 저장되므로 같은 쓰레드에서 돌아가는 애들은 정보 공유가 됨. &amp;hellip;그럼 한 쓰레드에서 두 개 이상이 돌아가는&amp;hellip; 건 없나? 모르겠네.&lt;br&gt;&#xA;깔끔해 지긴 하지만 직관적이진 않은 방법같다. 그래도 서비스단에 request가 주렁주렁 달려서 내려가거나 컨트롤러에서 체크를 하느니 이걸 하겠어.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring multipart upload에서 put 메소드 사용</title>
-				<link>https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Wed, 11 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://commons.apache.org/fileupload/&#34;&gt;org.apache.commons.fileupload.FileUploadBase 에서 multipart를 POST만 인식하게 되어 있으므로&lt;/a&gt;, 그냥은 안 된다. 자꾸 파라마터가 없다는 에러를 보게 될 것.&lt;br&gt;&#xA;해결방법은 당연히 스택오버플로우에&amp;hellip; &lt;a href=&#34;http://stackoverflow.com/questions/7981640/spring-3-0-fileupload-only-with-post/10041789#10041789&#34;&gt;이 링크 참조&lt;/a&gt;&lt;br&gt;&#xA;이 방법으로 CommonsMultipartResolver를 상속해서 put 메소드도 인식하게 해 주면, put으로 업로드 해도 정상 작동.&lt;br&gt;&#xA;이방법을 쓴 건 3.0이지만, 소스 뜯어보니 아직 3.1도 안 되는 듯 하다.&lt;br&gt;&#xA;당분간 이걸 써야지&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>이클립스에서 jquery validation 에러 해결</title>
-				<link>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-jquery-validation-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0/</link>
-				<pubDate>Tue, 10 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-jquery-validation-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/4282448/change-eclipse-settings-to-ignore-errors-on-a-specific-file&#34;&gt;jquery validation 에러 해결 방법&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>이클립스에서 JSP를 열 때 JSP editor가 기본으로 열리게 하기</title>
-				<link>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-JSP%EB%A5%BC-%EC%97%B4-%EB%95%8C-JSP-editor%EA%B0%80-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%EC%97%B4%EB%A6%AC%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-JSP%EB%A5%BC-%EC%97%B4-%EB%95%8C-JSP-editor%EA%B0%80-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%EC%97%B4%EB%A6%AC%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;어째선지 가끔 JSP가 디자인 모드(HTML 디자인 편집기 같은 형태) 로 열릴 때가 있다.&lt;br&gt;&#xA;그럴 때는 Window-&amp;gt;General-&amp;gt;Editors-&amp;gt;File Associations에서 JSP 파일을 찾고 아래쪽에서 JSP editor를 디폴트로 지정!&lt;br&gt;&#xA;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/07/11.png&#34;&gt;&lt;img src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/07/11.png&#34; alt=&#34;&#34; title=&#34;1&#34; width=&#34;674&#34; height=&#34;684&#34; class=&#34;alignnone size-full wp-image-1772&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>파일 이름에 하이픈을 써야 할까 언더라인을 써야 할까</title>
 				<link>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</link>
 				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
 				<description>&lt;p&gt;새로 JSP 파일 하나를 만들려고 보니 이름 짓는데서 막혔다.&lt;br&gt;&#xA;한 단어로 되어 있으면 괜찮은데 세 단어, 줄인다면 두 단어를 써야 할 상황이었다.&lt;br&gt;&#xA;카멜표기법은 일단 집어치우고(여러 문제는 집어치우고, java바깥에서는 너무 이상하다. 확실히.)&lt;br&gt;&#xA;어쨌건 그러면 표준에 맞추는 게 원칙.&lt;br&gt;&#xA;convention으로 처음 찾아본 &lt;a href=&#34;http://java.sun.com/developer/technicalArticles/javaserverpages/code_convention/&#34;&gt;sun의 코딩 컨벤션&lt;/a&gt;은 별 도움이 안 되었다&amp;hellip; 왜 파일 이름이라면서 확장자만 말하는건데.&lt;br&gt;&#xA;본격 vs 를 이용해 싸움을 시키자 역시나 이미 많은 사람들이 논의를 했었다.&lt;br&gt;&#xA;&lt;a href=&#34;http://pixelposition.com/hyphens-underscores/&#34;&gt;링크 1&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.codinghorror.com/blog/2006/04/of-spaces-underscores-and-dashes.html&#34;&gt;링크 2&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://superuser.com/questions/117130/what-character-to-separate-words-in-filenames-dashes-periods-underscores&#34;&gt;링크 3&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.mattcutts.com/blog/dashes-vs-underscores/&#34;&gt;링크 4&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;결론은. 대시(하이픈)을 쓰자. 언더라인은 시프트 누르기도 귀찮아&amp;hellip;.&lt;/strong&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Filter의 사용</title>
-				<link>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Mon, 04 Jun 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;IE 3rd party cookie정책 때문에, 모든 응답 헤더에 특정 구문을 넣을 일이 있어서 filter기능을 이용해 보기로 했다.&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/389456/cookie-blocked-not-saved-in-iframe-in-internet-explorer&#34;&gt;P3P라든가 기타등등에 대한 설명&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://ideone.com/DxmHP&#34;&gt;만든 필터&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/7949908/servlet-filter-for-all-requests&#34;&gt;모든 리퀘스트에 대해 필터 적용&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/1087140/adding-custom-http-headers-in-java&#34;&gt;필터 만드는 법 예제&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;스택 오버플로우 없었으면 어쩔 뻔&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>consumes과 produces 조건 @RequestMapping에 쓰기</title>
-				<link>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/new-in-3.1.html#d0e1589&#34;&gt;spring 3.1에서 @RequestMapping에 새 조건 두 개가 들어갔다.&lt;/a&gt;&lt;br&gt;&#xA;그 이외에도 많은 것들이 바뀌었지만, 일단은 당장 쓸 수 있는 이것부터.&lt;br&gt;&#xA;&lt;a href=&#34;http://toby.epril.com/?p=1212&#34;&gt;여기&lt;/a&gt;서도 볼 수 있는데, 기본적으로 &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-consumes&#34;&gt;consumes&lt;/a&gt;는 header의 &lt;a href=&#34;http://coderant.egloos.com/3706282&#34;&gt;Content-Type&lt;/a&gt; 대체, &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-produces&#34;&gt;produces&lt;/a&gt;는 Accept 대체가 된다.&lt;/p&gt;&#xA;&lt;p&gt;이렇게 쓰면 된다.&lt;br&gt;&#xA;@RequestMapping(value=&amp;quot;/&amp;quot;, consumes={&amp;ldquo;application/json&amp;rdquo;,&amp;ldquo;multipart/form-data&amp;rdquo;,&amp;ldquo;application/x-www-form-urlencoded&amp;rdquo;})&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring 3.1 profile 이클립스에서 사용</title>
-				<link>https://ezaurum.com/2012/05/Spring-3.1-profile-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/Spring-3.1-profile-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;스프링 3.1부터 메이븐처럼 profile 설정을 사용할 수 있게 되었다. 그래서 개발과 실서버의 설정을 다르게 만들 수 있음.&lt;br&gt;&#xA;상세설명은 &lt;a href=&#34;http://raymondhlee.wordpress.com/2011/08/08/using-spring-3-1-profile-to-run-a-web-application-in-different-environment/&#34;&gt;영어지만 여기&lt;/a&gt;를 참조하시고, 문제는 커맨드라인에서 실행하는 게 아니라 이클립스에서 실행할 때다.&lt;br&gt;&#xA;모르는 게 나만이 아니라는 생각에 올려둠.&lt;br&gt;&#xA;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/05/11.png&#34;&gt;&lt;img src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/05/11.png&#34; alt=&#34;&#34; title=&#34;1&#34; width=&#34;850&#34; height=&#34;317&#34; class=&#34;alignnone size-full wp-image-1720&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;서버를 더블클릭해서 나오는 저 화면에서 다시 Open launcher configuration을 클릭하고, 나온 화면에서 Enviroment 탭에다가 저런 식으로 추가 해 주면 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring application context schema version 지정</title>
-				<link>https://ezaurum.com/2012/05/Spring-application-context-schema-version-%EC%A7%80%EC%A0%95/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/Spring-application-context-schema-version-%EC%A7%80%EC%A0%95/</guid>
-				<description>&lt;p&gt;스프링 어플리케이션 콘텍스트 파일 처음에 스키마를 지정해 주는데, 스키마 파일 버전 지정 안 하면 그냥 알아서 가져온다.&lt;br&gt;&#xA;링크 들어가서 파일 직접 받아보니 최신(현재 3.1)과 버전 지정 안 한 파일이 똑같다. 최신버전으로 자동 갱신 되는 듯.&lt;br&gt;&#xA;그러니 모를 때는 귀찮게 검색하지 말고 그냥 적으면 되겠다.&lt;br&gt;&#xA;출처 - &lt;a href=&#34;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&#34;&gt;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>High Performance Javascript</title>
@@ -149,13 +79,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;영문 - &lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;http://ejohn.org/blog/how-javascript-timers-work/&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;한글 - &lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;http://okjungsoo.tistory.com/entry/JavaScript-Timer&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;뽀모도로 타이머를 만들던 중, setInterval을 이용하여 코드를 짜니 25분 짜리 타이머에서 한 15초 가량 오차가 나는 것을 발견, 이리저리 뒤지자 이런 것이 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;간단한 결론은, &lt;del datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;오차가 적어야 하는 상황이면 setTimeout을 쓰라는 것.&lt;/del&gt;&lt;ins datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;setTimeout을 쓴다고 해도 그래도 오차가 없어지지는 않음&amp;hellip;.(new Date()).getMillisecond()를 쓰면 시각 자체에 대한 정확성은 그래도 어느 정도까지는 보장할 수 있을테니까 그것으로 타협.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/Google-code-blog에-소개된-JavaScript-Timer&#34;&gt;타이머 성능 관련 링크&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Java 컨테이너에 Form 값의 encoding 깨질 때</title>
-				<link>https://ezaurum.com/2010/10/Java-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%97%90-Form-%EA%B0%92%EC%9D%98-encoding-%EA%B9%A8%EC%A7%88-%EB%95%8C/</link>
-				<pubDate>Fri, 22 Oct 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/10/Java-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%97%90-Form-%EA%B0%92%EC%9D%98-encoding-%EA%B9%A8%EC%A7%88-%EB%95%8C/</guid>
-				<description>&lt;p&gt;점검사항은 아래 세가지.&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;폼에서 정확히 인코딩을 지정해서 넘겨주는가?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;서버에서 정확히 인코딩을 인식하는가?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB에서 정확히 인코딩을 인식하는가?&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;이다.&#xD;&#xA;&lt;ol&gt;&#x9;&lt;li&gt;폼에서 정확히 인코딩을 지정해서 념겨주는가?&#xD;&#xA;&lt;p&gt;이 경우는 일단 문서 첫머리에 meta태그가 utf-8으로 지정되어 있고, 폼에 accept-charset 어트리뷰트가 지정되어 있고, 브라우저에서 확인해서 문서가 utf-8으로 읽히는 상황이라면 문제 없다고 보면 된다. UTF-8으로 나와야 하는 페이지가 UTF-8으로 안나오는 경우는 여기서 다룰 게 아니다.&lt;/p&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;meta http-equiv=&#34;Content-Type&#34; content=&#34;text/html; charset=UTF-8&#34; /&amp;gt;&#xD;&#xA;&amp;lt;meta charset=&#34;UTF-8&#34; /&amp;gt;&#xD;&#xA;&amp;lt;form accept-charset=&#34;UTF-8&#34; &amp;gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;/li&gt;&#x9;&lt;li&gt;서버에서 인코딩을 제대로 인식하는가?&#xD;&#xA;&lt;p&gt;경험상 대부분 문제는 여기서 발생한다. 특히 서버 관리자와 프로그래머가 독립적으로 있고, 서로 업무 연계가 힘든 상황이라면 더욱 문제다. 가능하면 인코딩을 서버 설정에 맞추자.&#xD;&#xA;java라면 아래와 같이 해결.&#xD;&#xA;&lt;code&gt;request.setCharacterSet(&#34;utf-8&#34;); &lt;/code&gt;&#xD;&#xA;php도 비슷한 게 있을 터다. 하지만 여기서는 문제를 못 봤으니까 빼고. 일단 대부분의 문제는 저걸로 해결될 거다.&#xD;&#xA;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>텍스트로 되어 있는 색상 목록을 치환하기</title>
 				<link>https://ezaurum.com/2010/09/%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EB%90%98%EC%96%B4-%EC%9E%88%EB%8A%94-%EC%83%89%EC%83%81-%EB%AA%A9%EB%A1%9D%EC%9D%84-%EC%B9%98%ED%99%98%ED%95%98%EA%B8%B0/</link>
 				<pubDate>Mon, 20 Sep 2010 00:00:00 +0000</pubDate>
@@ -170,53 +93,11 @@
 				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Outline의 처리에 있어 4개 브라우저의 차이</title>
-				<link>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
-				<pubDate>Mon, 16 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-1145&#34; title=&#34;Untitled-1&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;322&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다.&lt;/p&gt;&#xA;&lt;p&gt;IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.)  대각선 없다.&lt;/p&gt;&#xA;&lt;p&gt;FF - 내용이 없는 경우, outline을 나중에 그리고, 내용이 있는 경우, outline을 먼저 그린다. img가 block 이 아니므로 width, height안 먹는다.&lt;/p&gt;&#xA;&lt;p&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;title&amp;gt;&amp;lt;/title&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;img{&lt;br&gt;&#xA;outline:15px solid green;&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;border:20px solid gray;&lt;br&gt;&#xA;width:150px;&lt;br&gt;&#xA;height:150px;&lt;/p&gt;&#xA;&lt;p&gt;}&lt;/p&gt;&#xA;&lt;p&gt;.a1&lt;br&gt;&#xA;{&lt;br&gt;&#xA;border:5px solid red;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;.a2&lt;br&gt;&#xA;{&lt;br&gt;&#xA;outline:15px solid yellow;&lt;br&gt;&#xA;margin:5px;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&lt;br&gt;&#xA;&amp;lt;/body&amp;gt;&lt;br&gt;&#xA;&amp;lt;/html&amp;gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>input.value = textarea.innerHTML 의 작동</title>
-				<link>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</link>
-				<pubDate>Thu, 12 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</guid>
-				<description>&lt;p&gt;input.value = textarea.innerHTML;&lt;br&gt;&#xA;이라는 구문이 실행될 때, innerHTML안에 tag가 있으면 &amp;gt;가  &amp;amp;gt;로, &amp;lt;가 &amp;amp;lt;로 바뀐다.&lt;br&gt;&#xA;(IE6에서 확인)&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>IP network 주소</title>
 				<link>https://ezaurum.com/2010/08/IP-network-%EC%A3%BC%EC%86%8C/</link>
 				<pubDate>Tue, 03 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/IP-network-%EC%A3%BC%EC%86%8C/</guid>
 				<description>&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/host.png&#34; alt=&#34;ip 주소 구조&#34; title=&#34;host&#34; width=&#34;480&#34; height=&#34;316&#34; class=&#34;alignnone size-full wp-image-1032&#34; /&gt;&#xD;&#xA;&lt;p&gt;0### ####.xxxx xxxx.xxxx xxxx.xxxx xxxx A class(0-127) 네트워크 2^7 -2개, 각 네트워크마다 호스트 2^24-2개&lt;br&gt;&#xA;10## ####.#### ####.xxxx xxxx.xxxx xxxx B class(128-191) 네트워크 2^14-2개, 각 네트워크마다  호스트 2^16-2개&lt;br&gt;&#xA;110# ####.#### ####.#### ####.xxxx xxxx C class(192-223) 네트워크 2^21-2개, 각 네트워크마다  호스트 2^8-2개&lt;/p&gt;&#xA;&lt;p&gt;각 위치마다 빠지는 두 개는 네트워크부(#로 표시된 것)와 호스트부(x로 표시된 것)0과 1로 채운 2가지.&lt;br&gt;&#xA;네트워크부를 모두 0으로 채운 것은 이 네트워크 그 자체를 의미한다고 한다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/791/index.htm&#34;&gt;RFC 791&lt;/a&gt;참조&lt;br&gt;&#xA;네트워크부를 1로 채운 것은 &lt;a href=&#34;http://en.wikipedia.org/wiki/Broadcast_address&#34;&gt;브로드 캐스트 주소&lt;/a&gt;로 쓰인다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/922/index.htm&#34;&gt;RFC 922 참조&lt;/a&gt; 127.0.0.1은 보통 localhost(this machine, 지금 사용하고 있는 바로 그 기계)를 의미한다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>CSS옆으로 누운 品자형 만들기</title>
-				<link>https://ezaurum.com/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/</link>
-				<pubDate>Fri, 30 Jul 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;옆으로 누운 品자형 만들기&lt;br&gt;&#xA;&lt;img class=&#34;alignnone size-full wp-image-976&#34; title=&#34;옆으로 누운 品자형 레이아웃&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/07/Untitled-11.png&#34; alt=&#34;&#34; width=&#34;296&#34; height=&#34;42&#34; /&gt;&lt;br&gt;&#xA;이런 걸 만들려고 한다.&lt;/p&gt;&#xA;&lt;p&gt;방안 1 -div를 3개만 쓰는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;float:left;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;height:20px;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#first {height:40px;}&lt;/p&gt;&#xA;&lt;p&gt;#second{&lt;br&gt;&#xA;width:140px;&lt;br&gt;&#xA;background:green;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#last{&lt;br&gt;&#xA;width:140px;&lt;/p&gt;&#xA;&lt;p&gt;position:relative;&lt;br&gt;&#xA;left:-140px;&lt;br&gt;&#xA;top:20px;&lt;/p&gt;&#xA;&lt;p&gt;background:yellow;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;/p&gt;&#xA;&lt;div id=&#34;first&#34;&gt;길다란 가변형 문자열&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;second&#34;&gt;고정폭/고정높이&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;last&#34;&gt;고정폭&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&amp;lt;/body&amp;gt;&#xD;&#xA;&amp;lt;/html&amp;gt;&#xD;&#xA;문제점 - 부모 element가 보이는 것보다 좀 더-div#last의 폭이 추가된만큼- 커야 한다.&#xD;&#xA;&lt;p&gt;방안 2 -div를 4개 쓰는 경우, 즉 부모 엘리먼트를 하나 두는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;}&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>다른 프레임으로 폼 값 전송</title>
-				<link>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</link>
-				<pubDate>Sat, 19 Sep 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</guid>
-				<description>&lt;p&gt;자바스크립트 이용&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;window.open(&#34;title&#34;, &#34;frameName&#34;, &#34;width=600, height=400, scrollbars=yes&#34;); &#xD;&#xA;document.form1.action = &#34;action.php&#34;; &#xD;&#xA;document.form1.target = &#34;frameName&#34;;&#xD;&#xA;document.form1.method = &#34;post&#34;; &#xD;&#xA;document.form1.submit();&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
-				<title>opera 백업하기</title>
-				<link>https://ezaurum.com/2009/02/opera-%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Mon, 09 Feb 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/02/opera-%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;백업할 디렉토리 위치 확인&#xD;&#xA;오페라 주소창에서 &lt;code&gt;opera:about&lt;/code&gt; 라고 친다.&#xD;&#xA;그럼 경로 정보가 나온다. 내 경우(Windows7, Administrator계정 사용)는 아래와 같았음 &#xD;&#xA;환경설정&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofileopera6.ini&#xD;&#xA;저장한 세션&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofilesessionsautopera.win&#xD;&#xA;북마크&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofileopera6.adr&#xD;&#xA;Opera 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofile&#xD;&#xA;캐시&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperaprofilecache4&#xD;&#xA;도움말&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperaprofileopcache&#xD;&#xA;메일 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperamail&#xD;&#xA;플러그인 경로&#xD;&#xA;C:Program Files (x86)OperaProgramPlugins&#xD;&#xA;User CSS 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofilestylesuser&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;필요한 것들을 복사한다.&#xD;&#xA;참고 - RSS feed 메세지는 mail에 저장된다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;OS를 새로 설치하거나 뭐, 하려고 했던 걸 한다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;새로 깐 오페라 주소창에서 &lt;code&gt;opera:about&lt;/code&gt; 라고 친다.&#xD;&#xA;경로 정보를 확인한다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;백업한 데이터를 덮어씌운다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;</description>
-			</item>
-			<item>
-				<title>Ubuntu Apache2 사용자별 웹 디렉토리 설정</title>
-				<link>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Sat, 29 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;http://leeted.egloos.com/1489000&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;위 링크 참고 했음.&lt;/p&gt;&#xA;&lt;p&gt;콘솔에서 입력.&lt;/p&gt;&#xA;&lt;p&gt;cd /etc/apache2/mods-available&lt;br&gt;&#xA;sudo cp userdir.conf userdir.load /etc/apache2/mods-enabled&lt;br&gt;&#xA;sudo /etc/init.d/apache2 restart&lt;/p&gt;&#xA;&lt;p&gt;이후, 각 유자가 자기 홈 디렉 토리에다 public_html을 만들어주면 된다. 아래와 같은 식?&lt;br&gt;&#xA;cd ~&lt;br&gt;&#xA;mkdir public_html&lt;br&gt;&#xA;public_html 디렉토리 아래에 index.html 생성&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>외부 서버에서 프레임으로 문서를 읽게 하고 싶지 않을 때</title>

@@ -226,27 +226,6 @@
 				<description>&lt;p&gt;공식 홈피의 문서를 대충 맘대로 옮겼다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Near Realtime (NRT)&lt;br&gt;&#xA;엘라스틱 서치는 거의 실시간 플랫폼이다. 이 말은 검색할 수 있도록 인덱스를 만드는 데 1초쯤은 걸릴 수 있다는 거다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;클러스터, Cluster&lt;br&gt;&#xA;클러스터는 데이터 전체를 함께 가지고서 검색하고 색인하고 있는 한개 이상의 노드(서버) 집합이다.&lt;br&gt;&#xA;클러스터는 이름으로 구분되는데, 기본값은 &amp;ldquo;elasticsearch&amp;quot;이다. 한 번 이름을 지정하면 거기에만 속해 있는다. 다른 환영이라도 같은 클러스터 네임을 재사용하지 않도록 한다. 안 그러면 노드가 엉뚱한 데 붙을 수 있다.&lt;br&gt;&#xA;logging-stage, logging-product 이렇게하도록.&lt;br&gt;&#xA;클러스터에는 노드 하나만 있을 수도 있고, 이름이 다르면 여러 독립된 클러스터를 만들 수 있다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Node, 노드&lt;br&gt;&#xA;노드는 클러스터의 일부인 서버하나다. 노드에는 이름이 붙는데, 없으면 기동시 UUID를 가지고 자동생성. 어느 노드가 어느 클러스터에 붙었는지 관리 할 때 중요하다.&lt;br&gt;&#xA;클러스터 이름을 지정 안 해주면 elasticsearch로 네트워크 안에 있는 애들끼리 서로 검색해서 붙어버린다.&lt;br&gt;&#xA;아무 클러스터도 없으면 elasticsearch를 가지고 새로 만든다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;인덱스, Index&lt;br&gt;&#xA;인덱스는 비슷한 특성을 가진 문서의 집합이다.&lt;br&gt;&#xA;예를 들면, 고객정보에 대한 인덱스, 상품에 대한 인덱스,주문에 대한 인덱스를 가질 수 있다.&lt;br&gt;&#xA;원하는 대로 생성 가능하다. 인덱스는 모두 소문자로 된 이름으로 구분 가능하고, 인덱스 안의 도큐먼트를 검색하고 기타등등에 이용가능하다.&lt;br&gt;&#xA;테이블이라고 생각하면 된다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;타입, Type&lt;br&gt;&#xA;인덱스 안에서, 하나 이상의 타입을 정의할 수 있다. 타입은 의미를 맘대로 결정할 수 있는 논리적인 카테고리/파티션이다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;도큐먼트, Document&lt;br&gt;&#xA;도큐먼트는 색인될 수 있는 정보의 기본 단위이다. 예를 들어, 한 유저에 대한 도큐먼트 하나가 있고, 한 상품에 대한 도큐먼트 하나, 한 주문에 대한 도큐먼트를 따로 가질 수 있다.&lt;br&gt;&#xA;도큐먼트는 JSON  으로 색인된다.&lt;br&gt;&#xA;테이블의 로우라고 생각하면 된다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;샤드와 레플리카, Shards &amp;amp; Replicas&lt;br&gt;&#xA;인덱스는 엄청 클 수 있다. 인덱스 하나에 10억개 도큐먼트가 들어가면 1TB  정도 된다.  그러면 한 노드에서 처리하기는 너무 느리다.&lt;br&gt;&#xA;이 문제를 해결하기 위해서, 엘라스틱 서치는 인덱스를 더 작은 단위로 쪼갤수 있는 기능을 제공하는데 그게 샤드다. 인덱스를 만들면, 원하는 데로 샤드를 지정할 수 있다. 각 샤는 완전히 기능하는 독립된 인덱스고 클러스터 내의 어느 노드에서도 돌아간다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;샤딩은 수평적 분할/확장을 가능하게 한다.&lt;/li&gt;&#xA;&lt;li&gt;샤딩은 샤드들 간 분산/병렬 처리를 가능하게 한다.&lt;br&gt;&#xA;샤드, 레플리카는 최초 index가 생성될 때 지정 가능하다. 그 말은 만들고 나서 변경이 불가능하다는 말이다.&lt;br&gt;&#xA;엘라스틱 서치의 기본 값은 5개 기본 샤드와 1 개 레플리카이다. 노드가 둘이 되면 10개 샤드와 2개 레플리카가 된다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
-				<title>페북 로그인 연동</title>
-				<link>https://ezaurum.com/2015/12/%ED%8E%98%EB%B6%81-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99/</link>
-				<pubDate>Fri, 11 Dec 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/12/%ED%8E%98%EB%B6%81-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99/</guid>
-				<description>&lt;p&gt;페이스북 유니티3D 연동은 좋은 자료가 많다.&lt;/p&gt;&#xA;&lt;p&gt;페이스 북 연동이라고 해도 사실 Graph API를 쓸 일은 잘 없으니 액세스 토큰 받아오는 거랑, 퍼미션 창 띄우는 부분에서 에디터인 경우 레거시 GUI를 쓰고 있어서 그 부분만 정리했다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&#34;&gt;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring boot 감상</title>
-				<link>https://ezaurum.com/2015/10/Spring-boot-%EA%B0%90%EC%83%81/</link>
-				<pubDate>Sun, 11 Oct 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/10/Spring-boot-%EA%B0%90%EC%83%81/</guid>
-				<description>&lt;p&gt;스프링을 쓸 일이 오랜만에 생겨서 기왕 하는 거 신기술! 이라는 평소의 마음가짐으로 스프링 부트를 골라봤다.&lt;/p&gt;&#xA;&lt;p&gt;참고 문서는 아주아주 널려 있어서 간단하게 해결할 수 있었다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://theeye.pe.kr/archives/2014&#34;&gt;http://theeye.pe.kr/archives/2014&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://mudchobo.tistory.com/549&#34;&gt;http://mudchobo.tistory.com/549&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://woniperstory.tistory.com/230&#34;&gt;http://woniperstory.tistory.com/230&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://bcho.tistory.com/979&#34;&gt;http://bcho.tistory.com/979&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;참고 문서를 읽는 것보다 간편하게 처리할 수 있었다. 3.0 때의 xml 삽질을 생각하면 아&amp;hellip;.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>파이썬 DB 입력툴</title>
-				<link>https://ezaurum.com/2015/09/%ED%8C%8C%EC%9D%B4%EC%8D%AC-DB-%EC%9E%85%EB%A0%A5%ED%88%B4/</link>
-				<pubDate>Fri, 11 Sep 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/09/%ED%8C%8C%EC%9D%B4%EC%8D%AC-DB-%EC%9E%85%EB%A0%A5%ED%88%B4/</guid>
-				<description>&lt;p&gt;xml 파일 파싱해서 DB에 넣는 간단한 툴.&lt;br&gt;&#xA;인터넷 검색에 한시간쯤 걸리고 코딩에 30분은 걸린듯&amp;hellip;&lt;br&gt;&#xA;파이썬은 할 때마다 인터넷을 찾아봐야 하는 문제가 있긴 하지만 언제나 결과물이 만족스럽다.&lt;br&gt;&#xA;&lt;a href=&#34;https://gist.github.com/ezaurum/61d748130f185c964960.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/61d748130f185c964960.js&#34;&gt;https://gist.github.com/ezaurum/61d748130f185c964960.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>9월 첫째주 정리</title>
 				<link>https://ezaurum.com/2015/09/9%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%EC%A0%95%EB%A6%AC/</link>
 				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
@@ -259,27 +238,6 @@
 				<pubDate>Sun, 12 Jul 2015 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2015/07/%EB%B3%B4%EB%9D%BC%EC%B9%B4%EC%9D%B4-%EC%97%AC%ED%96%89%EA%B8%B0/</guid>
 				<description>&lt;h3 id=&#34;첫날---보라카이에-가는데는-12시간이-걸린다&#34;&gt;첫날 - 보라카이에 가는데는 12시간이 걸린다&lt;/h3&gt;&#xA;&lt;p&gt;차타고 비행기 타고 배타고 하느라 하루종일 보냄.&lt;br&gt;&#xA;집에서 오전 11시에 출발해서 인천공항까지 가는데 두시간.&lt;br&gt;&#xA;비행기 출발 세 시간 전부터 탑승권 발매 가능한데, 비행기 한시간 늦게 옴. 그래서 한시간 동안 여유있게 밥 먹고 놀았음.&lt;br&gt;&#xA;여튼 그래서 입국 심사 통과하는데 한시간 안 걸렸는데&amp;hellip; 백팩 안에 맥가이버 칼이 있어서 빠꾸.&lt;br&gt;&#xA;맡겨 놓을 데도 없고 해서 택배로 집에 보내는데 공항에서 보내는 택배는 비쌌음. 만 이천원 내고 집으로 발송.&lt;br&gt;&#xA;그 다음 다시 입국심사 거치고 입장.&lt;br&gt;&#xA;일단 면세구역까지 가니까 두시간 정도 남음. 상황보니 쇼핑할 시간이 문제라 세시간 전에 가라는 거 같음. 아마 큰 비행사 비행기를 타면 탑승권 발매하는데도 시간이 더 걸릴지도 모르지만&amp;hellip; 두시간 전에만 가도 매우 충분할 듯.&lt;br&gt;&#xA;살 것도 별로 없었지만, 일단 술을 좀 사고, 선물용으로 쓸 담배도 좀 사고, 누나가 부탁한 화장품도 삼. 사실 화장품은 인터넷 면세점서 미리 골라서 주문해 두고 여기서 받기만 했음. 인터넷 면세점이 여러모로 싼듯.&lt;br&gt;&#xA;어쨌든 뱅기타러 들어가서 다시 뱅기 문 나오는데 다섯시간 소요. 직항.&lt;br&gt;&#xA;하지만 도착하면 여기가 한국보다 한 시간 늦음. GMT+8&lt;br&gt;&#xA;뱅기 안에서 물을 마시려고 물통에 빨대를 꽂으니 물이 팍 하고 튀어올랐음. 기압차 때문으로 추정.&lt;br&gt;&#xA;에어컨은 빵빵. 문 열고 나오니 정말 더웠음. 거기서 짐검사 하고 이래저래 하는데 한 시간쯤. 관세 물리기 위해 짐검사 많이 한다고 하던데 열어보라고는 했음.&lt;br&gt;&#xA;나오니 택시인지 봉고인지 호객꾼들이 많았음. 하지만 호텔까지 데려다준다는 사우스웨스트 버스 예매를 해서 그걸 타고 감.&lt;br&gt;&#xA;버스 한 시간 좀 넘게 걸리고 배 10분 그 다음에 호텔까지 15분 소요.&lt;br&gt;&#xA;버스는 괜찮은데, 마지막 배에서 내릴 때 짐꾼들이 짐을 맘대로 내려버림.&lt;br&gt;&#xA;특별히 막지도 않는 것으로 보아 대충 똑같은 인간들. 여튼 그래서 1달러 뜯김. 담번에 갈 때 큰 짐을 가져간다면 20페소쯤 줄 생각.&lt;br&gt;&#xA;하지만 바다가 맑아서 기분나쁘지도 않음. 밤인데도 맑음.&lt;br&gt;&#xA;도착하고 체크인, 어쩐지 보이가 팁을 바라는 거 같았지만 안줌 ㅋ&lt;br&gt;&#xA;정신없었음. 방은 괜찮아서 씻고 자지만&amp;hellip; 정말 더움. 에어컨이 아주아주 시끄러운데도 걍 켜고 잠.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>sublime text 2 설정파일</title>
-				<link>https://ezaurum.com/2015/05/sublime-text-2-%EC%84%A4%EC%A0%95%ED%8C%8C%EC%9D%BC/</link>
-				<pubDate>Tue, 05 May 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/05/sublime-text-2-%EC%84%A4%EC%A0%95%ED%8C%8C%EC%9D%BC/</guid>
-				<description>&lt;p&gt;// Settings in here override those in &amp;ldquo;Default/Preferences.sublime-settings&amp;rdquo;, and&lt;br&gt;&#xA;// are overridden in turn by file type specific settings.&lt;br&gt;&#xA;{&lt;br&gt;&#xA;&amp;ldquo;font_face&amp;rdquo;: &amp;ldquo;나눔고딕코딩&amp;rdquo;,&lt;br&gt;&#xA;&amp;ldquo;font_size&amp;rdquo;: 12,&lt;br&gt;&#xA;&amp;ldquo;rulers&amp;rdquo;: [80, 120],&lt;br&gt;&#xA;&amp;ldquo;tab_size&amp;rdquo;: 4,&lt;br&gt;&#xA;&amp;ldquo;translate_tabs_to_spaces&amp;rdquo;: true,&lt;br&gt;&#xA;&amp;ldquo;highlight_line&amp;rdquo;: true,&lt;br&gt;&#xA;&amp;ldquo;line_padding_top&amp;rdquo;: 2,&lt;br&gt;&#xA;&amp;ldquo;line_padding_bottom&amp;rdquo;: 2,&lt;br&gt;&#xA;&amp;ldquo;default_encoding&amp;rdquo;: &amp;ldquo;UTF-8&amp;rdquo;,&lt;br&gt;&#xA;&amp;ldquo;fallback_encoding&amp;rdquo;: &amp;ldquo;Korean (CP949)&amp;rdquo;,&lt;br&gt;&#xA;&amp;ldquo;highlight_modified_tabs&amp;rdquo; : true&lt;br&gt;&#xA;}&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>bitbucket으로 정적 페이지 호스팅하기</title>
-				<link>https://ezaurum.com/2015/04/bitbucket%EC%9C%BC%EB%A1%9C-%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%98%B8%EC%8A%A4%ED%8C%85%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sat, 04 Apr 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/04/bitbucket%EC%9C%BC%EB%A1%9C-%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%98%B8%EC%8A%A4%ED%8C%85%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;github에서 쉽게 사용할 수 있는 기능&lt;a href=&#34;http://dogfeet.github.io/articles/2012/github-pages.html&#34;&gt;(참고 페이지)&lt;/a&gt;인데, bitbucket에서도 쓸 수 있다.&lt;br&gt;&#xA;호스팅만 할 건데 따로 뭐 서비스 신청하기 뭣하고 해서&amp;hellip;&lt;br&gt;&#xA;일단 &lt;a href=&#34;https://confluence.atlassian.com/display/BITBUCKET/Publishing+a+Website+on+Bitbucket&#34;&gt;공식 설명서&lt;/a&gt;가 있는데 필요한 부분만 발췌해서 간단히 한다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;일단 Bitbucket에 사용자이름.bitbucket.org 라는 이름으로 리포지토리를 만든다. 이 규칙을 꼭 지켜줘야 한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;만든 페이지의 remote 저장소를 bitbucket으로 연결해준다. &#xD;&#xA;&lt;code&gt;git remote add origin git@bitbucket:유저이름/유저이름.bitbucket.org.git&lt;/code&gt;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;푸시하고 유저이름.bitbucket.org 으로 가서 확인&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;p&gt;&lt;a href=&#34;https://bitbucket.org/site/master/issue/2184/support-cnames-for-repositories-bb-3655&#34;&gt;Bitbucket에서는 커스텀 도메인을 쓸 수 없다&lt;/a&gt;. 그냥 github를 쓰자.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>이미 있는 도메인에 bitbucket 정적 페이지 연결하기</title>
-				<link>https://ezaurum.com/2015/04/%EC%9D%B4%EB%AF%B8-%EC%9E%88%EB%8A%94-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%97%90-bitbucket-%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sat, 04 Apr 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/04/%EC%9D%B4%EB%AF%B8-%EC%9E%88%EB%8A%94-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%97%90-bitbucket-%EC%A0%95%EC%A0%81-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;이것도 github에서도 되는 기능이지만, 나는 bitbucket을 쓰고 있어서&amp;hellip; &lt;a href=&#34;https://confluence.atlassian.com/display/BITBUCKET/Associate+an+existing+domain+with+an+account&#34;&gt;공식 설명서&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;일단 DNS 서비스에서 해당 도메인의 CNAME을 사용자이름.bitbucket.org로 설정해준다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;bitbucket에서 오른쪽 위 모서리의 사용자 아바타를 클릭하면 계정관리 메뉴로 갈 수 있는데, 거기서 커스텀 도메인에 지정한 주소를 입력한다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;</description>
 			</item>
 			<item>
 				<title>C# 에서 Dispose, Close, Stop의 차이</title>
@@ -296,13 +254,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/25976231/stackexchange-redis-transaction-methods-freezes&#34;&gt;Stackexchange redis에서 트랜잭션 진행이 멈춤&lt;/a&gt;이라는 질문과 답변을 보다가 Execute가 실제 명령어들보다 앞에서 await로 되어 있는 것을 보고 좀 이상하다는 느낌을 받았다.&lt;br&gt;&#xA;그래서 열심히 검색하고 테스트 코드를 짜 보았다.&lt;br&gt;&#xA;&lt;a href=&#34;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&#34;&gt;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;결론은, Task는 await로 되는 시점에 실행되는 것이 아니다. 단지 Task는 실행되고 있는 쓰레드(정확히 대응하는 것은 아니지만&amp;hellip;)에 대한 핸들러를 주는 것이고, await는 그게 종료 되었는지 확인 될 때까지 해당 프로시저를 멈추는 역할을 할 뿐이다.&lt;br&gt;&#xA;그러니, 저 코드는 실제로는 다음과 같을 것이다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xD;&#xA;&#x9;&lt;li&gt;트랜잭션 만든다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;트랜잭션에 명령어 추가. 결과를 받아올 태스크 핸들러 받음&lt;/li&gt;&#xD;&#xA;&lt;li&gt;트랜잭션 실행&lt;/li&gt;&#xD;&#xA;&lt;li&gt;트랜잭션 종료&lt;/li&gt;&#xD;&#xA;&lt;li&gt;각 명령어를 다른 태스크 핸들러에서 받음.&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;&#xD;&#xA;&lt;p&gt;음. Task의 개념에 대해 공부를 한 충실한 오전이었&amp;hellip;나?&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Nuget 패키지에 의존성 지정하기</title>
-				<link>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sun, 08 Feb 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://docs.nuget.org/create/nuspec-reference#specifying-dependencies&#34;&gt;출처 - Nuget 매뉴얼&lt;/a&gt;&lt;br&gt;&#xA;Nuget 패키지를 만들 때 의존성을 지정하려면, .nuspec 파일 안의 metadata 태그의 자식으로&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;      &#xD;&#xA;  &#x9;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이렇게 지정해 주면 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>별거 안 했는데 TypeInitializeException 이 나는 경우</title>
 				<link>https://ezaurum.com/2015/02/%EB%B3%84%EA%B1%B0-%EC%95%88-%ED%96%88%EB%8A%94%EB%8D%B0-TypeInitializeException-%EC%9D%B4-%EB%82%98%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
 				<pubDate>Thu, 05 Feb 2015 00:00:00 +0000</pubDate>
@@ -317,27 +268,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://gamedevforever.com/201&#34;&gt;OAuth를 통해 보는 안전한 통신 프로토콜의 조건&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://helloworld.naver.com/helloworld/24942&#34;&gt;oAuth와 춤을&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://oauth.net&#34;&gt;oAuth 공식 사이트&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>C# DB 라이브러리 비교</title>
-				<link>https://ezaurum.com/2014/12/C%23-DB-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90/</link>
-				<pubDate>Thu, 25 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/C%23-DB-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90/</guid>
-				<description>&lt;p&gt;별로 구체적으로 비교를 해 본 것은 아니지만, 지난 두 달간 이런저런 삽질을 한 결과를 정리한다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://msdn.microsoft.com/en-us/library/bb425822.aspx&#34;&gt;Linq To SQL&lt;/a&gt; - MS스러운 DB라이브러리&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;장점 - IDE에 통합된 사용환경, VS에서 DB에 연결 후, 테이블을 끌어오는 것만으로도 바로 도메인 객체가 생성된다. 속도가 빠르다. 복잡한 쿼리에 신경 안 써도 된다. 러닝커브 작음.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;단점 - 자동생성되는 도메인 객체가 복잡하다. 로직이 들어가야 하는 경우 매우 곤란해진다. POCO객체는 불가능. 추가 수정도 귀찮다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;적절한 사용처 - 이미 DB가 존재하고, 거기에 간단한 CRUD연산을 해야 하는 웹 툴 정도를 붙이는 경우.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;http://www.asp.net/entity-framework&#34;&gt;Entity Framework&lt;/a&gt; - Hibernate에 대응하는 ORM&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;장점 - 일단 코드를 짜고 바로 연결하면 된다. 복잡한 쿼리에 신경 안 써도 된다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;단점 - 라이브러리 사용법이 복잡하다. 제대로 쓰려면 책 한권 잡고 봐야 한다. 초기 러닝커브 크다. 속도가 느리다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;적절한 사용처 - 최초 프로젝트를 시작하고, 엔터프라이즈 환경... 인 경우... 하고 시간이 많고, 속도에 그리 신경쓰지 않아도 되고, 도메인 구조가 복잡하고 자주 변경되는 경우.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;a href=&#34;https://github.com/StackExchange/dapper-dot-net&#34;&gt;Dapper&lt;/a&gt; - MyBatis 류에 대응하는 ORM&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;장점 - 간단하다. 솔직히 SQL2LINQ보다 이게 더 간단해 보인다. 속도가 빠르다. 뭐 간단한 구조니까 당연하달까.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;단점 - 쿼리를 직접 짜야 한다. 그러니 도메인 구조가 바뀌면 쿼리도 같이 바꿔줘야 하는 경우가 있다. 복잡한 매핑은 지원하지 않는다. 한 로우 마다 기본적으로 하나의 오브젝트에 대응하고, 대충 나눠서 여러 개를 매핑하는 것은 가능하지만, 조인해서 오브젝트 내부에 리스트를 넣는다든가 하는 것은 매핑 메소드를 따로 만들어줘야 한다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;적절한 사용처 - 속도가 중요하고, 초기 러닝커브가 크면 곤란한 경우. 개발자가 DB에 대해 좀 아는 경우.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;strong&gt;현재 내 프로젝트의 상황 &lt;/strong&gt;&#xD;&#xA;&lt;ul&gt;&#xD;&#xA;&#x9;&lt;li&gt;개발 기간이 얼마 남지 않았다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;내가 DB를 설계할 수 있음.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 구조가 자주 바뀐다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인에 로직이 들어가야 하는 경우가 많다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;속도가 매우 중요.&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;&#xD;&#xA;&lt;strong&gt;결론&lt;/strong&gt;&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;개발 기간이 얼마 남지 않았다.&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;Entity프레임워크는 일단 제외 - 하이버네이트 때도 그랬지만, 러닝커브가 큰 라이브러리의 경우 개발시간 내내 익숙해지지 않는 경우가 많다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;속도가 매우 중요.&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;Enitity 프레임워크가 일단 또 제외.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인에 로직이 들어가야 한다.&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;SQL2LINQ가 제외.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;내가 DB를 설계할 수 있다.&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;Dapper의 단점이 좀 경감&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;그러므로 Dapper를 사용하기로 함.</description>
-			</item>
-			<item>
-				<title>게임 제작 관련 링크</title>
-				<link>https://ezaurum.com/2014/12/%EA%B2%8C%EC%9E%84-%EC%A0%9C%EC%9E%91-%EA%B4%80%EB%A0%A8-%EB%A7%81%ED%81%AC/</link>
-				<pubDate>Thu, 25 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/%EA%B2%8C%EC%9E%84-%EC%A0%9C%EC%9E%91-%EA%B4%80%EB%A0%A8-%EB%A7%81%ED%81%AC/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://www-cs-students.stanford.edu/~amitp/gameprog.html&#34;&gt;게임 제작에 관한 링크 모음&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://gameprogrammingpatterns.com&#34;&gt;게임 프로그래밍 패턴에 관한 책&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>nuget 패키지 자동으로 만들기</title>
-				<link>https://ezaurum.com/2014/12/nuget-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0/</link>
-				<pubDate>Wed, 24 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/nuget-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://ihadthisideaonce.com/2012/02/21/creating-packages-with-nuget-the-msbuild-way/&#34;&gt;msbuild를 사용해서 만들기&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.hanselman.com/blog/NuGetForTheEnterpriseNuGetInAContinuousIntegrationAutomatedBuildSystem.aspx&#34; title=&#34;빌드 서버를 이용해서 만들기&#34;&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>Cross-thread operation not valid 해결</title>
 				<link>https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/</link>
 				<pubDate>Fri, 05 Dec 2014 00:00:00 +0000</pubDate>
@@ -345,32 +275,11 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/8738767/backgroundworker-cross-thread-operation-not-valid&#34;&gt;출처 - 스택오버플로우&lt;/a&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;private void OnAction(string v)&#xD;&#xA;{&#xD;&#xA;richTextBox1.AppendText(v + Environment.NewLine);&#xD;&#xA;richTextBox1.ScrollToCaret();&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public void AddText(string value)&#xD;&#xA;{&#xD;&#xA;    richTextBox1.Invoke((Action) OnAction, value);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;기본적으로 invoke를 이용하면 해당 문제를 막을 수 있음.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>ASP .NET에서 쓰는 용어</title>
-				<link>https://ezaurum.com/2014/10/ASP-.NET%EC%97%90%EC%84%9C-%EC%93%B0%EB%8A%94-%EC%9A%A9%EC%96%B4/</link>
-				<pubDate>Fri, 17 Oct 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/10/ASP-.NET%EC%97%90%EC%84%9C-%EC%93%B0%EB%8A%94-%EC%9A%A9%EC%96%B4/</guid>
-				<description>&lt;p&gt;출처 - &lt;a title=&#34;Getting Started with ASP.NET MVC 6&#34; href=&#34;http://www.asp.net/vnext/overview/aspnet-vnext/overview&#34;&gt;Getting Started with ASP.NET MVC 6&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;컨트롤러(controller)&lt;/strong&gt;는 HTTP 요청을 받아서 어플리케이션 로직을 실행한다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;액션(Action)&lt;/strong&gt;은 컨트롤러에 있는 메소드를 말하는데, HTTP 요청을 처리하기 위해서 실행된다. 액션의 반환값은 HTTP 응답을 만들기 위해서 사용된다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;라우팅(Routing)&lt;/strong&gt;은 특정 HTTP 요청에 어떤 액션을 실행해야 할지를 선택하는 메커니즘이다. 주로 URL과 HTTP 행동에 의해 결정된다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;뷰(view)&lt;/strong&gt;는 HTML을 만들어내는 부품이다. 컨트롤러는 HTTP 응답이 HTML을 포함하는 경우 사용할 수 있다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;모델(model)&lt;/strong&gt;은 어플리케이션에서 사용하는 도메인 데이터이다. 보통 JSON등으로 직렬화하거나 HTML으로 만든다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;레이저(Razor)&lt;/strong&gt; 문법은 서버측에 포함된 웹페이지에 들어가는 간단한 프로그래밍 문법이다.&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
-			</item>
-			<item>
-				<title>Sublime Text 필요 설정</title>
-				<link>https://ezaurum.com/2014/08/Sublime-Text-%ED%95%84%EC%9A%94-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Thu, 21 Aug 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/08/Sublime-Text-%ED%95%84%EC%9A%94-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;나눔 고딕 코딩으로 폰트 설정하고, 사이즈는 14, 위아래 4px씩 패딩을 준다&lt;/p&gt;&#xA;&lt;p&gt;{&lt;br&gt;&#xA;&amp;ldquo;font_face&amp;rdquo;: &amp;ldquo;나눔고딕코딩&amp;rdquo;,&lt;br&gt;&#xA;&amp;ldquo;font_size&amp;rdquo;: 14,&lt;br&gt;&#xA;&amp;ldquo;line_padding_top&amp;rdquo;: 4,&lt;br&gt;&#xA;&amp;ldquo;line_padding_bottom&amp;rdquo;: 4&lt;br&gt;&#xA;}&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>CRUD에 대응하는 Http Method</title>
 				<link>https://ezaurum.com/2014/08/CRUD%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EB%8A%94-Http-Method/</link>
 				<pubDate>Mon, 18 Aug 2014 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2014/08/CRUD%EC%97%90-%EB%8C%80%EC%9D%91%ED%95%98%EB%8A%94-Http-Method/</guid>
 				<description>&lt;p&gt;Create = Add ≒ AddOrUpdate = Put&lt;br&gt;&#xA;Read = Get&lt;br&gt;&#xA;Update = Post&lt;br&gt;&#xA;Delete&lt;/p&gt;&#xA;&lt;p&gt;순전히 Put/Post 구분을 위해&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>아치바 심미안 27인치 커스텀 해상도</title>
-				<link>https://ezaurum.com/2014/08/%EC%95%84%EC%B9%98%EB%B0%94-%EC%8B%AC%EB%AF%B8%EC%95%88-27%EC%9D%B8%EC%B9%98-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%B4%EC%83%81%EB%8F%84/</link>
-				<pubDate>Sun, 03 Aug 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/08/%EC%95%84%EC%B9%98%EB%B0%94-%EC%8B%AC%EB%AF%B8%EC%95%88-27%EC%9D%B8%EC%B9%98-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%B4%EC%83%81%EB%8F%84/</guid>
-				<description>&lt;p&gt;어째선지 윈도우 8.1에서 HDMI로 연결한 심미안 27인치의 2560*1440 해상도가 인식이 되질 않아서 찾아보니,&lt;br&gt;&#xA;(그 동안 안 되서 케이블을 몇 개를 바꿨는지&amp;hellip;)&lt;br&gt;&#xA;&lt;a href=&#34;http://ezaurum.com/wordpress/wp-content/uploads/2014/08/resolution.png&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-2316&#34; src=&#34;http://ezaurum.com/wordpress/wp-content/uploads/2014/08/resolution-300x152.png&#34; alt=&#34;resolution&#34; width=&#34;300&#34; height=&#34;152&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;이렇게 커스텀 해상도를 설정해 주면 되는 거였다&amp;hellip;&lt;br&gt;&#xA;백업용으로 글 씀&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>제대로 된 이름</title>
@@ -408,83 +317,6 @@
 				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;인증(Authorization,認證)은 본인 인증&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;인가(Authentication,認可)는 사용 인가&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;p&gt;인증은 누가 &amp;ldquo;내가 장동건인데~&amp;rdquo; 라고 했을 때, 말하는 사람이 장동건인지 아닌지 확인하는 과정.&lt;br&gt;&#xA;인가는 누가 타인에게 뭘 요구할 때, 그걸 요구할 권한이 있는지 확인하는 과정.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>C# TDD</title>
-				<link>https://ezaurum.com/2013/09/C%23-TDD/</link>
-				<pubDate>Mon, 30 Sep 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/09/C%23-TDD/</guid>
-				<description>&lt;p&gt;C# 개발을 시작하면서 일단 두 개를 써 보기로 했다.&lt;br&gt;&#xA;&lt;a href=&#34;https://github.com/Moq/moq4/wiki/Quickstart&#34;&gt;Moq Quick Start&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.nunit.org/index.php?p=getStarted&amp;amp;r=2.6.2&#34;&gt;NUnit 2.6.2 quick start&lt;/a&gt;&lt;br&gt;&#xA;Resharper를 쓰고 있어서 그런지, NUnit 테스트는 alt+Enter로 실행이 되고, 결과도 따로 창 안 뜨고 옆에 보인다. moq는 람다식 덕에 자바에서 mockito를 쓸 때보다 좀 더 편해보인다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Visual studio 2013 에서 Resharper8의 단축기가 안 먹을 때</title>
-				<link>https://ezaurum.com/2013/09/Visual-studio-2013-%EC%97%90%EC%84%9C-Resharper8%EC%9D%98-%EB%8B%A8%EC%B6%95%EA%B8%B0%EA%B0%80-%EC%95%88-%EB%A8%B9%EC%9D%84-%EB%95%8C/</link>
-				<pubDate>Tue, 24 Sep 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/09/Visual-studio-2013-%EC%97%90%EC%84%9C-Resharper8%EC%9D%98-%EB%8B%A8%EC%B6%95%EA%B8%B0%EA%B0%80-%EC%95%88-%EB%A8%B9%EC%9D%84-%EB%95%8C/</guid>
-				<description>&lt;p&gt;딴 건 모르겠고, 일단 제일 많이 쓰는 &lt;kbd&gt;Alt+Enter&lt;/kbd&gt;가 안 되서 한참 삽질했다.&lt;br&gt;&#xA;검색해서 나온 새로 설정 뭐 이런 거 다 해도 안 되는 경우, 도구-옵션-환경-키보드로 간다.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;a href=&#34;http://ezaurum.com/wordpress/wp-content/uploads/2013/09/tt.png&#34;&gt;&lt;img src=&#34;http://ezaurum.com/wordpress/wp-content/uploads/2013/09/tt-300x191.png&#34; alt=&#34;비쥬얼 스튜디오 키보드 매핑 바꾸기&#34; width=&#34;300&#34; height=&#34;191&#34; class=&#34;size-medium wp-image-2208&#34; /&gt;&lt;/a&gt;&lt;figcaption&gt;비쥬얼 스튜디오 키보드 매핑 바꾸기&lt;/figcaption&gt;&lt;/figure&gt;&#xD;&#xA;가서 Alt로 검색하면 ReSharper_AltEnter가 있는데, 얘의 바로가기가 XAML UI던가로 되어 있었다. 새 바로 가기를 만드는데, 전역이나 텍스트 편집기를 이용해서 만들어준다.&#xD;&#xA;만들고서 알트 엔터를 누르면 ReSharper단축키랑 딴 거랑 겹친다면서 에러 메세지가 뜨는데, 앞으로 ReSharper 단축키를 쓰겠다고 해 주고, 확인 누르면 됨.</description>
-			</item>
-			<item>
-				<title>unity3d 시작 에러</title>
-				<link>https://ezaurum.com/2013/08/unity3d-%EC%8B%9C%EC%9E%91-%EC%97%90%EB%9F%AC/</link>
-				<pubDate>Wed, 07 Aug 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/08/unity3d-%EC%8B%9C%EC%9E%91-%EC%97%90%EB%9F%AC/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://answers.unity3d.com/questions/499583/why-is-my-fresh-unity-42-crashing-on-windows-8.html&#34;&gt;참고&lt;/a&gt;&lt;br&gt;&#xA;윈도우 7에서 unity3d를 실행하다가&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;Automatic import for &#39;Assets/Standard Assets/Terrain Assets/Terrain Textures/Cliff (Layered Rock).psd&#39; was disabled because the asset importer crashed on it last time.&#xD;&#xA;You can use &#39;Assets -&amp;gt; Reimport&#39; to enable automatic importing again.&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;처럼 psd 파일 불러오는 에러가 로그에 찍히면서 사용이 중지되면, dx11 모드로 강제로 실행시키면 해결될 수 있다.&lt;br&gt;&#xA;실행시 &lt;code&gt; -force-d3d11&lt;/code&gt; 옵션을 주고 실행하면 dx11모드로 실행된다.&lt;br&gt;&#xA;문제가 일어난 환경은 i5, Intel HD4600, 윈7&lt;/p&gt;&#xA;&lt;p&gt;더블 클릭해서 열 때도 dx11모드로 실행하게 하려면 레지스트리에서 다음 키를 찾아서 옵션을 추가함&lt;br&gt;&#xA;HKEY_CLASSES_ROOTcom.unity3d.kharmashellOpencommand&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Jackson이 null 인 프로퍼티를 빼고 Serialize하게 하기</title>
-				<link>https://ezaurum.com/2013/07/Jackson%EC%9D%B4-null-%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EB%A5%BC-%EB%B9%BC%EA%B3%A0-Serialize%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Thu, 25 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/Jackson%EC%9D%B4-null-%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EB%A5%BC-%EB%B9%BC%EA%B3%A0-Serialize%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;클래스 선언부에 다음을 추가&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;@JsonSerialize(include = JsonSerialize.Inclusion.NON_NULL)&#xD;&#xA;public class Blabla { ... }&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;상속도 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>lombok 적용</title>
-				<link>https://ezaurum.com/2013/07/lombok-%EC%A0%81%EC%9A%A9/</link>
-				<pubDate>Wed, 17 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/lombok-%EC%A0%81%EC%9A%A9/</guid>
-				<description>&lt;p&gt;Lombok이란 getter, setter, toString, equals, hash 같은 꼭 필요하고 IDE가 보통 자동으로 생성해주지만 필드 바꾸다 보면 자주 새로 만드는 것을 잊게 되고 결정적으로 귀찮은 메소드들을 컴파일 타임에 자동으로 생성해주는 라이브러리이다.(정확한지는 모르겠다)&lt;/p&gt;&#xA;&lt;p&gt;여튼 필드가 몇십개 되거나 하면 getter, setter만 해도 꽤 많은데, 그 때문에 방해되서 도메인의 중요한 로직을 보지 못하는 경우가 생긴다. 이상하게 묘한 거부감이랄까 어찌 돌아가는지 모르는 라이브러리에 대한 불안감이 있어서 적용을 안 했었는데, 이번에 도저히 못 참아서 시도해 보았다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>jetty9 jenkins 셀 스크립트만으로 자동 배포</title>
-				<link>https://ezaurum.com/2013/06/jetty9-jenkins-%EC%85%80-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A7%8C%EC%9C%BC%EB%A1%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC/</link>
-				<pubDate>Thu, 06 Jun 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/06/jetty9-jenkins-%EC%85%80-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A7%8C%EC%9C%BC%EB%A1%9C-%EC%9E%90%EB%8F%99-%EB%B0%B0%ED%8F%AC/</guid>
-				<description>&lt;p&gt;미리 말해두면, 이건 좋지 못한 방법이다.&lt;br&gt;&#xA;&lt;a href=&#34;http://www.77dev.com/2013/05/deploy-war-on-jetty-in-jenkins-or.html&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;jetty9은 gradle이 지원을 안 한다.&lt;br&gt;&#xA;cargo로 하려 그래도 containerId를 jetty9x로 지정하면 에러나 뜨고&amp;hellip;&lt;br&gt;&#xA;앤트 스크립트도 지금 모르겠고, 그루비도 골치아프다면 그냥 편안하게 셀 스크립트로 하는 방법이 있다.&lt;br&gt;&#xA;&lt;a href=&#34;https://ezaurum.com/2013/06/06/install-jetty9-in-linux-mint/&#34;&gt;jetty9 설치 방법&lt;/a&gt;을 참고했으면, jetty가 서비스로 돌고 있을 테니, 참고 링크보다 좀 더 쉽게 할 수 있다.&lt;/p&gt;&#xA;&lt;p&gt;jenkins 설정에서, build 칸에 보면 스크립트 추가할 수 있는 곳이 있다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo service jetty stop&#xD;&#xA;sudo cp war파일.war 제티/webapp/파일이름.war&#xD;&#xA;sudo service jetty start&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이게 sudo를 칠 때마다 비번을 물어보면 안 되니까 jenkins에 sudo 권한을 주고 비번을 안 묻게 하자.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>mint 에 jetty9 설치</title>
-				<link>https://ezaurum.com/2013/06/mint-%EC%97%90-jetty9-%EC%84%A4%EC%B9%98/</link>
-				<pubDate>Thu, 06 Jun 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/06/mint-%EC%97%90-jetty9-%EC%84%A4%EC%B9%98/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://pietervogelaar.nl/ubuntu-12-04-install-jetty-9/&#34;&gt;참고링크1&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://degreesofzero.com/article/19&#34;&gt;참고링크2&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;일단 자바는 설치되었다고 가정한다. java 라고 쳐 보고 설치되었는지 확인.&lt;br&gt;&#xA;별 문제 없다면 기본으로 설치되어 있을 터다.&lt;br&gt;&#xA;설치 되었다면 /usr/local/ 로 이동해서 최신버전을 받아본다.&lt;br&gt;&#xA;다음에 압축풀고 적당한 디렉토리로 옮긴다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;cd /usr/local/&#xD;&#xA;sudo wget &#34;http://eclipse.org/downloads/download.php?file=/jetty/stable-9/dist/jetty-distribution-9.0.3.v20130506.tar.gz&amp;amp;r=1&#34;&#xD;&#xA;sudo tar -xvf jetty-distribution-9.0.3.v20130506.tar.gz&#xD;&#xA;sudo mv jetty-distribution-9.0.3.v20130506 jetty&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이제는 서비스로 실행을 시켜보자.&lt;br&gt;&#xA;시작 스크립트는 제티 설치 디렉토리/bin/jetty.sh 다.&lt;br&gt;&#xA;jetty라는 유저를 만들어서 그걸로  실행하도록 한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo useradd jetty -U -s /bin/false&#xD;&#xA;sudo chown -R jetty:jetty /usr/local/jetty&#xD;&#xA;sudo cp /usr/local/jetty/bin/jetty.sh /etc/init.d/jetty&#xD;&#xA;sudo vi /etc/default/jetty&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;vi 창이 뜨면 다음 내용을 붙여넣는다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>java code base spring security setting with gradle</title>
-				<link>https://ezaurum.com/2013/05/java-code-base-spring-security-setting-with-gradle/</link>
-				<pubDate>Tue, 28 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/java-code-base-spring-security-setting-with-gradle/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;https://github.com/SpringSource/spring-security-javaconfig/&#34; title=&#34;Spring security javacode base&#34;&gt;java code base spring security setting github 리파지토리&lt;/a&gt;&lt;br&gt;&#xA;build.gradle에 다음을 추가&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;repositories {&#xD;&#xA;    mavenCentral()&#xD;&#xA;    maven {&#xD;&#xA;        url &#34;http://repo.springsource.org/snapshot&#34;&#xD;&#xA;    }&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;dependencies {&#xD;&#xA;def springSecurityVersion = &#34;3.1.4.RELEASE&#34;&#xD;&#xA;compile &#34;org.springframework.security:spring-security-core:$springSecurityVersion&#34;&#xD;&#xA;    compile &#34;org.springframework.security:spring-security-web:$springSecurityVersion&#34;&#xD;&#xA;    compile &#34;org.springframework.security:spring-security-config:$springSecurityVersion&#34;&#xD;&#xA;compile &#34;org.springframework.security:spring-security-javaconfig:1.0.0.CI-SNAPSHOT&#34;&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
-				<title>gradle에서 jetty 9 쓰기</title>
-				<link>https://ezaurum.com/2013/05/gradle%EC%97%90%EC%84%9C-jetty-9-%EC%93%B0%EA%B8%B0/</link>
-				<pubDate>Thu, 23 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/gradle%EC%97%90%EC%84%9C-jetty-9-%EC%93%B0%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://issues.gradle.org/browse/GRADLE-1956&#34;&gt;gradle에 plugin으로 사용되는 jetty는 jetty 9이 아니다.&lt;/a&gt;&lt;br&gt;&#xA;그러므로 WebApplicationInitializer를 써서 만든 앱은 돌아가지 않는다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://issues.gradle.org/browse/GRADLE-1956?focusedCommentId=17019&amp;amp;page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-17019&#34;&gt;저 이슈 말미의 커멘트&lt;/a&gt;에 나온 방법으로 해결. 이걸로 6시간 넘게 잡아먹었다&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>jenkins 보안 설정 초기화</title>
-				<link>https://ezaurum.com/2013/05/jenkins-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95-%EC%B4%88%EA%B8%B0%ED%99%94/</link>
-				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/jenkins-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95-%EC%B4%88%EA%B8%B0%ED%99%94/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/7890674/how-do-i-reset-a-user-password-in-hudson&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;내 경우는 보안 설정을 하고 유닉스 유저 정보를 가져와서 로그인 하게 했는데, 로그인 암호가 자꾸 틀렸다고 나와서, /var/lib/jenkins/config.xml에서 useSecurity 태그와 authorizationStrategy 태그를 지우고 재시작 하니까 초기화 되었음&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>spring @RequestMapping 우선순위</title>
-				<link>https://ezaurum.com/2013/05/spring-@RequestMapping-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84/</link>
-				<pubDate>Thu, 09 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/spring-@RequestMapping-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;/*html pages*/&#xD;&#xA;//매핑시 같은 URL에 produce 우선순위를 이용해 다른 메소드로 연결하고자 하면, URL value에 같은 값을 설정해 주어야 한다.&#xD;&#xA;// /*로 설정된 것은 /{variaBLE} 보다 나중에 검색된다.&#xD;&#xA;@RequestMapping(value={&#34;/&#34;,&#34;&#34;,&#34;/{questId}&#34;},method=RequestMethod.GET, produces=&#34;text/html&#34; )&#xD;&#xA;public String getQuestIndex() {&#xD;&#xA;    return &#34;quest&#34;;&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;/*json requests*/&#xD;&#xA;@RequestMapping(value=&#34;/{questId}&#34;,method=RequestMethod.GET, produces = &#34;application/json&#34;)&#xD;&#xA;public @ResponseBody Quest getQuestDetail(@PathVariable(&#34;questId&#34;) long  questId) {&#xD;&#xA;    return questService.find(questId);&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;@RequestMapping(value={&#34;/&#34;,&#34;&#34;}, method = RequestMethod.GET, produces = &#34;application/json&#34;)&#xD;&#xA;public @ResponseBody Collection&amp;lt;Quest&amp;gt; updateQuestDetail() {&#xD;&#xA;    return questService.findAll();&#xD;&#xA;}&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
 				<title>AWS ec2 open-jdk7으로 업그레이드</title>
 				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
 				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
@@ -513,25 +345,11 @@
 				<description>&lt;pre&gt;&lt;code&gt;#!/bin/sh -e&#xD;&#xA;TODAY=`date -u +%Y%m%d`&#xD;&#xA;REDIS_HOME=&#34;/usr/redis-2.6.13/src&#34;&#xD;&#xA;fileName=&#34;redis-&#34;$TODAY&#34;.log&#34;&#xD;&#xA;$REDIS_HOME/redis-server &amp;gt;&amp;gt; $REDIS_HOME/$fileName &amp;amp;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;보시다시피 그냥 변수이름=값 해주면 쓸 수 있고, $를 붙이면 값을 받아오고, 문자열과는 붙여놓으면 자동으로 달라붙는다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>리눅스 민트에서 시작 스크립트 넣기</title>
-				<link>https://ezaurum.com/2013/05/%EB%A6%AC%EB%88%85%EC%8A%A4-%EB%AF%BC%ED%8A%B8%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%84%A3%EA%B8%B0/</link>
-				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/%EB%A6%AC%EB%88%85%EC%8A%A4-%EB%AF%BC%ED%8A%B8%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%84%A3%EA%B8%B0/</guid>
-				<description>&lt;p&gt;/etc/rc.local 을 수정하면 된다.&lt;br&gt;&#xA;rc.local은 root권한으로 실행되므로, 안에 sudo를 붙일 필요는 없다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>AWS RDS 인코딩 UTF-8으로 설정</title>
 				<link>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</link>
 				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</guid>
 				<description>&lt;p&gt;파라마터를 바꾼 다음, DB인스턴스를 리셋해야 한다. 있던 걸 자동으로 바꿔주는 건 아니다.&lt;br&gt;&#xA;이미 있는 데이터는 뺀 다음 다시 넣든지 해야 할 듯. 지금은 데이터가 없는 상태라 새로 만들기만 함.&lt;br&gt;&#xA;&lt;a href=&#34;http://serverfault.com/questions/364773/mysql-5-5-character-encoding-in-amazon-rds&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;일단 파라마터 그룹을 하나 만든다. 변경해야 할 것은 다음과 같다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;character_set_client = utf8&#xD;&#xA;character_set_connection = utf8&#xD;&#xA;character_set_database = utf8&#xD;&#xA;character_set_results = utf8&#xD;&#xA;character_set_server = utf8&#xD;&#xA;collation_connection = utf8_general_ci&#xD;&#xA;collation_server = utf8_general_ci&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;파라마터 그룹을 이걸로 바꾸고, 리셋을 해 준다. 그러면 그 다음부터 들어가는 값은 UTF-8으로 들어가게 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Unity3D 3.x 대에서 Visual Studio 연동</title>
-				<link>https://ezaurum.com/2013/04/Unity3D-3.x-%EB%8C%80%EC%97%90%EC%84%9C-Visual-Studio-%EC%97%B0%EB%8F%99/</link>
-				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/Unity3D-3.x-%EB%8C%80%EC%97%90%EC%84%9C-Visual-Studio-%EC%97%B0%EB%8F%99/</guid>
-				<description>&lt;p&gt;Edit -&amp;gt; Preferences -&amp;gt; External Script Editor 에서 Browser를 해서 Visual Studio 실행파일을 선택.&lt;br&gt;&#xA;이후에 Assets-&amp;gt;Sync Mono &amp;hellip; 를 하면 Visual Studio가 실행된다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>java -jar 옵션은 classpath를 무시한다</title>
@@ -541,60 +359,11 @@
 				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MENIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>virtualbox 설치시 에러</title>
-				<link>https://ezaurum.com/2013/04/virtualbox-%EC%84%A4%EC%B9%98%EC%8B%9C-%EC%97%90%EB%9F%AC/</link>
-				<pubDate>Thu, 25 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/virtualbox-%EC%84%A4%EC%B9%98%EC%8B%9C-%EC%97%90%EB%9F%AC/</guid>
-				<description>&lt;p&gt;window에서 사용자 계정이 한글인경우, 설치가 안 된다.&lt;br&gt;&#xA;그런 경우는, virtualbox-setup.exe -x -p 경로 형태로 실행하여 압축을 푼 다음. cpu에 맞는 파일을 실행한다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>윈도우7에서 ruby on rails 가 문제일 때</title>
-				<link>https://ezaurum.com/2013/04/%EC%9C%88%EB%8F%84%EC%9A%B07%EC%97%90%EC%84%9C-ruby-on-rails-%EA%B0%80-%EB%AC%B8%EC%A0%9C%EC%9D%BC-%EB%95%8C/</link>
-				<pubDate>Thu, 25 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/%EC%9C%88%EB%8F%84%EC%9A%B07%EC%97%90%EC%84%9C-ruby-on-rails-%EA%B0%80-%EB%AC%B8%EC%A0%9C%EC%9D%BC-%EB%95%8C/</guid>
-				<description>&lt;p&gt;빨리 리눅스로 갈아타자.&lt;br&gt;&#xA;그게 안되면 vmware든 뭐든 깔고 linux설치.&lt;br&gt;&#xA;새벽 4시까지 6시간 삽질하다가 그냥 포기하고 리눅스 다운중&amp;hellip;&lt;br&gt;&#xA;아오 윈도우 못쓰겠어.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>Sourcetree 에서 access right 에러</title>
 				<link>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</link>
 				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</guid>
 				<description>&lt;p&gt;windows용 sourcetree는 개인키를 ppk파일로 지정해 줘야 한다.&lt;br&gt;&#xA;그러니 git이 잘 돌아가고 있더라도 그대로는 저장소에 접근도 안 된다.&lt;/p&gt;&#xA;&lt;p&gt;그러니 tool 메뉴에서 Create or import SSH keys를 선택하면 putty 키 생성기가 뜨는데, 거기서 Conversions 메뉴의 Import key를 선택한다.&lt;br&gt;&#xA;git이 사용하는 개인키를 선택해서 불러오고, save private keyy를 이용해서 ppk파일을 저장해준다.&lt;/p&gt;&#xA;&lt;p&gt;다시 tool 메뉴에서 Launch SSH Agent를 클릭하면 ppk 파일을 지정하게 되고 그러면 문제는 모두 해결.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/15547331/sourcetree-for-windows-not-working&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>intelliJ에서 gradle 프로젝트 import 시 JAVA_HOME is different 에러가 날때</title>
-				<link>https://ezaurum.com/2013/02/intelliJ%EC%97%90%EC%84%9C-gradle-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-import-%EC%8B%9C-JAVA_HOME-is-different-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0%EB%95%8C/</link>
-				<pubDate>Sun, 17 Feb 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/02/intelliJ%EC%97%90%EC%84%9C-gradle-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-import-%EC%8B%9C-JAVA_HOME-is-different-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0%EB%95%8C/</guid>
-				<description>&lt;p&gt;윈도우 환경에서, intelliJ로 gradle 빌드 파일을 import하려고 하니 JAVA_HOME is different라는 에러가 난다.&#xD;&#xA;메세지를 보니 다 똑같은데, intelliJ가 expect라고 하는 건 디렉토리가 다 소문자, 실제로 있는 건 대문자가 섞여 있다.&#xD;&#xA;보통 JDK는 C:Program FilesJava 아래에 깔리게 되는데, 그냥 c:jdk로 옮겨주고, 시스템 설정에서 JAVA_HOME도 바꿔줬다.&#xD;&#xA;그걸로 해결.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>부정기 정리</title>
-				<link>https://ezaurum.com/2013/02/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Tue, 05 Feb 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/02/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;ul&gt;&#xD;&#xA;&lt;li&gt;크롬의 navigator.userAgent 값에는 Safari가 들어가 있다. webkit엔진이라 그런가?&lt;/li&gt;&#xD;&#xA;&lt;li&gt;톰캣은 jstl라이브러리를 제공하지 않는다. http://stackoverflow.com/tags/jstl/info&lt;/li&gt;&#xD;&#xA;&lt;li&gt;스프링에서 파라마터로 list를 받아오려면 static class TagList extends ArrayList { } - 내부 클래스로 선언할 경우, static을 붙여줘야 jackson에서 인식을 해 준다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;backbone.js은 DOM 구조만 건드린다. knockout.js은 template 포함. 한방에 할 수 있는 솔루션 그런고로 경량 vs 좀 무거움.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;게임이나 어디든 패킷 기록, 재생기는 필수!&lt;/li&gt;&#xD;&#xA;&lt;li&gt;어쨌든 독립 웹요청 테스트가 가능해야 함!&lt;/li&gt;&#xD;&#xA;&lt;li&gt;레거시 코드를 건드릴 때는 최대한 그대로 옮기자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;툴과 게임은 같은 로직으로 돌아가야 한다.같은 코드면 더 좋음. 완전히 같은 모듈을 써서 동시개발이 좋음.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;플러그인이 가능하려면 특정 행동 시점을 잡아내어 후크가 가능해야 함.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;걍 안 되면 책을 사자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;저장되는 객체는 Serializable 구현할 것&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
-			</item>
-			<item>
-				<title>부정기 정리</title>
-				<link>https://ezaurum.com/2013/01/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Sun, 27 Jan 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/01/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;ul&gt;&#xD;&#xA;&lt;li&gt;모든 것에 의미있는 히스토리가 있어야 한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;log, history 들은 AOP로 구현해야 한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;필연적으로 데이터가 많아지므로 async&amp;amp;big data를 고려.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;사용하는 객체는 UUID 류의 인덱스가 붙어 있는 게 편하다. 그러잖으면 검색이 계속 일어나야 함. hash든 뭐든 즉시 찾을 수 있게 하자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;JSON-object 변환시, 상황에 따라 내부 object를 다 변환할지 id만 뽑아올지를 생각해보자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;AWS S3에서 파일이 없어도 403이 뜬다. 보안상 당연한가...&lt;/li&gt;&#xD;&#xA;&lt;li&gt;switch 문에 케이스가 줄줄 붙어 있으면 제거해 보자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;요구 사항 명세, 문서와 테스트 케이스가 같으면 좋다. BDD?&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
-			</item>
-			<item>
-				<title>CodeColorer 설치</title>
-				<link>https://ezaurum.com/2013/01/CodeColorer-%EC%84%A4%EC%B9%98/</link>
-				<pubDate>Sat, 19 Jan 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/01/CodeColorer-%EC%84%A4%EC%B9%98/</guid>
-				<description>&lt;p&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;var a;&#xD;&#xA;a +=1; &#xD;&#xA;alert(a);&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>안드로이드 AVD config 관련 에러 처리</title>
-				<link>https://ezaurum.com/2012/12/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-AVD-config-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC/</link>
-				<pubDate>Tue, 25 Dec 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/12/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-AVD-config-%EA%B4%80%EB%A0%A8-%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC/</guid>
-				<description>&lt;p&gt;PANIC: Could not open AVD config file: homedirectory.androidavdMyAvd0.avdconfig.ini&lt;br&gt;&#xA;메세지의 경우, avdMyAvd.ini 를 열어서 ansi로 그냥 저장하면 된다.&lt;br&gt;&#xA;왜 그런지는 모르겠음. &lt;a title=&#34;참고 링크&#34; href=&#34;http://www.google.co.kr/url?sa=t&amp;amp;rct=j&amp;amp;q=&amp;amp;esrc=s&amp;amp;source=web&amp;amp;cd=1&amp;amp;ved=0CC4QFjAA&amp;amp;url=http%3A%2F%2Fcode.google.com%2Fp%2Fandroid%2Fissues%2Fdetail%3Fid%3D37670&amp;amp;ei=m8vZUIXPIKqYiAeBioCIBg&amp;amp;usg=AFQjCNEs6kVK49-0Acq1-8idhe4oKAJc2w&amp;amp;sig2=chQw_FdJnQWgloJzCriQXQ&amp;amp;cad=rja&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Raspberry pi에 개발서버 셋팅</title>
@@ -604,25 +373,11 @@
 				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;일단 라스베리 파이 파티션을 sd카드를 다 채우게 확장하기. 이걸 안 하면 깔다가 용량부족하다고 에러를 뱉는다.&#xD;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/R4VovMDnsIE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xD;&#xA;동영상에서는 fdisk -uc 라고 했는데, 나는 fdisk -u -c 로 해야 되었다.&#xD;&#xA;파티션이 3개가 아니라 처음부터 2개고, 첫번째 파티션이 0부터 시작하질 않아서 새로 파티션을 만들 때 이상한 위치가 잡혀서 숫자를 입력해 줘야 했다.&#xD;&#xA;sd카드를 빠른 걸 샀더니 의외로 금방 끝났다. 동영상은 4mb/s인데 내 껀 29.9mb/s...&#xD;&#xA;타이핑이 힘든 경우 &lt;a href=&#34;http://raspberrypi.stackexchange.com/questions/499/how-can-i-resize-my-root-partition&#34;&gt;여기&lt;/a&gt;에서 복사.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&#xD;&#xA;초기 셋팅 &lt;a href=&#34;http://sonhc.tistory.com/433&#34;&gt;참고 링크&lt;/a&gt; 이거 따라서 다 했다. 여기서는 ssh를 설정했는데 나는 그냥 꽂고 ssh로 연결하니까 되더라. 설정이 달라진건지 내가 하고 잊은건지...&#xD;&#xA;rasp-config를 실행해서 해도 어지간한 건 다 되었다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;일단 이러면 제일 기초적인 건 끝난다.</description>
 			</item>
 			<item>
-				<title>Vitual box 가상 머신 백그라운드 실행</title>
-				<link>https://ezaurum.com/2012/11/Vitual-box-%EA%B0%80%EC%83%81-%EB%A8%B8%EC%8B%A0-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8B%A4%ED%96%89/</link>
-				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/11/Vitual-box-%EA%B0%80%EC%83%81-%EB%A8%B8%EC%8B%A0-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%8B%A4%ED%96%89/</guid>
-				<description>&lt;p&gt;윈도 기준&lt;/p&gt;&#xA;&lt;p&gt;VBoxManage.exe startvm &amp;ldquo;가상머신 이름&amp;rdquo; -type vrdp&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>리눅스 콘솔에서 한글이 안 될 때</title>
 				<link>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</link>
 				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</guid>
 				<description>&lt;p&gt;locale 값이 다 정상인데 화면에 한글이 다 깨져서 나온다면, 한글이 확실히 되는 OS에서 ssh 등으로 접속해 보라.&lt;/p&gt;&#xA;&lt;p&gt;OTL&amp;hellip;. 어차피 ssh로 접속해서만 쓸 건데&amp;hellip; 몇 시간 소모한 거지.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>호스팅 아마존으로 이전</title>
-				<link>https://ezaurum.com/2012/09/%ED%98%B8%EC%8A%A4%ED%8C%85-%EC%95%84%EB%A7%88%EC%A1%B4%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%A0%84/</link>
-				<pubDate>Sat, 08 Sep 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/09/%ED%98%B8%EC%8A%A4%ED%8C%85-%EC%95%84%EB%A7%88%EC%A1%B4%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%A0%84/</guid>
-				<description>&lt;p&gt;내년에는 돈을 내야 하니까 또 옮겨갈지는 모르겠지만&amp;hellip;.&lt;/p&gt;&#xA;&lt;p&gt;여튼 일단은 여기로 왔음. 암 것도 안 했는데 뭔가 많이 바뀐 느낌인데 이상하게&amp;hellip;.&lt;/p&gt;&#xA;&lt;p&gt;자꾸 404가 떠서 고생했는데 &lt;a href=&#34;http://www.lavluda.com/2007/07/15/how-to-enable-mod_rewrite-in-apache22-debian/&#34;&gt;이 링크&lt;/a&gt; 에서 mod_rewite를 켜는 방법을 보고 해결&amp;hellip; OTL&amp;hellip; 한글 문제인줄 알고 계속 삽질.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Designing a Beautiful REST&#43;JSON API</title>
@@ -639,88 +394,11 @@
 				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;프레임워크 &lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;명명규칙 - 코딩 컨벤션?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;패키지 구조 -이래서 인터페이스가 중요한가? 일단 누가 어디서 뭘 호출할지가 정해져 있어야 서로 곤란하지 않다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;이슈 관리 툴 - 기능 추가 관리 툴&lt;/li&gt;&#xD;&#xA;&lt;li&gt;버전 관리 툴 - 무조건 머큐리얼이나 git. SVN 은 ...난 못 쓰겠다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;일할 시간 - 여러 명이서 일한다면 서로 정기적인 커뮤니케이션 할 시간 정도가 필요&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB 구조 - 프레임워크나 패키지 구조 정도에 좀 겹치질 수도 있다. ORM이면 클래스먼저, ERD먼저는 내 취향은 아님.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 언어 설정 - login만 해도...&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;결론적으로 중요한 건 역시 상호합의. 존중. 역시 인간의 문제구나... 정진해야지.</description>
 			</item>
 			<item>
-				<title>Request 객체를 파라마터로 받아오지 않고 참조하기</title>
-				<link>https://ezaurum.com/2012/07/Request-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%ED%8C%8C%EB%9D%BC%EB%A7%88%ED%84%B0%EB%A1%9C-%EB%B0%9B%EC%95%84%EC%98%A4%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%B0%B8%EC%A1%B0%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Fri, 13 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/Request-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%ED%8C%8C%EB%9D%BC%EB%A7%88%ED%84%B0%EB%A1%9C-%EB%B0%9B%EC%95%84%EC%98%A4%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%B0%B8%EC%A1%B0%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://static.springsource.org/spring/docs/2.0.x/api/org/springframework/web/context/request/RequestContextHolder.html&#34;&gt;RequestContextHolder&lt;/a&gt;를 쓰면 됨.&lt;br&gt;&#xA;쓰레드에다가 필요 정보가 다 저장되므로 같은 쓰레드에서 돌아가는 애들은 정보 공유가 됨. &amp;hellip;그럼 한 쓰레드에서 두 개 이상이 돌아가는&amp;hellip; 건 없나? 모르겠네.&lt;br&gt;&#xA;깔끔해 지긴 하지만 직관적이진 않은 방법같다. 그래도 서비스단에 request가 주렁주렁 달려서 내려가거나 컨트롤러에서 체크를 하느니 이걸 하겠어.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring multipart upload에서 put 메소드 사용</title>
-				<link>https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Wed, 11 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/Spring-multipart-upload%EC%97%90%EC%84%9C-put-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://commons.apache.org/fileupload/&#34;&gt;org.apache.commons.fileupload.FileUploadBase 에서 multipart를 POST만 인식하게 되어 있으므로&lt;/a&gt;, 그냥은 안 된다. 자꾸 파라마터가 없다는 에러를 보게 될 것.&lt;br&gt;&#xA;해결방법은 당연히 스택오버플로우에&amp;hellip; &lt;a href=&#34;http://stackoverflow.com/questions/7981640/spring-3-0-fileupload-only-with-post/10041789#10041789&#34;&gt;이 링크 참조&lt;/a&gt;&lt;br&gt;&#xA;이 방법으로 CommonsMultipartResolver를 상속해서 put 메소드도 인식하게 해 주면, put으로 업로드 해도 정상 작동.&lt;br&gt;&#xA;이방법을 쓴 건 3.0이지만, 소스 뜯어보니 아직 3.1도 안 되는 듯 하다.&lt;br&gt;&#xA;당분간 이걸 써야지&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>이클립스에서 JSP를 열 때 JSP editor가 기본으로 열리게 하기</title>
-				<link>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-JSP%EB%A5%BC-%EC%97%B4-%EB%95%8C-JSP-editor%EA%B0%80-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%EC%97%B4%EB%A6%AC%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-JSP%EB%A5%BC-%EC%97%B4-%EB%95%8C-JSP-editor%EA%B0%80-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%EC%97%B4%EB%A6%AC%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;어째선지 가끔 JSP가 디자인 모드(HTML 디자인 편집기 같은 형태) 로 열릴 때가 있다.&lt;br&gt;&#xA;그럴 때는 Window-&amp;gt;General-&amp;gt;Editors-&amp;gt;File Associations에서 JSP 파일을 찾고 아래쪽에서 JSP editor를 디폴트로 지정!&lt;br&gt;&#xA;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/07/11.png&#34;&gt;&lt;img src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/07/11.png&#34; alt=&#34;&#34; title=&#34;1&#34; width=&#34;674&#34; height=&#34;684&#34; class=&#34;alignnone size-full wp-image-1772&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>파일 이름에 하이픈을 써야 할까 언더라인을 써야 할까</title>
 				<link>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</link>
 				<pubDate>Tue, 03 Jul 2012 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2012/07/%ED%8C%8C%EC%9D%BC-%EC%9D%B4%EB%A6%84%EC%97%90-%ED%95%98%EC%9D%B4%ED%94%88%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C-%EC%96%B8%EB%8D%94%EB%9D%BC%EC%9D%B8%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
 				<description>&lt;p&gt;새로 JSP 파일 하나를 만들려고 보니 이름 짓는데서 막혔다.&lt;br&gt;&#xA;한 단어로 되어 있으면 괜찮은데 세 단어, 줄인다면 두 단어를 써야 할 상황이었다.&lt;br&gt;&#xA;카멜표기법은 일단 집어치우고(여러 문제는 집어치우고, java바깥에서는 너무 이상하다. 확실히.)&lt;br&gt;&#xA;어쨌건 그러면 표준에 맞추는 게 원칙.&lt;br&gt;&#xA;convention으로 처음 찾아본 &lt;a href=&#34;http://java.sun.com/developer/technicalArticles/javaserverpages/code_convention/&#34;&gt;sun의 코딩 컨벤션&lt;/a&gt;은 별 도움이 안 되었다&amp;hellip; 왜 파일 이름이라면서 확장자만 말하는건데.&lt;br&gt;&#xA;본격 vs 를 이용해 싸움을 시키자 역시나 이미 많은 사람들이 논의를 했었다.&lt;br&gt;&#xA;&lt;a href=&#34;http://pixelposition.com/hyphens-underscores/&#34;&gt;링크 1&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.codinghorror.com/blog/2006/04/of-spaces-underscores-and-dashes.html&#34;&gt;링크 2&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://superuser.com/questions/117130/what-character-to-separate-words-in-filenames-dashes-periods-underscores&#34;&gt;링크 3&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://www.mattcutts.com/blog/dashes-vs-underscores/&#34;&gt;링크 4&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;결론은. 대시(하이픈)을 쓰자. 언더라인은 시프트 누르기도 귀찮아&amp;hellip;.&lt;/strong&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>한 줄 정리</title>
-				<link>https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Sun, 01 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;p&gt;@OneToOne 에서는 Lazy 페칭이 안 먹음&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>한줄 정리</title>
-				<link>https://ezaurum.com/2012/07/%ED%95%9C%EC%A4%84-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Sun, 01 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%ED%95%9C%EC%A4%84-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://api.jquery.com/prevAll/&#34;&gt;jQuery.prevAll&lt;/a&gt;은, 시작점부터 역순으로 리스트를 만든다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&lt;pre&gt;&#xD;&#xA;&amp;lt;ul&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;4&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;3&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;2&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;1&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li id=&#34;target&#34;&amp;gt;0&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;/ul&amp;gt;&#xD;&#xA;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이 경우, $(&amp;quot;#target&amp;quot;).prevAll(&amp;ldquo;li&amp;rdquo;)는 2, 3, 4가 된다. 당연한가? 쓰고 보니 한 줄도 아니군.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Filter의 사용</title>
-				<link>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Mon, 04 Jun 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;IE 3rd party cookie정책 때문에, 모든 응답 헤더에 특정 구문을 넣을 일이 있어서 filter기능을 이용해 보기로 했다.&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/389456/cookie-blocked-not-saved-in-iframe-in-internet-explorer&#34;&gt;P3P라든가 기타등등에 대한 설명&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://ideone.com/DxmHP&#34;&gt;만든 필터&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/7949908/servlet-filter-for-all-requests&#34;&gt;모든 리퀘스트에 대해 필터 적용&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/1087140/adding-custom-http-headers-in-java&#34;&gt;필터 만드는 법 예제&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;스택 오버플로우 없었으면 어쩔 뻔&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>consumes과 produces 조건 @RequestMapping에 쓰기</title>
-				<link>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/new-in-3.1.html#d0e1589&#34;&gt;spring 3.1에서 @RequestMapping에 새 조건 두 개가 들어갔다.&lt;/a&gt;&lt;br&gt;&#xA;그 이외에도 많은 것들이 바뀌었지만, 일단은 당장 쓸 수 있는 이것부터.&lt;br&gt;&#xA;&lt;a href=&#34;http://toby.epril.com/?p=1212&#34;&gt;여기&lt;/a&gt;서도 볼 수 있는데, 기본적으로 &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-consumes&#34;&gt;consumes&lt;/a&gt;는 header의 &lt;a href=&#34;http://coderant.egloos.com/3706282&#34;&gt;Content-Type&lt;/a&gt; 대체, &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-produces&#34;&gt;produces&lt;/a&gt;는 Accept 대체가 된다.&lt;/p&gt;&#xA;&lt;p&gt;이렇게 쓰면 된다.&lt;br&gt;&#xA;@RequestMapping(value=&amp;quot;/&amp;quot;, consumes={&amp;ldquo;application/json&amp;rdquo;,&amp;ldquo;multipart/form-data&amp;rdquo;,&amp;ldquo;application/x-www-form-urlencoded&amp;rdquo;})&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Maven Dependency Management</title>
-				<link>https://ezaurum.com/2012/05/Maven-Dependency-Management/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/Maven-Dependency-Management/</guid>
-				<description>&lt;p&gt;상위 프로젝트에서 dependencyManagement를 선언해 두고, 하위 프로젝트의 pom들에서 그걸 그냥 받아다 쓰면 된다는 것. 그러면 버전 관리도 한 곳에서 할 수 있다.&lt;br&gt;&#xA;eclipse에서 pom.xml 파일 열어보면 dependency 탭 오른쪽에 manage한 것들만 따로 보여준다.&lt;/p&gt;&#xA;&lt;p&gt;참고 - &lt;a href=&#34;http://stackoverflow.com/questions/2619598/differences-between-dependencymanagement-and-dependencies-of-maven&#34;&gt;http://stackoverflow.com/questions/2619598/differences-between-dependencymanagement-and-dependencies-of-maven&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/6281422/clean-up-maven-dependency-management&#34;&gt;http://stackoverflow.com/questions/6281422/clean-up-maven-dependency-management&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Management&#34;&gt;http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html#Dependency_Management&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring 3.1 profile 이클립스에서 사용</title>
-				<link>https://ezaurum.com/2012/05/Spring-3.1-profile-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/Spring-3.1-profile-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;스프링 3.1부터 메이븐처럼 profile 설정을 사용할 수 있게 되었다. 그래서 개발과 실서버의 설정을 다르게 만들 수 있음.&lt;br&gt;&#xA;상세설명은 &lt;a href=&#34;http://raymondhlee.wordpress.com/2011/08/08/using-spring-3-1-profile-to-run-a-web-application-in-different-environment/&#34;&gt;영어지만 여기&lt;/a&gt;를 참조하시고, 문제는 커맨드라인에서 실행하는 게 아니라 이클립스에서 실행할 때다.&lt;br&gt;&#xA;모르는 게 나만이 아니라는 생각에 올려둠.&lt;br&gt;&#xA;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/05/11.png&#34;&gt;&lt;img src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2012/05/11.png&#34; alt=&#34;&#34; title=&#34;1&#34; width=&#34;850&#34; height=&#34;317&#34; class=&#34;alignnone size-full wp-image-1720&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;서버를 더블클릭해서 나오는 저 화면에서 다시 Open launcher configuration을 클릭하고, 나온 화면에서 Enviroment 탭에다가 저런 식으로 추가 해 주면 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring application context schema version 지정</title>
-				<link>https://ezaurum.com/2012/05/Spring-application-context-schema-version-%EC%A7%80%EC%A0%95/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/Spring-application-context-schema-version-%EC%A7%80%EC%A0%95/</guid>
-				<description>&lt;p&gt;스프링 어플리케이션 콘텍스트 파일 처음에 스키마를 지정해 주는데, 스키마 파일 버전 지정 안 하면 그냥 알아서 가져온다.&lt;br&gt;&#xA;링크 들어가서 파일 직접 받아보니 최신(현재 3.1)과 버전 지정 안 한 파일이 똑같다. 최신버전으로 자동 갱신 되는 듯.&lt;br&gt;&#xA;그러니 모를 때는 귀찮게 검색하지 말고 그냥 적으면 되겠다.&lt;br&gt;&#xA;출처 - &lt;a href=&#34;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&#34;&gt;http://stackoverflow.com/questions/9197141/spring-config-files-and-specifying-schema-versions&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>iBatis TypeHandler</title>
-				<link>https://ezaurum.com/2012/03/iBatis-TypeHandler/</link>
-				<pubDate>Mon, 26 Mar 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/03/iBatis-TypeHandler/</guid>
-				<description>&lt;p&gt;TypeHandler는 iBatis에서 특정 타입을 매핑할 때 원하는 행동을 지정해주는 클래스다.&lt;br&gt;&#xA;이걸 이용하면 DB에는 Y/N으로 저장된 걸 boolean으로 처리한다든가 하는 게 가능해진다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;public class StudyTypeHandler extends EnumTypeHandler &#xD;&#xA;{&#xD;&#xA;  public StudyTypeHandler()&#xD;&#xA;  {&#xD;&#xA;    super(EnumStudy.class);&#xD;&#xA;  }&#xD;&#xA;&#xD;&#xA;//얘가 결과를 받아서 빈에 매핑하는 애다.&#xD;&#xA;  @Override&#xD;&#xA;  public Object getResult(ResultGetter getter) throws SQLException&#xD;&#xA;    {&#xD;&#xA;      int result = getter.getInt();&#xD;&#xA;      if(getter.wasNull())&#xD;&#xA;      {&#xD;&#xA;        return null;&#xD;&#xA;      }&#xD;&#xA;      return EnumStudy.valueOf(result);&#xD;&#xA;    }&#xD;&#xA;//얘는 빈에서 받아다가 DB에 매핑하는 애다.&#xD;&#xA;  @Override&#xD;&#xA;    public void setParameter(ParameterSetter setter, Object parameter) throws SQLException&#xD;&#xA;    {&#xD;&#xA;      if(parameter == null)&#xD;&#xA;      {&#xD;&#xA;        setter.setNull(Types.NULL);&#xD;&#xA;      }&#xD;&#xA;      else&#xD;&#xA;      {&#xD;&#xA;        setter.setInt(((EnumStudy)parameter).getValue());&#xD;&#xA;      }&#xD;&#xA;    }&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;</description>
 			</item>
 			<item>
 				<title>Java Enum</title>
@@ -735,13 +413,6 @@
 				<pubDate>Sat, 10 Dec 2011 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&#34;&gt;출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;값이 변하지 않으면 불변객체 String&lt;/h4&gt;&#xD;&#xA;String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 대부분의 경우 String을 쓰면 되는 모양.&#xD;&#xA;자주 변하는 경우, 그때마다 새로 만들어줘야 하므로 비추천.&#xD;&#xA;equals가 오버라이드 되어 있다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;싱글 스레드라면 StringBuilder&lt;/h4&gt;&#xD;&#xA;mutable함. 데이터가 막 바뀌는 경우 사용.&#xD;&#xA;나온지 얼마 안 된 신삥. StringBuffer랑 synchronization 빼고 동일.&#xD;&#xA;출처 포스트에는 StringBuffer보다 빠르다고 한다.&#xD;&#xA;equals오버라이드 안 되어 있음.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;멀티스레드라면 StringBuffer&lt;/h4&gt;&#xD;&#xA;equals오버라이드 안 되어 있음.&#xD;&#xA;StringBuilder랑 synchronization 빼고는 동일&#xD;&#xA;&lt;/li&gt;&lt;/ol&gt;</description>
-			</item>
-			<item>
-				<title>PL/SQL for 문</title>
-				<link>https://ezaurum.com/2011/11/PL-SQL-for-%EB%AC%B8/</link>
-				<pubDate>Fri, 11 Nov 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/11/PL-SQL-for-%EB%AC%B8/</guid>
-				<description>&lt;p&gt;기억을 위한 메모용이라고 되어 있는 글을 복구.&lt;/p&gt;&#xA;&lt;p&gt;상황&lt;br&gt;&#xA;몇 개 게시판의 글 내용을 모두 하나의 게시판(id=111)으로 옮겨야 했다.&lt;br&gt;&#xA;게시판은 글 제목과 글 번호가 있는 board게시판이 하나, 글내용과 글 번호, 내용 순서 번호가 들어있는 contents게시판이 하나 있는 상황이었다.&lt;br&gt;&#xA;게시판이 이 상황이 된 이유는, 언제적인지 모르지만, 한 컬럼에 들어가는 용량제한이 있었던 모양이고, 그 용량제한을 회피하고자 이렇게 짠 모양인데&amp;hellip;  문제는 소스가 잘못되서 제한보다 훨씬 적은 용량으로 글을 잘랐&amp;hellip;&lt;br&gt;&#xA;일단 그래서 간단히 PL/SQL을 짜 봤다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>input이나 textarea의 크기가 잘 맞지 않을 때</title>
@@ -786,13 +457,6 @@
 				<description>&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c&#34; data-lang=&#34;c&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;selectSort&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; array, &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; size)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; minPoint &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt;( &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; j &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;lt; size &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;; j&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;minPoint &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; j;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; j; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;lt; size ; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;&#x9;&lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt;(array[i] &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;lt; array[minPoint])&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;&#x9;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;&#x9;&#x9;minPoint &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; i;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;&#x9;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;&#x9;&#x9;&lt;span style=&#34;color:#a6e22e&#34;&gt;swap&lt;/span&gt;(array&lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt;j, array&lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt;minPoint);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#x9;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;오랜만에 공부 좀 하니까 머리가 돌아가는 듯.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Java 컨테이너에 Form 값의 encoding 깨질 때</title>
-				<link>https://ezaurum.com/2010/10/Java-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%97%90-Form-%EA%B0%92%EC%9D%98-encoding-%EA%B9%A8%EC%A7%88-%EB%95%8C/</link>
-				<pubDate>Fri, 22 Oct 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/10/Java-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%97%90-Form-%EA%B0%92%EC%9D%98-encoding-%EA%B9%A8%EC%A7%88-%EB%95%8C/</guid>
-				<description>&lt;p&gt;점검사항은 아래 세가지.&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;폼에서 정확히 인코딩을 지정해서 넘겨주는가?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;서버에서 정확히 인코딩을 인식하는가?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB에서 정확히 인코딩을 인식하는가?&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;이다.&#xD;&#xA;&lt;ol&gt;&#x9;&lt;li&gt;폼에서 정확히 인코딩을 지정해서 념겨주는가?&#xD;&#xA;&lt;p&gt;이 경우는 일단 문서 첫머리에 meta태그가 utf-8으로 지정되어 있고, 폼에 accept-charset 어트리뷰트가 지정되어 있고, 브라우저에서 확인해서 문서가 utf-8으로 읽히는 상황이라면 문제 없다고 보면 된다. UTF-8으로 나와야 하는 페이지가 UTF-8으로 안나오는 경우는 여기서 다룰 게 아니다.&lt;/p&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;meta http-equiv=&#34;Content-Type&#34; content=&#34;text/html; charset=UTF-8&#34; /&amp;gt;&#xD;&#xA;&amp;lt;meta charset=&#34;UTF-8&#34; /&amp;gt;&#xD;&#xA;&amp;lt;form accept-charset=&#34;UTF-8&#34; &amp;gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;/li&gt;&#x9;&lt;li&gt;서버에서 인코딩을 제대로 인식하는가?&#xD;&#xA;&lt;p&gt;경험상 대부분 문제는 여기서 발생한다. 특히 서버 관리자와 프로그래머가 독립적으로 있고, 서로 업무 연계가 힘든 상황이라면 더욱 문제다. 가능하면 인코딩을 서버 설정에 맞추자.&#xD;&#xA;java라면 아래와 같이 해결.&#xD;&#xA;&lt;code&gt;request.setCharacterSet(&#34;utf-8&#34;); &lt;/code&gt;&#xD;&#xA;php도 비슷한 게 있을 터다. 하지만 여기서는 문제를 못 봤으니까 빼고. 일단 대부분의 문제는 저걸로 해결될 거다.&#xD;&#xA;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>텍스트로 되어 있는 색상 목록을 치환하기</title>
 				<link>https://ezaurum.com/2010/09/%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EB%90%98%EC%96%B4-%EC%9E%88%EB%8A%94-%EC%83%89%EC%83%81-%EB%AA%A9%EB%A1%9D%EC%9D%84-%EC%B9%98%ED%99%98%ED%95%98%EA%B8%B0/</link>
 				<pubDate>Mon, 20 Sep 2010 00:00:00 +0000</pubDate>
@@ -805,41 +469,6 @@
 				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
 				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Outline의 처리에 있어 4개 브라우저의 차이</title>
-				<link>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
-				<pubDate>Mon, 16 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-1145&#34; title=&#34;Untitled-1&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;322&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다.&lt;/p&gt;&#xA;&lt;p&gt;IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.)  대각선 없다.&lt;/p&gt;&#xA;&lt;p&gt;FF - 내용이 없는 경우, outline을 나중에 그리고, 내용이 있는 경우, outline을 먼저 그린다. img가 block 이 아니므로 width, height안 먹는다.&lt;/p&gt;&#xA;&lt;p&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;title&amp;gt;&amp;lt;/title&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;img{&lt;br&gt;&#xA;outline:15px solid green;&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;border:20px solid gray;&lt;br&gt;&#xA;width:150px;&lt;br&gt;&#xA;height:150px;&lt;/p&gt;&#xA;&lt;p&gt;}&lt;/p&gt;&#xA;&lt;p&gt;.a1&lt;br&gt;&#xA;{&lt;br&gt;&#xA;border:5px solid red;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;.a2&lt;br&gt;&#xA;{&lt;br&gt;&#xA;outline:15px solid yellow;&lt;br&gt;&#xA;margin:5px;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&lt;br&gt;&#xA;&amp;lt;/body&amp;gt;&lt;br&gt;&#xA;&amp;lt;/html&amp;gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>input.value = textarea.innerHTML 의 작동</title>
-				<link>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</link>
-				<pubDate>Thu, 12 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</guid>
-				<description>&lt;p&gt;input.value = textarea.innerHTML;&lt;br&gt;&#xA;이라는 구문이 실행될 때, innerHTML안에 tag가 있으면 &amp;gt;가  &amp;amp;gt;로, &amp;lt;가 &amp;amp;lt;로 바뀐다.&lt;br&gt;&#xA;(IE6에서 확인)&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Junit 4 시작하기</title>
-				<link>https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Tue, 10 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;며칠 전에 &lt;a href=&#34;https://ezaurum.com/2010/08/06/tdd-시작/&#34;&gt;TDD를 시작 하겠다고&lt;/a&gt; 한 바, 시작은 하는데, 기왕 하는 거 깔끔하게 정리도 해 보자는 생각에 포스팅도 하기로 했다.&lt;br&gt;&#xA;더 자세한 내용은 &lt;a href=&#34;http://www.ibm.com/developerworks/kr/library/tutorial/j-junit4/index.html&#34;&gt;이 기사를 참고&lt;/a&gt;&lt;br&gt;&#xA;또한 이걸 왜 해야 하는지에 대한 것은 &lt;a href=&#34;http://oddpoet.net/archives/242&#34;&gt;여기&lt;/a&gt;를 참고&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/001-makeNewProject.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/001-makeNewProject.png&#34; alt=&#34;&#34; title=&#34;001-makeNewProject&#34; width=&#34;514&#34; height=&#34;274&#34; class=&#34;alignnone size-full wp-image-1101&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;일단 새 프로젝트를 하나 만들어 보자. 당연히 Java 프로젝트로 만든다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/002-noteTest.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/002-noteTest.png&#34; alt=&#34;&#34; title=&#34;002-noteTest&#34; width=&#34;536&#34; height=&#34;477&#34; class=&#34;alignnone size-full wp-image-1108&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;다음은 테스트할 내용을 적는다. 일단 첫 테스트이고, 테스트 내용보다 테스트 방법-정확히는 jUnit4의 사용법-을 익히는 게 중요하므로, 입력이 뭐가 되든 값이 26이 나오는 데 집중한다.&lt;br&gt;&#xA;&lt;strong&gt;어쨌든 처음 할 일은 결과 값이 26이 나오는지를 검사하는 테스트를 만드는 일이다.&lt;/strong&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>jUnit4 annotations</title>
-				<link>https://ezaurum.com/2010/08/jUnit4-annotations/</link>
-				<pubDate>Tue, 10 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/jUnit4-annotations/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;package testCases;&#xD;&#xA;&#xD;&#xA;import static org.junit.Assert.assertEquals;&#xD;&#xA;&#xD;&#xA;import org.junit.Test;&#xD;&#xA;import org.junit.Before;&#xD;&#xA;import org.junit.After;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;public class myTest {&#x9;&#xD;&#xA;&#x9;@Test&#xD;&#xA;&#x9;public void testCodes() throws Exception&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;3&#34;);&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;&#xD;&#xA;&#x9;@Before&#xD;&#xA;&#x9;public void testMakeClass1()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;2&#34;);&#x9;&#x9;&#xD;&#xA;&#x9;}&#x9;&#xD;&#xA;&#x9;@Before&#xD;&#xA;&#x9;public void testMakeClass()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;1&#34;);&#x9;&#x9;&#xD;&#xA;&#x9;}&#xD;&#xA;@After&#xD;&#xA;&#x9;public void afterClass()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;4&#34;);&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;@After&#xD;&#xA;&#x9;public void afterClass1()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;5&#34;);&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;&#x9;}&#x9;&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;실행 결과는 적힌 대로 12345가 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>TDD 시작</title>
-				<link>https://ezaurum.com/2010/08/TDD-%EC%8B%9C%EC%9E%91/</link>
-				<pubDate>Fri, 06 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/TDD-%EC%8B%9C%EC%9E%91/</guid>
-				<description>&lt;p&gt;TDD란 걸 시작했다.&lt;br&gt;&#xA;&lt;a href=&#34;http://www.javajigi.net/display/OSS/TDD&#34;&gt;좋은 튜토리얼&lt;/a&gt;을 발견해서 그걸 보고 대충 익혔는데, &lt;a href=&#34;http://xper.org/wiki/xp/&#34;&gt;여기&lt;/a&gt;의 글들과 관련해서 좀 공부를 더 해야 겠다.&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://xper.org/wiki/xp/TestDrivenDevelopment&#34;&gt;&#xD;&#xA;&lt;ol&gt;&lt;li&gt;&#xD;&#xA;테스트를 작성한다. &lt;/li&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;작성한 테스트를 통과할 수 있도록 가장 빠른 방법으로 코드를 작성한다. 이 과정에 중복된 코드를 만들어도 상관 없다. &amp;lt;/li&amp;gt;&#xD;&#xA;&#xD;&#xA;&amp;lt;li&amp;gt;테스트를 수행한다. &amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;테스트를 통과하면 작성한 코드에서 중복을 제거한다. 아니면 2번으로 돌아간다. &lt;/li&gt;&#x9;&lt;li&gt;&lt;/p&gt;&#xA;&lt;p&gt;테스트를 수행한다. &lt;/li&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;테스트를 통과하면 완성. 다음 테스트를 1번부터 시작한다. 실패하면 4로 돌아가서 디버깅한다.&amp;lt;/li&amp;gt;&amp;lt;/ol&amp;gt;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/blockquote&gt;&#xD;&#xA;TDD(TestDrivenDevelopement)이런 식으로 진행되는데, 개발 속도가 엄청나게 빨라진다고 한다.&#xD;&#xA;그 와중에 &lt;a href=&#34;http://www.google.co.kr/search?hl=ko&amp;amp;newwindow=1&amp;amp;client=opera&amp;amp;hs=GQI&amp;amp;rls=ko&amp;amp;q=mylin&amp;amp;aq=f&amp;amp;aqi=&amp;amp;aql=&amp;amp;oq=&amp;amp;gs_rfai=&#34;&gt;Mylin&lt;/a&gt;이란 물건도 알게 되었지만, 여기에 대해서는 다음에.&#xD;&#xA;어쨌든, 이미 만든 &lt;a href=&#34;https://ezaurum.com/2010/08/06/4boxes/&#34;&gt;상자 4개&lt;/a&gt;의 문제에 대해 TDD를 적용해서 다시 해 보도록 하겠다.&#xD;&#xA;이제 퇴근시간이니 실제 적용은 다음 주 월요일에.&#xD;&#xA;TDD가 무사히 적용되면 LISP로 한번, C++로 한번 더 만들어 보겠음.</description>
 			</item>
 			<item>
 				<title>상자 4개</title>
@@ -856,39 +485,11 @@
 				<description>&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/host.png&#34; alt=&#34;ip 주소 구조&#34; title=&#34;host&#34; width=&#34;480&#34; height=&#34;316&#34; class=&#34;alignnone size-full wp-image-1032&#34; /&gt;&#xD;&#xA;&lt;p&gt;0### ####.xxxx xxxx.xxxx xxxx.xxxx xxxx A class(0-127) 네트워크 2^7 -2개, 각 네트워크마다 호스트 2^24-2개&lt;br&gt;&#xA;10## ####.#### ####.xxxx xxxx.xxxx xxxx B class(128-191) 네트워크 2^14-2개, 각 네트워크마다  호스트 2^16-2개&lt;br&gt;&#xA;110# ####.#### ####.#### ####.xxxx xxxx C class(192-223) 네트워크 2^21-2개, 각 네트워크마다  호스트 2^8-2개&lt;/p&gt;&#xA;&lt;p&gt;각 위치마다 빠지는 두 개는 네트워크부(#로 표시된 것)와 호스트부(x로 표시된 것)0과 1로 채운 2가지.&lt;br&gt;&#xA;네트워크부를 모두 0으로 채운 것은 이 네트워크 그 자체를 의미한다고 한다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/791/index.htm&#34;&gt;RFC 791&lt;/a&gt;참조&lt;br&gt;&#xA;네트워크부를 1로 채운 것은 &lt;a href=&#34;http://en.wikipedia.org/wiki/Broadcast_address&#34;&gt;브로드 캐스트 주소&lt;/a&gt;로 쓰인다. &lt;a href=&#34;http://freesoft.org/CIE/RFC/922/index.htm&#34;&gt;RFC 922 참조&lt;/a&gt; 127.0.0.1은 보통 localhost(this machine, 지금 사용하고 있는 바로 그 기계)를 의미한다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>CSS옆으로 누운 品자형 만들기</title>
-				<link>https://ezaurum.com/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/</link>
-				<pubDate>Fri, 30 Jul 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/07/CSS%EC%98%86%EC%9C%BC%EB%A1%9C-%EB%88%84%EC%9A%B4-%E5%93%81%EC%9E%90%ED%98%95-%EB%A7%8C%EB%93%A4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;옆으로 누운 品자형 만들기&lt;br&gt;&#xA;&lt;img class=&#34;alignnone size-full wp-image-976&#34; title=&#34;옆으로 누운 品자형 레이아웃&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/07/Untitled-11.png&#34; alt=&#34;&#34; width=&#34;296&#34; height=&#34;42&#34; /&gt;&lt;br&gt;&#xA;이런 걸 만들려고 한다.&lt;/p&gt;&#xA;&lt;p&gt;방안 1 -div를 3개만 쓰는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;float:left;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;height:20px;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#first {height:40px;}&lt;/p&gt;&#xA;&lt;p&gt;#second{&lt;br&gt;&#xA;width:140px;&lt;br&gt;&#xA;background:green;&lt;br&gt;&#xA;}&lt;/p&gt;&#xA;&lt;p&gt;#last{&lt;br&gt;&#xA;width:140px;&lt;/p&gt;&#xA;&lt;p&gt;position:relative;&lt;br&gt;&#xA;left:-140px;&lt;br&gt;&#xA;top:20px;&lt;/p&gt;&#xA;&lt;p&gt;background:yellow;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;/p&gt;&#xA;&lt;div id=&#34;first&#34;&gt;길다란 가변형 문자열&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;second&#34;&gt;고정폭/고정높이&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&lt;div id=&#34;last&#34;&gt;고정폭&#xD;&#xA;&lt;/div&gt;&#xD;&#xA;&amp;lt;/body&amp;gt;&#xD;&#xA;&amp;lt;/html&amp;gt;&#xD;&#xA;문제점 - 부모 element가 보이는 것보다 좀 더-div#last의 폭이 추가된만큼- 커야 한다.&#xD;&#xA;&lt;p&gt;방안 2 -div를 4개 쓰는 경우, 즉 부모 엘리먼트를 하나 두는 경우&lt;br&gt;&#xA;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;div{&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;background:gray;&lt;br&gt;&#xA;}&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>다른 프레임으로 폼 값 전송</title>
-				<link>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</link>
-				<pubDate>Sat, 19 Sep 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</guid>
-				<description>&lt;p&gt;자바스크립트 이용&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;window.open(&#34;title&#34;, &#34;frameName&#34;, &#34;width=600, height=400, scrollbars=yes&#34;); &#xD;&#xA;document.form1.action = &#34;action.php&#34;; &#xD;&#xA;document.form1.target = &#34;frameName&#34;;&#xD;&#xA;document.form1.method = &#34;post&#34;; &#xD;&#xA;document.form1.submit();&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
-				<title>워드프레스에서 UTF-8이 euc-kr로 나오는 경우</title>
-				<link>https://ezaurum.com/2009/09/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4%EC%97%90%EC%84%9C-UTF-8%EC%9D%B4-euc-kr%EB%A1%9C-%EB%82%98%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
-				<pubDate>Sat, 12 Sep 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/09/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4%EC%97%90%EC%84%9C-UTF-8%EC%9D%B4-euc-kr%EB%A1%9C-%EB%82%98%EC%98%A4%EB%8A%94-%EA%B2%BD%EC%9A%B0/</guid>
-				<description>&lt;p&gt;공짜 호스팅을 쓰다가 용량 문제도 있고 이거저거 귀찮은 일들이 많아서 그냥 유료 호스팅을 하나 뚫었다.&lt;br&gt;&#xA;nayana.com 을 쓰기로 했는데&amp;hellip;&lt;br&gt;&#xA;&amp;hellip;아파치 설정이 이상한지 워드프레스에서 한글이 다 깨지는 거다.&lt;br&gt;&#xA;이것저것 알아본 바, 다음 &lt;a href=&#34;http://www.technote.co.kr/php/technote1/board.php?board=faq&amp;amp;command=body&amp;amp;no=20&#34;&gt;원인&lt;/a&gt;&amp;amp; &lt;a href=&#34;http://ebadac.com/wp/wordpress-utf8-troubleshooting/&#34;&gt;해결책&lt;/a&gt;이 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;utf-8을 지원한다더니&amp;hellip; mysql만 그걸 지원하고 아파치는 euc-kr로 해 뒀나 보더라.&lt;br&gt;&#xA;하지만&amp;hellip; 이건 구버전용. 지금은 전부 class를 사용해서 짜 놨더라.&lt;br&gt;&#xA;분석하고 있겠냐!&lt;/p&gt;&#xA;&lt;p&gt;그래서&amp;hellip;&lt;a href=&#34;http://wordpress.org/support/topic/224874&#34;&gt;워드프레스 포럼의 글&lt;/a&gt;을 참고했으나, 여기서도 실패한 결과.&lt;br&gt;&#xA;어쨌든 지금 포스팅 내용은 멀쩡히 나오니까. 일단은 그냥 넘어가자.&lt;br&gt;&#xA;&amp;hellip;.하지만 군대가기 전에 수정해 놔야지.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>Lisp로 주문 외기 - 10 - 추가</title>
 				<link>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-10-%EC%B6%94%EA%B0%80/</link>
 				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-10-%EC%B6%94%EA%B0%80/</guid>
 				<description>&lt;h3&gt;추가&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;좋아요. 이제 이 설명서에서 대충 얼버무리고 지나간 것들에 대해 얘기해 봅시다&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;무엇보다, Lisp 코드는 컴파일 되기도 하고 종종 실행시간에 번역(interpreted) 되기도 합니다. 같은 프로그램 안에서도 말이죠. 이 때문에, Lisp 환경은 컴파일러라고 불리지 않고, &lt;em&gt;구현(implementations)&lt;/em&gt;이라 불리고 있습니다.&lt;br&gt;&#xA;(비록 실행시간에 번역되는 Lisp코드가 보통은 일단 바이트코드로 컴파일되긴 하지만, 그건 일단 다른 얘기고&amp;hellip;)&lt;/p&gt;&#xA;&lt;p&gt;추가로, 언급할 만한 가치가 있는 다른 굉장한 Lisp 구현이 있습니다. Rainer Joswig 와 Bill Clementson가 함께 만든 자세한 목록(링크 깨짐)이 사용 가능하지요.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>윈도에서 USB 메모리에 우분투 설치 씨디 담기</title>
-				<link>https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/</link>
-				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://www.pendrivelinux.com/usb-ubuntu-804-installation-from-windows/&#34;&gt;이 사이트&lt;/a&gt;의 내용 참고.&lt;/p&gt;&#xA;&lt;p&gt;준비물 - 7zip&lt;br&gt;&#xA;%drive% &amp;ndash; drive 문자&lt;br&gt;&#xA;format %drive%: /FS:fat32 /V:Ubuntu8 /Q&lt;br&gt;&#xA;7z x &lt;em&gt;.iso -x!bin -x!programs -x!isolinuxisolinux.txt -x![BOOT] -o%drive%:&lt;br&gt;&#xA;mkdir %drive%:syslinuxwin32&lt;br&gt;&#xA;copy syslinuxwin32&lt;/em&gt;.* %drive%:syslinuxwin32&lt;br&gt;&#xA;copy backg.png %drive%:&lt;br&gt;&#xA;copy syslinux.cfg %drive%:&lt;br&gt;&#xA;copy vesamenu.c32 %drive%:&lt;br&gt;&#xA;copy makeboot.bat %drive%:&lt;br&gt;&#xA;%drive%:&lt;br&gt;&#xA;copy isolinux*.*&lt;br&gt;&#xA;rd isolinux /s/q&lt;br&gt;&#xA;del isolinux.bin&lt;br&gt;&#xA;call %drive%:makeboot.bat&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Lisp로 주문 외기 - 9 -</title>
@@ -917,20 +518,6 @@
 				<pubDate>Fri, 27 Feb 2009 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2009/02/%EA%B4%80%EA%B3%84-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%A0%95%EA%B7%9C%ED%99%94/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://ko.wikipedia.org/wiki/데이터베이스#.EA.B4.80.EA.B3.84_.EB.8D.B0.EC.9D.B4.ED.84.B0_.EB.AA.A8.EB.8D.B8&#34;&gt;관계 데이터 베이스&lt;/a&gt;는 &lt;a href=&#34;http://ko.wikipedia.org/wiki/개체관계모델&#34;&gt;개체-관계 데이터 모델&lt;/a&gt;을 기초로 하여 만든 데이터 베이스이다.&lt;br&gt;&#xA;나라고 하는 &lt;strong&gt;개체(Entity)&lt;/strong&gt;는 이름, 키, 체중 등의 &lt;strong&gt;속성(Attribute)&lt;/strong&gt;을 가지며, 그것이 나를 구성-표현-정의 한다.&lt;br&gt;&#xA;좀 일반화 해 보면, 인간이라는 &lt;strong&gt;개체(Entity)&lt;/strong&gt;는 이름, 키, 체중 등의 &lt;strong&gt;속성(Attribute)&lt;/strong&gt;을 가지며, 그것이 인간을 구성-표현-정의 한다.&lt;br&gt;&#xA;인간은 옷과 &lt;strong&gt;착용&lt;/strong&gt; 이라는 &lt;strong&gt;관계(relation)&lt;/strong&gt;로 이어져 있다.&lt;br&gt;&#xA;그런데 &lt;strong&gt;옷 또한 하나의 개체&lt;/strong&gt;로 색, 재질, 값 등의 속성을 가지고 있다.&lt;br&gt;&#xA;한 옷은 하나의 인간과 착용이라는 관계를 맺지만, 한 인간은 다양한 옷과 관계를 맺을 수 있다.&lt;br&gt;&#xA;&lt;strong&gt;그러니 인간과 옷의 관계는 1:n의 관계가 된다.&lt;/strong&gt;&lt;br&gt;&#xA;아, 착용이라는 관계도, 착용횟수, 착용시간 등의 속성을 지닐 수 있다.&lt;br&gt;&#xA;이것이 관계형 데이터 모델이고, 관계 데이터베이스는 &lt;strong&gt;관계(Relation)를 표(Table)로 구현&lt;/strong&gt;하였다.&lt;br&gt;&#xA;그런데 이 과정에서 논리적 모순이 생겨서 일어나는 여러 이상(Anomaly)-삽입이상, 삭제이상, 갱신이상-을 피하기 위해 &lt;a href=&#34;http://ko.wikipedia.org/wiki/함수_종속&#34;&gt;함수 종속&lt;/a&gt;성 이론 등을 이용하는, &lt;a href=&#34;http://ko.wikipedia.org/wiki/데이터베이스_정규화&#34;&gt;정규화&lt;/a&gt;라는 과정을 통해 이를 정리해주게 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>윈도XP 시스템 파일 복구법</title>
-				<link>https://ezaurum.com/2009/02/%EC%9C%88%EB%8F%84XP-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EA%B5%AC%EB%B2%95/</link>
-				<pubDate>Thu, 12 Feb 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/02/%EC%9C%88%EB%8F%84XP-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EA%B5%AC%EB%B2%95/</guid>
-				<description>&lt;h3&gt;적용대상&lt;/h3&gt;&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;winlogon.exe, userinit.exe, lsass.exe등의 파일이 없거나, 손상되어 정상적인 부팅이 불가능할 때&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;뭔지는 모르겠지만, 일단 윈도우 시작은 됐는데, 사용자 이름을 눌러도 로그인이 안되거나, 바탕화면이 뜨지 않거나 할 때.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;기타 이유로 파일 복구가 필요할 때winlogon.exe, userinit.exe, lsass.exe등의 파일이 없거나, 손상되어 정상적인 부팅이 불가능할 때&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;h3&gt;준비물&lt;/h3&gt;&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;1, 2 중 하나만 있으면 됨.&#xD;&#xA;&#x9;&lt;li&gt;깔려있는 것과 동일한 버전의 XP 정품 씨디&lt;/li&gt;&#xD;&#xA;깔린 게 SP2면 SP2, SP3면 SP3여야 하는 게 원칙이나, 될 수도 있음. &lt;strong&gt;자동설치 CD는 복구 콘솔이 뜨질 않아서 안 됨&lt;/strong&gt;.&#xD;&#xA;&lt;li&gt;&lt;a href=&#34;http://qaos.com/article.php?sid=2330&#34;&gt;Hiren&#39;s CD&lt;/a&gt; 등의 응급 부팅 CD와, 복구에 필요한 파일&lt;/li&gt;&#xD;&#xA;망가진 게 winlogon.exe면, winlogon.exe등을 다른 &lt;strong&gt;멀쩡한 컴&lt;/strong&gt;에서 복사해 둔다.(usb flash memory, floppydisk, cd, dvd... etc)&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;h3&gt;해결방법&lt;/h3&gt;&#xD;&#xA;이 해결방법의 원리는 &lt;strong&gt;손상된 파일을 멀쩡한 것으로 대체&lt;/strong&gt;하는 것이다. 그러니 할 수 있다면 하드디스크 표면의 자기장 정보를 원하는 식으로 변화시켜도 제대로 돌아간다. 꼭 이대로 할 필요는 없다.&#xD;&#xA;&lt;ol&gt;&lt;li&gt;XP씨디로 부팅하는 경우&lt;/li&gt;&#xD;&#xA;&lt;ol&gt;&lt;li&gt;기다리다 보면, 윈도를 복구하려면 &lt;kbd&gt;R&lt;/kbd&gt;을 누르라는 메세지가 뜬다.&lt;/li&gt;&#xD;&#xA;시키는 대로 한다. 키보드 종류선택하라는 건 알아서 선택. 아무거나 한대도 크게 차이는 없다.&#xD;&#xA;&lt;li&gt;좀 기다려 보면, 로그온 할 디렉토리를 선택하라고 한다.&lt;/li&gt;&#xD;&#xA;여기 선택지가 여러 개 뜨는 사람은, 그냥 근처에 컴 잘 아는 사람을 부르는 게 나을 것 같다. 아니면 전부 다 한 번씩 선택해서 아래의 과정을 반복하든가.&#xD;&#xA;&lt;li&gt;숫자를 누르고 엔터를 누른다.&lt;/li&gt;&#xD;&#xA;암호를 물으면 암호를 친다. 없다면 그냥 &lt;kbd&gt;enter&lt;/kbd&gt;&#xD;&#xA;&lt;li&gt;커서가 깜빡이면, &lt;code&gt;cd c:windowssystem32&lt;/code&gt;라고 치고 &lt;kbd&gt;enter&lt;/kbd&gt;&lt;/li&gt;&#xD;&#xA;저기서 c:windows 부분은 아까 처음에 로그인 한 디렉토리와 같다. &lt;strong&gt;혹시 다르다면 자기가 로그인 한 디렉토리를 입력하자.&lt;/strong&gt;&#xD;&#xA;system32는 대부분의 윈도우 시스템 파일이 몰려있는 디렉토리. 파일 위치가 어딘지 모르겠다면 저기다 넣자. 안다면 system32대신에 그 쪽으로 가 주면 된다.&#xD;&#xA;&lt;li&gt;&lt;code&gt;expand d:i386example.ex_ example.exe&lt;/code&gt;라고 치고 &lt;kbd&gt;enter&lt;/kbd&gt;&lt;/li&gt;&#xD;&#xA;여기서 d:는 자기 cdrom드라이브다. e라면 e:라고 친다. example은 그냥 말 그대로 예시용 파일. 원하는 파일 이름을 적어준다. 확장자의 마지막 글자는 _로 바꿔준다.&#xD;&#xA;예를 들자면, userinit.exe를 복구하려면, &lt;code&gt;d:i386userinit.ex_ userinit.exe&lt;/code&gt;다. 덮어쓰겠냐고 물어보면 당연히 덮어써준다.&#xD;&#xA;&lt;li&gt;다 되면 리부팅. 리셋버튼이 있으면 그거 누르고, 아니면 그냥 파워 버튼 껐다 키면 된다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;참고&#xD;&#xA;&lt;a href=&#34;http://micingamja.egloos.com/4480609&#34;&gt;lsass복구법이 나와있는 미친감자님의 블로그&lt;/a&gt;&#xD;&#xA;&lt;a href=&#34;http://skysummer.com/538&#34;&gt;프로세스와 보안에 대한 여름하늘님의 글&lt;/a&gt;&#xD;&#xA;&lt;a href=&#34;http://www.what-is-exe.com/&#34;&gt;각 프로세스가 뭐하는 건지, 어디 있는지 알려주는 사이트&lt;/a&gt; &#xD;&#xA;&lt;li&gt;기타의 경우&lt;/li&gt;&#xD;&#xA;알아서 하자. 위의 사이트들을 참고하면 잘 할 수 있을 것이다.&#xD;&#xA;&lt;a href=&#34;http://www.what-is-exe.com/&#34;&gt;여기&lt;/a&gt;서 원하는 프로세스의 이름을 찾아서 위치를 찾을 수 있다면, 멀쩡한 컴에서 이상한 컴에다 그걸 복사해 넣으면 된다.&#xD;&#xA;&lt;ol&gt;&#xD;&#xA;&lt;li&gt;문제 파일을 찾는다. - 모르겠다면 userinit.exe, lsass.exe, winlogon.exe, crss.exe, ntoskrnl.exe든 뭐든 일단 다 복사하고 보자.(NTLDR은 루트폴더)&lt;/li&gt;&#xD;&#xA;&lt;li&gt;문제 파일의 위치를 찾는다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;멀쩡한 컴에서 그 파일을 찾아서 구해둔다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;이상한 컴을 부팅한다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;문제 파일을 멀쩡한 파일로 대체한다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;참 쉽죠?&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;p&gt;또 다른 참고 사이트&lt;br&gt;&#xA;&lt;a href=&#34;http://ntfaq.co.kr/&#34;&gt;NTFAQ&lt;/a&gt; - NT기반의 설명이지만 XP에서도 대부분 된다.&lt;br&gt;&#xA;&lt;a href=&#34;http://manian.paran.com/?mid=B0204004&amp;amp;sort_index=voted_count&amp;amp;order_type=desc&amp;amp;page=10&amp;amp;document_srl=1035023&#34;&gt;복구 콘솔 명령어와 팁&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>opera 백업하기</title>
-				<link>https://ezaurum.com/2009/02/opera-%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Mon, 09 Feb 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/02/opera-%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;백업할 디렉토리 위치 확인&#xD;&#xA;오페라 주소창에서 &lt;code&gt;opera:about&lt;/code&gt; 라고 친다.&#xD;&#xA;그럼 경로 정보가 나온다. 내 경우(Windows7, Administrator계정 사용)는 아래와 같았음 &#xD;&#xA;환경설정&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofileopera6.ini&#xD;&#xA;저장한 세션&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofilesessionsautopera.win&#xD;&#xA;북마크&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofileopera6.adr&#xD;&#xA;Opera 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofile&#xD;&#xA;캐시&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperaprofilecache4&#xD;&#xA;도움말&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperaprofileopcache&#xD;&#xA;메일 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataLocalOperaOperamail&#xD;&#xA;플러그인 경로&#xD;&#xA;C:Program Files (x86)OperaProgramPlugins&#xD;&#xA;User CSS 디렉토리&#xD;&#xA;C:UsersAdministratorAppDataRoamingOperaOperaprofilestylesuser&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;필요한 것들을 복사한다.&#xD;&#xA;참고 - RSS feed 메세지는 mail에 저장된다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;OS를 새로 설치하거나 뭐, 하려고 했던 걸 한다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;새로 깐 오페라 주소창에서 &lt;code&gt;opera:about&lt;/code&gt; 라고 친다.&#xD;&#xA;경로 정보를 확인한다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;백업한 데이터를 덮어씌운다.&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;</description>
 			</item>
 			<item>
 				<title>Lisp로 주문 외기 - 7 -</title>
@@ -989,39 +576,11 @@
 				<description>&lt;p&gt;아마도 원인은 이 아래 링크&lt;br&gt;&#xA;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;http://kldp.org/node/92618&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;따라서, &lt;a href=&#34;http://jof4002.net/?CppKeywords/extern&#34;&gt;extern&lt;/a&gt; 키워드를 활용하도록 한다!&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Edit plus sftp 문제</title>
-				<link>https://ezaurum.com/2008/12/Edit-plus-sftp-%EB%AC%B8%EC%A0%9C/</link>
-				<pubDate>Mon, 08 Dec 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/12/Edit-plus-sftp-%EB%AC%B8%EC%A0%9C/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://quiin.com/13&#34;&gt;&lt;a href=&#34;http://quiin.com/13&#34;&gt;http://quiin.com/13&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;이 설명은 데비안이지만, 당연히 우분투에서도 그대로 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>소켓 프로그래밍을 할 때 read가 생각대로 작동하지 않는 경우</title>
 				<link>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
 				<pubDate>Thu, 04 Dec 2008 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</guid>
 				<description>&lt;p&gt;&lt;ins datetime=&#34;2009-02-19T18:16:26+00:00&#34;&gt;기말고사용으로 채팅 프로그램을 만들던 중, close를 하지 않고, 연결을 유지한 채로 write함수로 EOF값 만을 보내서 대화 내용의 종결을 알리려고 했으나, 잘 작동하지 않았다.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;read는 socket 이 close되지 않으면 EOF를 읽더라도 1을 반환한다. 따라서 연결을 유지하고 read/write를 하려면 읽은 값이 EOF인지를 체크해준다!&lt;br&gt;&#xA;이거 알아내려고 이틀 밤 샜다. 젠장. 나만 병신인가.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;while (temp)&#xD;&#xA;{&#xD;&#xA;read(sockfd, &amp;amp;s, 1);&#xD;&#xA;if ( s == EOF) break;&#xD;&#xA;printf(&#34;%c&#34;,s);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;read 의 리턴값 - 기본적으로 실제로 읽은 바이트 수 만큼. 만일 파일 기술자가 socket 일 경우, 연결이 종료되어야 파일이 끝난 것으로 인식. 0을 리턴한&amp;hellip;&lt;br&gt;&#xA;이거 쓰고 보니 쪽팔리는데 당연한 거잖아.&lt;br&gt;&#xA;socket 형식의 파일일 경우는, &lt;strong&gt;연결 종료 = 파일 끝&lt;/strong&gt;인데&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>우분투 외부 접속 문제</title>
-				<link>https://ezaurum.com/2008/12/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%AC%B8%EC%A0%9C/</link>
-				<pubDate>Mon, 01 Dec 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/12/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%AC%B8%EC%A0%9C/</guid>
-				<description>&lt;p&gt;텔넷이고 SSH고 ftp고 간에 하나도 외부에서는 접속이 되지 않는 것을 발견, 원인을 애타게 찾다가 다음 링크에서 대충의 힌트를 발견.&lt;br&gt;&#xA;&lt;a href=&#34;http://kldp.org/node/19990&#34;&gt;&lt;a href=&#34;http://kldp.org/node/19990&#34;&gt;http://kldp.org/node/19990&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;IPTABLE 에 대한 설명&lt;br&gt;&#xA;&lt;a href=&#34;http://www.i-swear.com/148&#34;&gt;&lt;a href=&#34;http://www.i-swear.com/148&#34;&gt;http://www.i-swear.com/148&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;sudo iptables-save&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;&amp;hellip;&amp;hellip;..하지만 다 소용 없었다.&lt;/p&gt;&#xA;&lt;p&gt;그냥 sudo reboot 몇 번 하니 해결.&lt;/p&gt;&#xA;&lt;p&gt;&amp;hellip;&amp;hellip;.. 뭐지 대체 뭐지.&lt;/p&gt;&#xA;&lt;p&gt;찝찝해!&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Ubuntu Apache2 사용자별 웹 디렉토리 설정</title>
-				<link>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Sat, 29 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;http://leeted.egloos.com/1489000&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;위 링크 참고 했음.&lt;/p&gt;&#xA;&lt;p&gt;콘솔에서 입력.&lt;/p&gt;&#xA;&lt;p&gt;cd /etc/apache2/mods-available&lt;br&gt;&#xA;sudo cp userdir.conf userdir.load /etc/apache2/mods-enabled&lt;br&gt;&#xA;sudo /etc/init.d/apache2 restart&lt;/p&gt;&#xA;&lt;p&gt;이후, 각 유자가 자기 홈 디렉 토리에다 public_html을 만들어주면 된다. 아래와 같은 식?&lt;br&gt;&#xA;cd ~&lt;br&gt;&#xA;mkdir public_html&lt;br&gt;&#xA;public_html 디렉토리 아래에 index.html 생성&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>-lsocket 옵션에서 에러가 날 때</title>
-				<link>https://ezaurum.com/2008/11/-lsocket-%EC%98%B5%EC%85%98%EC%97%90%EC%84%9C-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</link>
-				<pubDate>Fri, 28 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/-lsocket-%EC%98%B5%EC%85%98%EC%97%90%EC%84%9C-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;소켓 프로그래밍을 하는데 프린트물에 있는 대로 -lsocket 옵션을 주니 계속 cc 가 에러를 뱉었다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://kldp.org/node/1377&#34;&gt;&lt;a href=&#34;http://kldp.org/node/1377&#34;&gt;http://kldp.org/node/1377&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;결론은 &lt;strong&gt;Sun 계열 유닉스에서 작업하는 게 아니면, -lnsl -lsocket 옵션을 주지 말고 컴파일하라는 것.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;한참 헤매다가 답 발견. 학교 서버가 sun 계열이라 그런 듯.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>외부 서버에서 프레임으로 문서를 읽게 하고 싶지 않을 때</title>
@@ -1031,67 +590,11 @@
 				<description>&lt;p&gt;출저는 &lt;a href=&#34;http://sirini.net/blog/?p=401&#34;&gt;여기&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;당연히 &amp;lt;head&amp;gt; 와 &amp;lt;/head&amp;gt; 사이에 넣어준다.&lt;br&gt;&#xA;&lt;span style=&#34;color:blue;&#34;&gt;&lt;span style=&#34;color:red;&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:blue;&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#ff00ff;&#34;&gt;&amp;ldquo;text/javascript&amp;rdquo;&lt;/span&gt;&lt;span style=&#34;color:blue;&#34;&gt;&amp;gt;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:green;&#34;&gt;//&lt;br /&gt;&lt;span style=&#34;color:blue;&#34;&gt;if&lt;/span&gt; &lt;span style=&#34;color:#993300;&#34;&gt;(top.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;frames&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;.length!=&lt;/span&gt;&lt;span style=&#34;color:purple;&#34;&gt;0&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#993300;&#34;&gt;top.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;location&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;=self.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;document&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;location&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:green;&#34;&gt;//]]&amp;gt;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:blue;&#34;&gt;&lt;/span&gt;&lt;br&gt;&#xA;일단 학교 서버에서 모든 외부 서버로 엑세스 할 때는 프레임을 기본적으로 씌워서, ActiveX를 실행시키기 때문에;; 상당히 귀찮다. 내 홈피라도 그런 꼴을 안 보려는 자구책.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>SmartFTP에서 디렉토리 목록 안 보이는 문제</title>
-				<link>https://ezaurum.com/2008/11/SmartFTP%EC%97%90%EC%84%9C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%AA%A9%EB%A1%9D-%EC%95%88-%EB%B3%B4%EC%9D%B4%EB%8A%94-%EB%AC%B8%EC%A0%9C/</link>
-				<pubDate>Mon, 24 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/SmartFTP%EC%97%90%EC%84%9C-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%AA%A9%EB%A1%9D-%EC%95%88-%EB%B3%B4%EC%9D%B4%EB%8A%94-%EB%AC%B8%EC%A0%9C/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://kldp.org/node/34348&#34;&gt;&lt;a href=&#34;http://kldp.org/node/34348&#34;&gt;http://kldp.org/node/34348&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;파일질라와 같은 문제인 듯.&lt;br&gt;&#xA;XP로 ALftp로 윈도우 환경에서 서버를 돌리고 있는데, 다른 컴에서 smartftp로 접속하면 디렉토리 목록이 보이지 않는다. raw목록을 보면 제대로 받아오고 있긴 한데, 한글 주소는 아예 접근이 안되고, 해서 여러가지 알아본 바.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://www.smartftp.com/support/kb/no-files-folders-are-being-being-displayed-f48.html&#34;&gt;&lt;a href=&#34;http://www.smartftp.com/support/kb/no-files-folders-are-being-being-displayed-f48.html&#34;&gt;http://www.smartftp.com/support/kb/no-files-folders-are-being-being-displayed-f48.html&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;일단 이건 소용없었고.&lt;br&gt;&#xA;그 아래, &lt;a href=&#34;http://www.smartftp.com/support/kb/mlst-mlsd-f179.html&#34;&gt;MLSD&lt;/a&gt;란 걸 사용 안 함으로 해 줘야 한다.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;a href=&#34;https://ezaurum.com/wp-content/uploads/2008/11/smartftp01.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2008/11/smartftp01-300x225.png&#34; alt=&#34;디렉토리 목록이 나오지 않는 서버의 링크-즐겨찾기에 있을 거다-에서 오른쪽 버튼을 누르고, 속성으로 들어간다.&#34; title=&#34;smartftp01&#34; width=&#34;300&#34; height=&#34;225&#34; class=&#34;size-medium wp-image-212&#34; /&gt;&lt;/a&gt;&lt;figcaption&gt;디렉토리 목록이 나오지 않는 서버의 링크-즐겨찾기에 있을 거다-에서 오른쪽 버튼을 누르고, 속성으로 들어간다. 누르면 크게 볼 수 있음.&lt;/figcaption&gt;&lt;/figure&gt;&#xD;&#xA;&lt;figure&gt;&lt;a href=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2008/11/smartftp02.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2008/11/smartftp02-300x225.png&#34; alt=&#34;거기서 FTP 항목의 전송 항목을 클릭. 왼쪽에서 MLSD를 사용하지 않음으로 해 준다.&#34; title=&#34;smartftp02&#34; width=&#34;300&#34; height=&#34;225&#34; class=&#34;size-medium wp-image-213&#34; /&gt;&lt;/a&gt;&lt;figcaption&gt;거기서 FTP 항목의 전송 항목을 클릭. 왼쪽에서 MLSD를 사용하지 않음으로 해 준다.&lt;/figcaption&gt;&lt;/figure&gt;&#xD;&#xA;&lt;p&gt;이것도 참고 &lt;a href=&#34;http://www.smartftp.com/support/kb/500-mlsd-command-not-understood-by-proxy-f2573.html&#34;&gt;&lt;br&gt;&#xA;난 500 에러&lt;/a&gt;는 안 났었음.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>종종 헷갈리는 pointer와 배열</title>
 				<link>https://ezaurum.com/2008/11/%EC%A2%85%EC%A2%85-%ED%97%B7%EA%B0%88%EB%A6%AC%EB%8A%94-pointer%EC%99%80-%EB%B0%B0%EC%97%B4/</link>
 				<pubDate>Mon, 24 Nov 2008 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2008/11/%EC%A2%85%EC%A2%85-%ED%97%B7%EA%B0%88%EB%A6%AC%EB%8A%94-pointer%EC%99%80-%EB%B0%B0%EC%97%B4/</guid>
 				<description>&lt;p&gt;&lt;strong&gt;*(pointer + n) 는 pointer[n] 과 같다. 겹쳐져 있으면 해석은 오른쪽부터.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;이걸 알면 모두 OK.&lt;/p&gt;&#xA;&lt;p&gt;pointer[x][y][z] 는 *(pointer[x][y]+z)&lt;br&gt;&#xA;pointer[x][y] 는 *(pointer[x]+y)&lt;br&gt;&#xA;pointer[x]는 *(pointer+x)&lt;/p&gt;&#xA;&lt;p&gt;그러니 pointer[x][y][z]는 &lt;em&gt;(&lt;/em&gt;(*(pointer+x)+y)+z)&lt;/p&gt;&#xA;&lt;p&gt;추가로 알아둘 사항.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&#x9;void * pp;&#xD;&#xA;&#x9;int a=35;&#xD;&#xA;&#x9;pp = &amp;amp;a;&#xD;&#xA;&#x9;int ppp[5][5] = { 0, };&#xD;&#xA;&#xD;&#xA;&#x9;printf(&#34;%d\n&#34;,sizeof(pp));&#xD;&#xA;&#x9;printf(&#34;%d\n&#34;,*(int*)pp);&#xD;&#xA;&#x9;printf(&#34;%d\n&#34;,sizeof(ppp));&#xD;&#xA;&#x9;printf(&#34;%d\n&#34;,sizeof(ppp[0]));&#xD;&#xA;&#x9;printf(&#34;%d\n&#34;,sizeof(ppp[0][0]));&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,ppp);&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,ppp+1);&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,*(ppp+2)+1);&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,ppp[2]+1);&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,&amp;amp;ppp[2][1]);&#xD;&#xA;&#x9;printf(&#34;%p\n&#34;,ppp[0][0]+1);&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;&lt;strong&gt;pointer +1 은 pointer값 + sizeof(*pointer);&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;ins datetime=&#34;2011-06-20T05:33:06+00:00&#34;&gt;&lt;a href=&#34;http://codepad.org/lQuxkNuF&#34;&gt;혹여나 해서 추가해보는 codepad link&lt;/a&gt;&lt;/ins&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Windows XP 사용자 계정 비밀번호를 잊었을 때</title>
-				<link>https://ezaurum.com/2008/11/Windows-XP-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B3%84%EC%A0%95-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%A5%BC-%EC%9E%8A%EC%97%88%EC%9D%84-%EB%95%8C/</link>
-				<pubDate>Fri, 21 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/Windows-XP-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B3%84%EC%A0%95-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%A5%BC-%EC%9E%8A%EC%97%88%EC%9D%84-%EB%95%8C/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;관리자 -Administrator 계정의 비번을 알 경우&lt;/h4&gt;&#xD;&#xA;관리자 계정 로그인-제어판-사용자 계정-비번을 잊은 계정 선택-비밀번호 변경&#xD;&#xA;관리자 계정이 보통 때 뜨지 않는 경우는, 부팅 시, &lt;kbd&gt;F8&lt;/kbd&gt;을 눌러서 &lt;a href=&#34;http://ko.wikipedia.org/wiki/안전_모드&#34;&gt;안전모드&lt;/a&gt;로 들어간다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;관리자 계정 비번을 모를 경우&lt;/h4&gt;&#xD;&#xA;&lt;kbd&gt;F8&lt;/kbd&gt;을 눌러서 &lt;a href=&#34;http://ko.wikipedia.org/wiki/안전_모드&#34;&gt;안전모드&lt;/a&gt; 명령 프롬프트 사용 을 선택해서, &lt;code&gt;net user 필요한아이디 *&lt;/code&gt;&lt;kbd&gt;ENTER&lt;/kbd&gt;를 입력. 그럼 비번 재설정 가능.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;둘 다 여의치 않을 경우&lt;/h4&gt;&#xD;&#xA;안전모드든, hiren&#39;s CD를 이용하든 윈도우즈 폴더의 system32config 폴더 안에 있는 SAM파일을 지우고 재부팅 - 이 방법은 위험하다고 함.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;</description>
-			</item>
-			<item>
-				<title>XP용 Intel AHCI driver</title>
-				<link>https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/</link>
-				<pubDate>Thu, 20 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/XP%EC%9A%A9-Intel-AHCI-driver/</guid>
-				<description>&lt;p&gt;XP란 게 SATA2를 제대로 지원하지는 못한다. AHCI를 쓰려고 많은 삽질을 했는데,&lt;br&gt;&#xA;일하다가 AHCI 모드로 XP가 깔린 놋북을 복구해야 할 일이 생겼다. 요즘 학교에 또 만연하는 로그온 실패를 유발하는 바이러스다.&lt;br&gt;&#xA;그런데 문제가, 일반 XP씨디를 이용해서 손상된 userinit.exe라든가, lsass.exe라든가 winlogon.exe를 복구하려고 하면, 이놈이 AHCI 모드인 하드를 인식하지를 못한다.&lt;br&gt;&#xA;요즘 놋북에 FDD가 있을리 만무. 그래서 USB FDD를 어렵사리 찾아서, 그걸 이용해서 드라이버를 깔려고 하는데, 이런 망할 놈들이 윈도용 드라이버-설치된 후 사용하는-는 흔한데, 설치할 때 쓰는 드라이버는 안 보이는 거다!&lt;br&gt;&#xA;내가 못 찾는 건지도 모르지만, 여튼 그래서 30분 가량이나 찾아다니다가 간신히 찾고 혹시 몰라서 여기다 백업해둔다.&lt;a href=&#39;http://gateopener.ncity.net/wordpress/wp-content/uploads/2008/11/intel_ahci1.exe&#39;&gt;intel_ahci&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>리눅스 삽질기 - 3 -</title>
-				<link>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-3-/</link>
-				<pubDate>Mon, 17 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-3-/</guid>
-				<description>&lt;p&gt;일단 gcc를 써 보자. 라고 생각해서 간단히 짜고 컴파일을 해보는데, 계속 에러.&lt;br&gt;&#xA;구글링을 통해 해법을 찾았다.&lt;br&gt;&#xA;&lt;a href=&#34;http://dantes.kr/blog/320&#34;&gt;&lt;a href=&#34;http://dantes.kr/blog/320&#34;&gt;http://dantes.kr/blog/320&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;이 설명에서는 CD를 요구한다는데. 일단 8.10에서는 필요 없는듯?&lt;/p&gt;&#xA;&lt;p&gt;일단 이러고 나서, gcc 파일이름 이렇게 치면, 컴파일은 되는데, 실행이 안된다.&lt;/p&gt;&#xA;&lt;p&gt;왜?&lt;/p&gt;&#xA;&lt;p&gt;참고글 -&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&#34;&gt;&lt;a href=&#34;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&#34;&gt;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;리눅스는  $ ./a.out 라는 식으로 실행해야 함.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>리눅스 삽질기 - 2 -</title>
-				<link>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-2-/</link>
-				<pubDate>Sun, 16 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-2-/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gateopener.mireene.com/wordpress/2008/10/17/리눅스-삽질기-1/&#34;&gt;지난 번&lt;/a&gt;에 리눅스를 깔아놓기만 한 PC가 팔려나가 버려서, 다른 PC에 깔게 되었다. 이번에는 버전업 된 우분투 8.10을 설치. 32비트 버전이다.&lt;/p&gt;&#xA;&lt;p&gt;일단 텔넷을 깔아야 하므로 아래의 참고 링크.&lt;br&gt;&#xA;설치법 - &lt;a href=&#34;http://eloid.tistory.com/21&#34;&gt;&lt;a href=&#34;http://eloid.tistory.com/21&#34;&gt;http://eloid.tistory.com/21&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;텔넷 포트 바꾸기 - &lt;a href=&#34;http://rustymind.egloos.com/3310669&#34;&gt;&lt;a href=&#34;http://rustymind.egloos.com/3310669&#34;&gt;http://rustymind.egloos.com/3310669&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;오늘은 여기까지&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>리눅스 삽질기 - 1 -</title>
-				<link>https://ezaurum.com/2008/10/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-1-/</link>
-				<pubDate>Fri, 17 Oct 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/10/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-1-/</guid>
-				<description>&lt;p&gt;리눅스를 깔기로 결정했다. 몇 번이나 깔았다 지웠다를 반복한 지금, 결국 Vista 64 SP1을 기본으로 하고, Virtual PC를 이용해서, 사용하기로 함.&lt;br&gt;&#xA;virtual pc 2007 sp1은 &lt;a href=&#34;http://www.microsoft.com/downloads/details.aspx?FamilyId=28C97D22-6EB8-4A09-A7F7-F6C7A1F000B5&amp;amp;displaylang=en&#34;&gt;여기서&lt;/a&gt; 받으면 됨. 다운로드 링크 정도는 알아서 찾자. 아래쪽에 64비트와 32비트 용으로 두 개가 있음.&lt;/p&gt;&#xA;&lt;p&gt;프로그램을 실행하고 MS사 물건답게, Next를 적당히 눌러주면 가상머신이 실행된다.&lt;/p&gt;&#xA;&lt;p&gt;여기까지 하다가, 만들어 보니 64비트 OS가 깔리지 않는다. 가상화는 무조건 32비트. 어째서일까. 혹시나 해서 Virtual BOX를 써 봤는데 기본 셋팅으로는 안 되고, 설정창에서 VT-X/AMD-V 설정을 켜 줘야 가능.&lt;br&gt;&#xA;여튼 깔리긴 함.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>워드프레스 테마 만들기 - 1 -</title>
-				<link>https://ezaurum.com/2008/05/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4-%ED%85%8C%EB%A7%88-%EB%A7%8C%EB%93%A4%EA%B8%B0-1-/</link>
-				<pubDate>Mon, 19 May 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/05/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4-%ED%85%8C%EB%A7%88-%EB%A7%8C%EB%93%A4%EA%B8%B0-1-/</guid>
-				<description>&lt;p&gt;내가 만든게 짱이야~ 라는 식은 아니지만, 아무래도 남이 만든 건 아무리 예뻐도 마음에 안 드는 부분이 있기 마련이다.&lt;br&gt;&#xA;그러니 자, 시작해 보자. 워드프레스 테마 만들기!&lt;/p&gt;&#xA;&lt;p&gt;일단 스텝 1. 블로그의 구조를 결정하자.&lt;/p&gt;&#xA;&lt;p&gt;기본적으로 상단에는 블로그 제목, 가벼운 설명이나, 현재 위치한 페이지 정도가 들어간다.&lt;br&gt;&#xA;하단에는 광고나, 블로그의 기술적 정보 정도가 들어가게 되겠다.&lt;br&gt;&#xA;사이드 바라고 불리는 부분, 왼쪽이나 오른쪽의 실제 내용과 조금 동떨어진 부분에는 카테고리 구조나, 검색창, 태그 클라우드, 뭐 기타 등등이 들어갈 예정이다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>UTF-8 환경에서 한글 post slug 문제</title>
-				<link>https://ezaurum.com/2007/08/UTF-8-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-post-slug-%EB%AC%B8%EC%A0%9C/</link>
-				<pubDate>Fri, 17 Aug 2007 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2007/08/UTF-8-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-post-slug-%EB%AC%B8%EC%A0%9C/</guid>
-				<description>&lt;p&gt;지난 번에 워드프레스를 쓰다가 결국 해결하지 못했던 문제가, 한글로 post slug(포스트의 url 을 숫자와 물음표가 범벅이 된 모양이 아니라 그냥 글자로 바꿔주는 기능이라고 생각하면 될 듯)를 쓰면 그 포스트를 찾지 못했던 것인데, 이번에 해결했다.&lt;/p&gt;&#xA;&lt;blockquote title=&#34;http://www.soondesign.co.kr/709에서 찾은 post slug 문제 해결법&#34;&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;IfModule mod_url.c&amp;gt;&#xD;&#xA;CheckURL Off&#xD;&#xA;&amp;lt;/IfModule&amp;gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&lt;ins&gt;&#xD;&#xA;문제점 : 옵션에서 퍼머링크를 누르기만 해도, WP가 .htaccess 파일을 자동으로 수정해 버리는 바람에 곤란.&#xD;&#xA;&lt;/ins&gt;&#xD;&#xA;&lt;ins&gt;&#xD;&#xA;문제점 해결 : .htaccess 파일의 권한을 755로 변경. 쓰지 못하게 해버렸음.&#xD;&#xA;&lt;/ins&gt;</description>
 			</item>
 	</channel>
 </rss>

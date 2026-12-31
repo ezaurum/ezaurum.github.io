@@ -23,46 +23,11 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://marakana.com/s/designing_a_beautiful_rest_json_api_video,1221/index.html&#34;&gt;원문 링크&lt;/a&gt;&lt;br&gt;&#xA;설명이 잘 되어 있는 영상.&lt;br&gt;&#xA;개인적으로 포인트를 좀 잡아본다.&lt;br&gt;&#xA;에러&lt;br&gt;&#xA;HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이.&lt;br&gt;&#xA;ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라.&lt;br&gt;&#xA;캐시 - ETag&lt;br&gt;&#xA;가능하면 세션 사용을 피할 것.&lt;br&gt;&#xA;기본적으로 객체가 콜렉션이나 하위 객체를 포함하면, 그걸 다 뿌려주지 말고, 하위객체나 콜렉션에 대한 링크를 제공&lt;br&gt;&#xA;파라마터를 이용해서 객체를 다 뿌릴지 말지를 결정. GET /object?expand=true&lt;br&gt;&#xA;파라마터를 이용해서 필터링과 페이지구분. offset, limit사용.&lt;br&gt;&#xA;페이지 제공하는 경우 next, prev 링크 제공&lt;br&gt;&#xA;다대다 관계의 경우, 조인된 한 행을 하나의 객체로 보고 필요에 따라 필터링&lt;br&gt;&#xA;MEDIA TYPE&lt;br&gt;&#xA;포맷+파싱룰&lt;br&gt;&#xA;request - Accept header&lt;br&gt;&#xA;respons - content-type header&lt;br&gt;&#xA;media type에 변수 넣기&lt;br&gt;&#xA;application/foo+json;bar=baz&lt;br&gt;&#xA;ISO 8601 UTC를 쓰라&lt;br&gt;&#xA;POST vs PUT&lt;br&gt;&#xA;POST는 멱등아님 - 전체 대체&lt;br&gt;&#xA;PUT은 멱등 - 업데이트 or 전체 대체&lt;br&gt;&#xA;app/collection/instance&lt;br&gt;&#xA;POST로 전체 대체를 하는 경우, 부모 자원에다가 요청을 보내면 된다.&lt;br&gt;&#xA;POST /app/collection -&amp;gt; 결과는 201 created. 생성된 주소를 location에 담아서 보내준다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>spring에서 enum을 select로 매핑</title>
-				<link>https://ezaurum.com/2012/07/spring%EC%97%90%EC%84%9C-enum%EC%9D%84-select%EB%A1%9C-%EB%A7%A4%ED%95%91/</link>
-				<pubDate>Sun, 22 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/spring%EC%97%90%EC%84%9C-enum%EC%9D%84-select%EB%A1%9C-%EB%A7%A4%ED%95%91/</guid>
-				<description>&lt;p&gt;enum안에 desc라는 이름으로 label이 붙어 있는 경우.&lt;/p&gt;&#xA;&lt;p&gt;&amp;lt;form:select path=&amp;ldquo;status&amp;rdquo;&amp;gt;&lt;br&gt;&#xA;&amp;lt;form:options itemLabel=&amp;ldquo;desc&amp;rdquo;/&amp;gt;&lt;br&gt;&#xA;&amp;lt;/form:select&amp;gt;&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>자바로 함께 프로젝트를 시작할 때 유의점</title>
 				<link>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
 				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
 				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;프레임워크 &lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;명명규칙 - 코딩 컨벤션?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;패키지 구조 -이래서 인터페이스가 중요한가? 일단 누가 어디서 뭘 호출할지가 정해져 있어야 서로 곤란하지 않다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;이슈 관리 툴 - 기능 추가 관리 툴&lt;/li&gt;&#xD;&#xA;&lt;li&gt;버전 관리 툴 - 무조건 머큐리얼이나 git. SVN 은 ...난 못 쓰겠다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;일할 시간 - 여러 명이서 일한다면 서로 정기적인 커뮤니케이션 할 시간 정도가 필요&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB 구조 - 프레임워크나 패키지 구조 정도에 좀 겹치질 수도 있다. ORM이면 클래스먼저, ERD먼저는 내 취향은 아님.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 언어 설정 - login만 해도...&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;결론적으로 중요한 건 역시 상호합의. 존중. 역시 인간의 문제구나... 정진해야지.</description>
-			</item>
-			<item>
-				<title>한 줄 정리</title>
-				<link>https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Sun, 01 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%ED%95%9C-%EC%A4%84-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;p&gt;@OneToOne 에서는 Lazy 페칭이 안 먹음&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>한줄 정리</title>
-				<link>https://ezaurum.com/2012/07/%ED%95%9C%EC%A4%84-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Sun, 01 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%ED%95%9C%EC%A4%84-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://api.jquery.com/prevAll/&#34;&gt;jQuery.prevAll&lt;/a&gt;은, 시작점부터 역순으로 리스트를 만든다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&lt;pre&gt;&#xD;&#xA;&amp;lt;ul&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;4&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;3&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;2&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;1&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li id=&#34;target&#34;&amp;gt;0&amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;/ul&amp;gt;&#xD;&#xA;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이 경우, $(&amp;quot;#target&amp;quot;).prevAll(&amp;ldquo;li&amp;rdquo;)는 2, 3, 4가 된다. 당연한가? 쓰고 보니 한 줄도 아니군.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Filter의 사용</title>
-				<link>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</link>
-				<pubDate>Mon, 04 Jun 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/06/Filter%EC%9D%98-%EC%82%AC%EC%9A%A9/</guid>
-				<description>&lt;p&gt;IE 3rd party cookie정책 때문에, 모든 응답 헤더에 특정 구문을 넣을 일이 있어서 filter기능을 이용해 보기로 했다.&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/389456/cookie-blocked-not-saved-in-iframe-in-internet-explorer&#34;&gt;P3P라든가 기타등등에 대한 설명&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://ideone.com/DxmHP&#34;&gt;만든 필터&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/7949908/servlet-filter-for-all-requests&#34;&gt;모든 리퀘스트에 대해 필터 적용&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://stackoverflow.com/questions/1087140/adding-custom-http-headers-in-java&#34;&gt;필터 만드는 법 예제&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;스택 오버플로우 없었으면 어쩔 뻔&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>consumes과 produces 조건 @RequestMapping에 쓰기</title>
-				<link>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</link>
-				<pubDate>Thu, 24 May 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/05/consumes%EA%B3%BC-produces-%EC%A1%B0%EA%B1%B4-@RequestMapping%EC%97%90-%EC%93%B0%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/new-in-3.1.html#d0e1589&#34;&gt;spring 3.1에서 @RequestMapping에 새 조건 두 개가 들어갔다.&lt;/a&gt;&lt;br&gt;&#xA;그 이외에도 많은 것들이 바뀌었지만, 일단은 당장 쓸 수 있는 이것부터.&lt;br&gt;&#xA;&lt;a href=&#34;http://toby.epril.com/?p=1212&#34;&gt;여기&lt;/a&gt;서도 볼 수 있는데, 기본적으로 &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-consumes&#34;&gt;consumes&lt;/a&gt;는 header의 &lt;a href=&#34;http://coderant.egloos.com/3706282&#34;&gt;Content-Type&lt;/a&gt; 대체, &lt;a href=&#34;http://static.springsource.org/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-requestmapping-produces&#34;&gt;produces&lt;/a&gt;는 Accept 대체가 된다.&lt;/p&gt;&#xA;&lt;p&gt;이렇게 쓰면 된다.&lt;br&gt;&#xA;@RequestMapping(value=&amp;quot;/&amp;quot;, consumes={&amp;ldquo;application/json&amp;rdquo;,&amp;ldquo;multipart/form-data&amp;rdquo;,&amp;ldquo;application/x-www-form-urlencoded&amp;rdquo;})&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>자바스크립트에서 카운트다운 타이머를 만들 때 유의점</title>
@@ -91,69 +56,6 @@
 				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
 				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Outline의 처리에 있어 4개 브라우저의 차이</title>
-				<link>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
-				<pubDate>Mon, 16 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/Outline%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%97%90-%EC%9E%88%EC%96%B4-4%EA%B0%9C-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-1145&#34; title=&#34;Untitled-1&#34; src=&#34;http://gateopener.ncity.net/wordpress/wp-content/uploads/2010/08/Untitled-12.png&#34; alt=&#34;&#34; width=&#34;400&#34; height=&#34;322&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Chrome - outline을 element와 같이 그린다.(다음 엘리먼트에 가려진다.) outline이 많이 두꺼우면 모서리에 대각선이 보인다.&lt;/p&gt;&#xA;&lt;p&gt;IE, opera - outline을 나중에 그린다.(다음 엘리먼트에 가려지지 않는다.)  대각선 없다.&lt;/p&gt;&#xA;&lt;p&gt;FF - 내용이 없는 경우, outline을 나중에 그리고, 내용이 있는 경우, outline을 먼저 그린다. img가 block 이 아니므로 width, height안 먹는다.&lt;/p&gt;&#xA;&lt;p&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;br&gt;&#xA;&amp;lt;html&amp;gt;&lt;br&gt;&#xA;&amp;lt;head&amp;gt;&lt;br&gt;&#xA;&amp;lt;title&amp;gt;&amp;lt;/title&amp;gt;&lt;br&gt;&#xA;&amp;lt;style&amp;gt;&lt;br&gt;&#xA;img{&lt;br&gt;&#xA;outline:15px solid green;&lt;br&gt;&#xA;margin:0px;&lt;br&gt;&#xA;border:20px solid gray;&lt;br&gt;&#xA;width:150px;&lt;br&gt;&#xA;height:150px;&lt;/p&gt;&#xA;&lt;p&gt;}&lt;/p&gt;&#xA;&lt;p&gt;.a1&lt;br&gt;&#xA;{&lt;br&gt;&#xA;border:5px solid red;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;.a2&lt;br&gt;&#xA;{&lt;br&gt;&#xA;outline:15px solid yellow;&lt;br&gt;&#xA;margin:5px;&lt;br&gt;&#xA;}&lt;br&gt;&#xA;&amp;lt;/style&amp;gt;&lt;br&gt;&#xA;&amp;lt;/head&amp;gt;&lt;br&gt;&#xA;&amp;lt;body&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&amp;lt;img src=&amp;ldquo;aa&amp;rdquo;/&amp;gt;&lt;br&gt;&#xA;&amp;lt;/body&amp;gt;&lt;br&gt;&#xA;&amp;lt;/html&amp;gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>input.value = textarea.innerHTML 의 작동</title>
-				<link>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</link>
-				<pubDate>Thu, 12 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/input.value-textarea.innerHTML-%EC%9D%98-%EC%9E%91%EB%8F%99/</guid>
-				<description>&lt;p&gt;input.value = textarea.innerHTML;&lt;br&gt;&#xA;이라는 구문이 실행될 때, innerHTML안에 tag가 있으면 &amp;gt;가  &amp;amp;gt;로, &amp;lt;가 &amp;amp;lt;로 바뀐다.&lt;br&gt;&#xA;(IE6에서 확인)&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Junit 4 시작하기</title>
-				<link>https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Tue, 10 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/Junit-4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;며칠 전에 &lt;a href=&#34;https://ezaurum.com/2010/08/06/tdd-시작/&#34;&gt;TDD를 시작 하겠다고&lt;/a&gt; 한 바, 시작은 하는데, 기왕 하는 거 깔끔하게 정리도 해 보자는 생각에 포스팅도 하기로 했다.&lt;br&gt;&#xA;더 자세한 내용은 &lt;a href=&#34;http://www.ibm.com/developerworks/kr/library/tutorial/j-junit4/index.html&#34;&gt;이 기사를 참고&lt;/a&gt;&lt;br&gt;&#xA;또한 이걸 왜 해야 하는지에 대한 것은 &lt;a href=&#34;http://oddpoet.net/archives/242&#34;&gt;여기&lt;/a&gt;를 참고&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/001-makeNewProject.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/001-makeNewProject.png&#34; alt=&#34;&#34; title=&#34;001-makeNewProject&#34; width=&#34;514&#34; height=&#34;274&#34; class=&#34;alignnone size-full wp-image-1101&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;일단 새 프로젝트를 하나 만들어 보자. 당연히 Java 프로젝트로 만든다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/002-noteTest.png&#34;&gt;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2010/08/002-noteTest.png&#34; alt=&#34;&#34; title=&#34;002-noteTest&#34; width=&#34;536&#34; height=&#34;477&#34; class=&#34;alignnone size-full wp-image-1108&#34; /&gt;&lt;/a&gt;&lt;br&gt;&#xA;다음은 테스트할 내용을 적는다. 일단 첫 테스트이고, 테스트 내용보다 테스트 방법-정확히는 jUnit4의 사용법-을 익히는 게 중요하므로, 입력이 뭐가 되든 값이 26이 나오는 데 집중한다.&lt;br&gt;&#xA;&lt;strong&gt;어쨌든 처음 할 일은 결과 값이 26이 나오는지를 검사하는 테스트를 만드는 일이다.&lt;/strong&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>jUnit4 annotations</title>
-				<link>https://ezaurum.com/2010/08/jUnit4-annotations/</link>
-				<pubDate>Tue, 10 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/jUnit4-annotations/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;package testCases;&#xD;&#xA;&#xD;&#xA;import static org.junit.Assert.assertEquals;&#xD;&#xA;&#xD;&#xA;import org.junit.Test;&#xD;&#xA;import org.junit.Before;&#xD;&#xA;import org.junit.After;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;public class myTest {&#x9;&#xD;&#xA;&#x9;@Test&#xD;&#xA;&#x9;public void testCodes() throws Exception&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;3&#34;);&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;&#xD;&#xA;&#x9;@Before&#xD;&#xA;&#x9;public void testMakeClass1()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;2&#34;);&#x9;&#x9;&#xD;&#xA;&#x9;}&#x9;&#xD;&#xA;&#x9;@Before&#xD;&#xA;&#x9;public void testMakeClass()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;1&#34;);&#x9;&#x9;&#xD;&#xA;&#x9;}&#xD;&#xA;@After&#xD;&#xA;&#x9;public void afterClass()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;4&#34;);&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;&#x9;}&#xD;&#xA;&#x9;@After&#xD;&#xA;&#x9;public void afterClass1()&#xD;&#xA;&#x9;{&#xD;&#xA;&#x9;&#x9;System.out.println(&#34;5&#34;);&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;&#x9;}&#x9;&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;실행 결과는 적힌 대로 12345가 된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>TDD 시작</title>
-				<link>https://ezaurum.com/2010/08/TDD-%EC%8B%9C%EC%9E%91/</link>
-				<pubDate>Fri, 06 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/TDD-%EC%8B%9C%EC%9E%91/</guid>
-				<description>&lt;p&gt;TDD란 걸 시작했다.&lt;br&gt;&#xA;&lt;a href=&#34;http://www.javajigi.net/display/OSS/TDD&#34;&gt;좋은 튜토리얼&lt;/a&gt;을 발견해서 그걸 보고 대충 익혔는데, &lt;a href=&#34;http://xper.org/wiki/xp/&#34;&gt;여기&lt;/a&gt;의 글들과 관련해서 좀 공부를 더 해야 겠다.&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://xper.org/wiki/xp/TestDrivenDevelopment&#34;&gt;&#xD;&#xA;&lt;ol&gt;&lt;li&gt;&#xD;&#xA;테스트를 작성한다. &lt;/li&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;작성한 테스트를 통과할 수 있도록 가장 빠른 방법으로 코드를 작성한다. 이 과정에 중복된 코드를 만들어도 상관 없다. &amp;lt;/li&amp;gt;&#xD;&#xA;&#xD;&#xA;&amp;lt;li&amp;gt;테스트를 수행한다. &amp;lt;/li&amp;gt;&#xD;&#xA;&amp;lt;li&amp;gt;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;테스트를 통과하면 작성한 코드에서 중복을 제거한다. 아니면 2번으로 돌아간다. &lt;/li&gt;&#x9;&lt;li&gt;&lt;/p&gt;&#xA;&lt;p&gt;테스트를 수행한다. &lt;/li&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;li&amp;gt;테스트를 통과하면 완성. 다음 테스트를 1번부터 시작한다. 실패하면 4로 돌아가서 디버깅한다.&amp;lt;/li&amp;gt;&amp;lt;/ol&amp;gt;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/blockquote&gt;&#xD;&#xA;TDD(TestDrivenDevelopement)이런 식으로 진행되는데, 개발 속도가 엄청나게 빨라진다고 한다.&#xD;&#xA;그 와중에 &lt;a href=&#34;http://www.google.co.kr/search?hl=ko&amp;amp;newwindow=1&amp;amp;client=opera&amp;amp;hs=GQI&amp;amp;rls=ko&amp;amp;q=mylin&amp;amp;aq=f&amp;amp;aqi=&amp;amp;aql=&amp;amp;oq=&amp;amp;gs_rfai=&#34;&gt;Mylin&lt;/a&gt;이란 물건도 알게 되었지만, 여기에 대해서는 다음에.&#xD;&#xA;어쨌든, 이미 만든 &lt;a href=&#34;https://ezaurum.com/2010/08/06/4boxes/&#34;&gt;상자 4개&lt;/a&gt;의 문제에 대해 TDD를 적용해서 다시 해 보도록 하겠다.&#xD;&#xA;이제 퇴근시간이니 실제 적용은 다음 주 월요일에.&#xD;&#xA;TDD가 무사히 적용되면 LISP로 한번, C++로 한번 더 만들어 보겠음.</description>
-			</item>
-			<item>
-				<title>다른 프레임으로 폼 값 전송</title>
-				<link>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</link>
-				<pubDate>Sat, 19 Sep 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/09/%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%ED%8F%BC-%EA%B0%92-%EC%A0%84%EC%86%A1/</guid>
-				<description>&lt;p&gt;자바스크립트 이용&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;window.open(&#34;title&#34;, &#34;frameName&#34;, &#34;width=600, height=400, scrollbars=yes&#34;); &#xD;&#xA;document.form1.action = &#34;action.php&#34;; &#xD;&#xA;document.form1.target = &#34;frameName&#34;;&#xD;&#xA;document.form1.method = &#34;post&#34;; &#xD;&#xA;document.form1.submit();&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
-				<title>윈도에서 USB 메모리에 우분투 설치 씨디 담기</title>
-				<link>https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/</link>
-				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2009/05/%EC%9C%88%EB%8F%84%EC%97%90%EC%84%9C-USB-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%84%A4%EC%B9%98-%EC%94%A8%EB%94%94-%EB%8B%B4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://www.pendrivelinux.com/usb-ubuntu-804-installation-from-windows/&#34;&gt;이 사이트&lt;/a&gt;의 내용 참고.&lt;/p&gt;&#xA;&lt;p&gt;준비물 - 7zip&lt;br&gt;&#xA;%drive% &amp;ndash; drive 문자&lt;br&gt;&#xA;format %drive%: /FS:fat32 /V:Ubuntu8 /Q&lt;br&gt;&#xA;7z x &lt;em&gt;.iso -x!bin -x!programs -x!isolinuxisolinux.txt -x![BOOT] -o%drive%:&lt;br&gt;&#xA;mkdir %drive%:syslinuxwin32&lt;br&gt;&#xA;copy syslinuxwin32&lt;/em&gt;.* %drive%:syslinuxwin32&lt;br&gt;&#xA;copy backg.png %drive%:&lt;br&gt;&#xA;copy syslinux.cfg %drive%:&lt;br&gt;&#xA;copy vesamenu.c32 %drive%:&lt;br&gt;&#xA;copy makeboot.bat %drive%:&lt;br&gt;&#xA;%drive%:&lt;br&gt;&#xA;copy isolinux*.*&lt;br&gt;&#xA;rd isolinux /s/q&lt;br&gt;&#xA;del isolinux.bin&lt;br&gt;&#xA;call %drive%:makeboot.bat&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Ubuntu Apache2 사용자별 웹 디렉토리 설정</title>
-				<link>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</link>
-				<pubDate>Sat, 29 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/Ubuntu-Apache2-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%9B%B9-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EC%A0%95/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;&lt;a href=&#34;http://leeted.egloos.com/1489000&#34;&gt;http://leeted.egloos.com/1489000&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;위 링크 참고 했음.&lt;/p&gt;&#xA;&lt;p&gt;콘솔에서 입력.&lt;/p&gt;&#xA;&lt;p&gt;cd /etc/apache2/mods-available&lt;br&gt;&#xA;sudo cp userdir.conf userdir.load /etc/apache2/mods-enabled&lt;br&gt;&#xA;sudo /etc/init.d/apache2 restart&lt;/p&gt;&#xA;&lt;p&gt;이후, 각 유자가 자기 홈 디렉 토리에다 public_html을 만들어주면 된다. 아래와 같은 식?&lt;br&gt;&#xA;cd ~&lt;br&gt;&#xA;mkdir public_html&lt;br&gt;&#xA;public_html 디렉토리 아래에 index.html 생성&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>UTF-8 환경에서 한글 post slug 문제</title>
-				<link>https://ezaurum.com/2007/08/UTF-8-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-post-slug-%EB%AC%B8%EC%A0%9C/</link>
-				<pubDate>Fri, 17 Aug 2007 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2007/08/UTF-8-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80-post-slug-%EB%AC%B8%EC%A0%9C/</guid>
-				<description>&lt;p&gt;지난 번에 워드프레스를 쓰다가 결국 해결하지 못했던 문제가, 한글로 post slug(포스트의 url 을 숫자와 물음표가 범벅이 된 모양이 아니라 그냥 글자로 바꿔주는 기능이라고 생각하면 될 듯)를 쓰면 그 포스트를 찾지 못했던 것인데, 이번에 해결했다.&lt;/p&gt;&#xA;&lt;blockquote title=&#34;http://www.soondesign.co.kr/709에서 찾은 post slug 문제 해결법&#34;&gt;&#xD;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;IfModule mod_url.c&amp;gt;&#xD;&#xA;CheckURL Off&#xD;&#xA;&amp;lt;/IfModule&amp;gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;/blockquote&gt;&#xD;&#xA;&lt;ins&gt;&#xD;&#xA;문제점 : 옵션에서 퍼머링크를 누르기만 해도, WP가 .htaccess 파일을 자동으로 수정해 버리는 바람에 곤란.&#xD;&#xA;&lt;/ins&gt;&#xD;&#xA;&lt;ins&gt;&#xD;&#xA;문제점 해결 : .htaccess 파일의 권한을 755로 변경. 쓰지 못하게 해버렸음.&#xD;&#xA;&lt;/ins&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -93,20 +93,6 @@
 				<description>&lt;h3 id=&#34;목적&#34;&gt;목적&lt;/h3&gt;&#xA;&lt;p&gt;클라우드 프론트에서 웹사이트 호스팅&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;S3 생성&lt;br&gt;&#xA;권한 등은 건드릴 필요 없음&lt;/li&gt;&#xA;&lt;li&gt;클라우드 프론트 생성&#xA;&lt;ol&gt;&#xA;&lt;li&gt;만들면서 권한 role, 생성, policy 업데이트&lt;/li&gt;&#xA;&lt;li&gt;커스텀 도메인을 써야 하면 미리 인증서 생성.&lt;/li&gt;&#xA;&lt;li&gt;인증서는 미국동부쪽에 생성- 클라우드 프론트에서는 여기서 지정한 것만 쓸 수 있음&lt;/li&gt;&#xA;&lt;li&gt;CNAME에 커스텀 도메인 이름 써주기&lt;/li&gt;&#xA;&lt;li&gt;behavior에서 DefaultObject 써주기 index.html으로. 하지 않으면 루트 접근시 403 에러 남.&lt;/li&gt;&#xA;&lt;li&gt;설정에서 defaultRoot도 index파일 로 써주기&lt;/li&gt;&#xA;&lt;li&gt;적절하게 404,403 리다이렉트. VUE나 PWA 를 쓸 때&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;troubleshoot&#34;&gt;Troubleshoot&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;클라우드 프론트에서 307이 리턴되고 S3파일로 리다이렉트 될 때 - S3가 us-east-1 이 아닌경우, 이름이 전파되는 데 최대 24시간 걸릴 수 있다. 이름이 전파되지 않아서 일어나는 현상이므로 기다리면 된다.&lt;br&gt;&#xA;&lt;a href=&#34;https://aws.amazon.com/ko/premiumsupport/knowledge-center/s3-http-307-response/&#34;&gt;아마존 문서&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
 			</item>
 			<item>
-				<title>그래들 래퍼 버전을 잘못 입력 했을 때</title>
-				<link>https://ezaurum.com/bug/gradle-wrapper-version-mismatch/</link>
-				<pubDate>Fri, 05 Apr 2019 18:51:59 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/gradle-wrapper-version-mismatch/</guid>
-				<description>&lt;p&gt;문제상황 -그래들 버전 업데이트 후 그래들 태스크를 실행할 때 Exception in thread &amp;ldquo;main&amp;rdquo; java.io.FileNotFoundException&lt;/p&gt;&#xA;&lt;p&gt;원인 - 그래들 래퍼 버전을 입력할 때 한 번 잘못 입력하면 계속 오류난다&lt;/p&gt;&#xA;&lt;p&gt;해결방안 -그래들 버전을 잘못 입력 했으면 걍 gradle-wrapper.properites 에서 바로 수정&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 오류를 잘 보자&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>유니코드 문자를 Console.WriteLine으로 출력시 에러</title>
-				<link>https://ezaurum.com/bug/console-writeline/</link>
-				<pubDate>Tue, 05 Feb 2019 19:15:02 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/console-writeline/</guid>
-				<description>&lt;p&gt;문제상황 - Console.WriteLine 으로 스트링 출력시 에러&lt;/p&gt;&#xA;&lt;p&gt;원인 - 기본 출력 인코딩이 ASCII라서 출력시 에러남.&lt;/p&gt;&#xA;&lt;p&gt;해결방안 - &lt;code&gt;Console.OutputEncoding = System.Text.Encoding.UTF8;&lt;/code&gt; &lt;a href=&#34;https://stackoverflow.com/questions/5750203/how-to-write-unicode-characters-to-the-console&#34;&gt;참고&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 미리 세팅해 두자&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>AJAX 요청응답이 왔는데 JSON parse에러가 났는데 정상 작동</title>
 				<link>https://ezaurum.com/bug/ajax-response-is-invalid-but-valid/</link>
 				<pubDate>Fri, 02 Nov 2018 02:08:41 +0900</pubDate>
@@ -128,13 +114,6 @@
 				<description>&lt;h2 id=&#34;경비&#34;&gt;경비&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;총 소모 경비 250만원(83만/월, 비행기 제외)&#xA;&lt;ul&gt;&#xA;&lt;li&gt;식비 - 5500B/M&lt;/li&gt;&#xA;&lt;li&gt;생활비 - 2000B/M&lt;/li&gt;&#xA;&lt;li&gt;교통비 - 1000B/M&lt;/li&gt;&#xA;&lt;li&gt;여가 - 6000B/M, 근교 여행 1주일 포함&lt;/li&gt;&#xA;&lt;li&gt;방세 - 9000B/M&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;근교 1주일 여행 4인팟 - 6500밧&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;카드를 쓸 수 없으니 예산을 세우고 예산 내에서 집행하는 연습이 강제로 되었다.&lt;/p&gt;&#xA;&lt;p&gt;절약 가능해 보이는 포인트는&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;식비 - -1000B/M, 조리법이 간단한 고기요리나 쌀국수 종류는 집에서 해먹는게 나을듯 하다.&lt;/li&gt;&#xA;&lt;li&gt;방세 - -3000B/M, 너무 방이 컸다. 두 명이 올 수 있으면 괜찮을 듯.&lt;/li&gt;&#xA;&lt;li&gt;여가 - -2000B/M, 일단 술을 좀 줄이는 게 건강을 위해서도 좋겠다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;프로젝트&#34;&gt;프로젝트&lt;/h2&gt;&#xA;&lt;p&gt;망했다고 할 만큼은 아닌데, 원하는 만큼은 진행을 못 했다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Spring boot 감상</title>
-				<link>https://ezaurum.com/2015/10/Spring-boot-%EA%B0%90%EC%83%81/</link>
-				<pubDate>Sun, 11 Oct 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/10/Spring-boot-%EA%B0%90%EC%83%81/</guid>
-				<description>&lt;p&gt;스프링을 쓸 일이 오랜만에 생겨서 기왕 하는 거 신기술! 이라는 평소의 마음가짐으로 스프링 부트를 골라봤다.&lt;/p&gt;&#xA;&lt;p&gt;참고 문서는 아주아주 널려 있어서 간단하게 해결할 수 있었다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://theeye.pe.kr/archives/2014&#34;&gt;http://theeye.pe.kr/archives/2014&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://mudchobo.tistory.com/549&#34;&gt;http://mudchobo.tistory.com/549&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://woniperstory.tistory.com/230&#34;&gt;http://woniperstory.tistory.com/230&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://bcho.tistory.com/979&#34;&gt;http://bcho.tistory.com/979&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;참고 문서를 읽는 것보다 간편하게 처리할 수 있었다. 3.0 때의 xml 삽질을 생각하면 아&amp;hellip;.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>9월 첫째주 정리</title>
 				<link>https://ezaurum.com/2015/09/9%EC%9B%94-%EC%B2%AB%EC%A7%B8%EC%A3%BC-%EC%A0%95%EB%A6%AC/</link>
 				<pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
@@ -147,13 +126,6 @@
 				<pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2015/02/C%23-%EC%97%90%EC%84%9C-Dispose-Close-Stop%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
 				<description>&lt;p&gt;내가 정리를 할 필요가 있어서&amp;hellip;&lt;br&gt;&#xA;Dispose - 더 이상 이 오브젝트를 쓰지 않음. 관련 리소스를 정리함. 자동으로 Null로 만들지는 않음. 여러 번 호출해도 괜찮음.&lt;br&gt;&#xA;Close, Stop - Dispose의 하위집합이거나 기능상 동일할 수 있음. 보통 Close/Open, Start/Stop 이며, 하위집합인 경우, Close이후 재 Open이 가능. Stop이후 Start가 가능.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Nuget 패키지에 의존성 지정하기</title>
-				<link>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sun, 08 Feb 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://docs.nuget.org/create/nuspec-reference#specifying-dependencies&#34;&gt;출처 - Nuget 매뉴얼&lt;/a&gt;&lt;br&gt;&#xA;Nuget 패키지를 만들 때 의존성을 지정하려면, .nuspec 파일 안의 metadata 태그의 자식으로&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;      &#xD;&#xA;  &#x9;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이렇게 지정해 주면 된다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>oAuth 정리</title>
@@ -170,25 +142,11 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/8738767/backgroundworker-cross-thread-operation-not-valid&#34;&gt;출처 - 스택오버플로우&lt;/a&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;private void OnAction(string v)&#xD;&#xA;{&#xD;&#xA;richTextBox1.AppendText(v + Environment.NewLine);&#xD;&#xA;richTextBox1.ScrollToCaret();&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public void AddText(string value)&#xD;&#xA;{&#xD;&#xA;    richTextBox1.Invoke((Action) OnAction, value);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;기본적으로 invoke를 이용하면 해당 문제를 막을 수 있음.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>ASP .NET에서 쓰는 용어</title>
-				<link>https://ezaurum.com/2014/10/ASP-.NET%EC%97%90%EC%84%9C-%EC%93%B0%EB%8A%94-%EC%9A%A9%EC%96%B4/</link>
-				<pubDate>Fri, 17 Oct 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/10/ASP-.NET%EC%97%90%EC%84%9C-%EC%93%B0%EB%8A%94-%EC%9A%A9%EC%96%B4/</guid>
-				<description>&lt;p&gt;출처 - &lt;a title=&#34;Getting Started with ASP.NET MVC 6&#34; href=&#34;http://www.asp.net/vnext/overview/aspnet-vnext/overview&#34;&gt;Getting Started with ASP.NET MVC 6&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;컨트롤러(controller)&lt;/strong&gt;는 HTTP 요청을 받아서 어플리케이션 로직을 실행한다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;액션(Action)&lt;/strong&gt;은 컨트롤러에 있는 메소드를 말하는데, HTTP 요청을 처리하기 위해서 실행된다. 액션의 반환값은 HTTP 응답을 만들기 위해서 사용된다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;라우팅(Routing)&lt;/strong&gt;은 특정 HTTP 요청에 어떤 액션을 실행해야 할지를 선택하는 메커니즘이다. 주로 URL과 HTTP 행동에 의해 결정된다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;뷰(view)&lt;/strong&gt;는 HTML을 만들어내는 부품이다. 컨트롤러는 HTTP 응답이 HTML을 포함하는 경우 사용할 수 있다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;모델(model)&lt;/strong&gt;은 어플리케이션에서 사용하는 도메인 데이터이다. 보통 JSON등으로 직렬화하거나 HTML으로 만든다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;&lt;strong&gt;레이저(Razor)&lt;/strong&gt; 문법은 서버측에 포함된 웹페이지에 들어가는 간단한 프로그래밍 문법이다.&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
-			</item>
-			<item>
 				<title>인증과 인가의 차이</title>
 				<link>https://ezaurum.com/2013/11/%EC%9D%B8%EC%A6%9D%EA%B3%BC-%EC%9D%B8%EA%B0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/11/%EC%9D%B8%EC%A6%9D%EA%B3%BC-%EC%9D%B8%EA%B0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
 				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;인증(Authorization,認證)은 본인 인증&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;인가(Authentication,認可)는 사용 인가&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;p&gt;인증은 누가 &amp;ldquo;내가 장동건인데~&amp;rdquo; 라고 했을 때, 말하는 사람이 장동건인지 아닌지 확인하는 과정.&lt;br&gt;&#xA;인가는 누가 타인에게 뭘 요구할 때, 그걸 요구할 권한이 있는지 확인하는 과정.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>부정기 정리</title>
-				<link>https://ezaurum.com/2013/02/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Tue, 05 Feb 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/02/%EB%B6%80%EC%A0%95%EA%B8%B0-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;ul&gt;&#xD;&#xA;&lt;li&gt;크롬의 navigator.userAgent 값에는 Safari가 들어가 있다. webkit엔진이라 그런가?&lt;/li&gt;&#xD;&#xA;&lt;li&gt;톰캣은 jstl라이브러리를 제공하지 않는다. http://stackoverflow.com/tags/jstl/info&lt;/li&gt;&#xD;&#xA;&lt;li&gt;스프링에서 파라마터로 list를 받아오려면 static class TagList extends ArrayList { } - 내부 클래스로 선언할 경우, static을 붙여줘야 jackson에서 인식을 해 준다.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;backbone.js은 DOM 구조만 건드린다. knockout.js은 template 포함. 한방에 할 수 있는 솔루션 그런고로 경량 vs 좀 무거움.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;게임이나 어디든 패킷 기록, 재생기는 필수!&lt;/li&gt;&#xD;&#xA;&lt;li&gt;어쨌든 독립 웹요청 테스트가 가능해야 함!&lt;/li&gt;&#xD;&#xA;&lt;li&gt;레거시 코드를 건드릴 때는 최대한 그대로 옮기자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;툴과 게임은 같은 로직으로 돌아가야 한다.같은 코드면 더 좋음. 완전히 같은 모듈을 써서 동시개발이 좋음.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;플러그인이 가능하려면 특정 행동 시점을 잡아내어 후크가 가능해야 함.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;걍 안 되면 책을 사자.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;저장되는 객체는 Serializable 구현할 것&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>
 </rss>

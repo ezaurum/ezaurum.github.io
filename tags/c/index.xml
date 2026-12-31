@@ -12,16 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Fri, 11 Dec 2015 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 20 Feb 2015 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/c/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>페북 로그인 연동</title>
-				<link>https://ezaurum.com/2015/12/%ED%8E%98%EB%B6%81-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99/</link>
-				<pubDate>Fri, 11 Dec 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/12/%ED%8E%98%EB%B6%81-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%B0%EB%8F%99/</guid>
-				<description>&lt;p&gt;페이스북 유니티3D 연동은 좋은 자료가 많다.&lt;/p&gt;&#xA;&lt;p&gt;페이스 북 연동이라고 해도 사실 Graph API를 쓸 일은 잘 없으니 액세스 토큰 받아오는 거랑, 퍼미션 창 띄우는 부분에서 에디터인 경우 레거시 GUI를 쓰고 있어서 그 부분만 정리했다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&#34;&gt;https://gist.github.com/ezaurum/80c7b509fe5d6458e831.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>C# 에서 Dispose, Close, Stop의 차이</title>
 				<link>https://ezaurum.com/2015/02/C%23-%EC%97%90%EC%84%9C-Dispose-Close-Stop%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
@@ -35,13 +28,6 @@
 				<pubDate>Mon, 16 Feb 2015 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2015/02/Task%EC%9D%98-%EC%8B%A4%ED%96%89-%EC%8B%9C%EC%A0%90/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/25976231/stackexchange-redis-transaction-methods-freezes&#34;&gt;Stackexchange redis에서 트랜잭션 진행이 멈춤&lt;/a&gt;이라는 질문과 답변을 보다가 Execute가 실제 명령어들보다 앞에서 await로 되어 있는 것을 보고 좀 이상하다는 느낌을 받았다.&lt;br&gt;&#xA;그래서 열심히 검색하고 테스트 코드를 짜 보았다.&lt;br&gt;&#xA;&lt;a href=&#34;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&#34;&gt;https://gist.github.com/ezaurum/746ea24220b52b27b56c.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;결론은, Task는 await로 되는 시점에 실행되는 것이 아니다. 단지 Task는 실행되고 있는 쓰레드(정확히 대응하는 것은 아니지만&amp;hellip;)에 대한 핸들러를 주는 것이고, await는 그게 종료 되었는지 확인 될 때까지 해당 프로시저를 멈추는 역할을 할 뿐이다.&lt;br&gt;&#xA;그러니, 저 코드는 실제로는 다음과 같을 것이다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xD;&#xA;&#x9;&lt;li&gt;트랜잭션 만든다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;트랜잭션에 명령어 추가. 결과를 받아올 태스크 핸들러 받음&lt;/li&gt;&#xD;&#xA;&lt;li&gt;트랜잭션 실행&lt;/li&gt;&#xD;&#xA;&lt;li&gt;트랜잭션 종료&lt;/li&gt;&#xD;&#xA;&lt;li&gt;각 명령어를 다른 태스크 핸들러에서 받음.&lt;/li&gt;&#xD;&#xA;&lt;/ul&gt;&#xD;&#xA;&lt;p&gt;음. Task의 개념에 대해 공부를 한 충실한 오전이었&amp;hellip;나?&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Nuget 패키지에 의존성 지정하기</title>
-				<link>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sun, 08 Feb 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/02/Nuget-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://docs.nuget.org/create/nuspec-reference#specifying-dependencies&#34;&gt;출처 - Nuget 매뉴얼&lt;/a&gt;&lt;br&gt;&#xA;Nuget 패키지를 만들 때 의존성을 지정하려면, .nuspec 파일 안의 metadata 태그의 자식으로&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;      &#xD;&#xA;  &#x9;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이렇게 지정해 주면 된다.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>별거 안 했는데 TypeInitializeException 이 나는 경우</title>

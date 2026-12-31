@@ -12,16 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Fri, 11 Sep 2015 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 26 May 2009 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/%EA%B2%B0%EA%B3%BC%EB%AC%BC/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>파이썬 DB 입력툴</title>
-				<link>https://ezaurum.com/2015/09/%ED%8C%8C%EC%9D%B4%EC%8D%AC-DB-%EC%9E%85%EB%A0%A5%ED%88%B4/</link>
-				<pubDate>Fri, 11 Sep 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/09/%ED%8C%8C%EC%9D%B4%EC%8D%AC-DB-%EC%9E%85%EB%A0%A5%ED%88%B4/</guid>
-				<description>&lt;p&gt;xml 파일 파싱해서 DB에 넣는 간단한 툴.&lt;br&gt;&#xA;인터넷 검색에 한시간쯤 걸리고 코딩에 30분은 걸린듯&amp;hellip;&lt;br&gt;&#xA;파이썬은 할 때마다 인터넷을 찾아봐야 하는 문제가 있긴 하지만 언제나 결과물이 만족스럽다.&lt;br&gt;&#xA;&lt;a href=&#34;https://gist.github.com/ezaurum/61d748130f185c964960.js&#34;&gt;&lt;a href=&#34;https://gist.github.com/ezaurum/61d748130f185c964960.js&#34;&gt;https://gist.github.com/ezaurum/61d748130f185c964960.js&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>Lisp로 주문 외기 - 10 - 추가</title>
 				<link>https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-10-%EC%B6%94%EA%B0%80/</link>
@@ -98,27 +91,6 @@
 				<pubDate>Tue, 03 Feb 2009 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2009/02/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-6-/</guid>
 				<description>&lt;p&gt;라이센스 - &lt;a href=&#34;http://www.gnu.org/licenses/licenses.html#FDL&#34;&gt;The GNU Free Documentation License&lt;/a&gt;&lt;br&gt;&#xA;원저자 - &lt;a href=&#34;mailto:lisperati@gmail.com&#34;&gt;Conrad Barski, M.D.&lt;/a&gt;&lt;br&gt;&#xA;원본 출처 - &lt;a href=&#34;http://lisperati.com/casting.html&#34;&gt;&lt;a href=&#34;http://lisperati.com/casting.html&#34;&gt;http://lisperati.com/casting.html&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h3&gt;게임 세계를 살펴 보기&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;만들어볼 첫 명령은 지금 서 있는 장소에 대해 말해줄 명령입니다. 그러니 함수가 그 장소에 대해 묘사하기 위해 필요한 게 뭘까요?&lt;/p&gt;&#xA;&lt;p&gt;에, 묘사할 장소에 대해 알아야 하고, 지도에서 그게 어디에 있는지를 찾을 수 있어야겠죠. 여기 함수가 있고요, 그건 바로 그렇게 동작합니다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;(defun describe-location (location map)&#xD;&#xA;  (second (assoc location map)))&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;defun이라고 하는 단어는 예상대로, 함수를 선언하고 있습니다. 함수의 이름은 describe-location이고 두 개의 인수를 받습니다. 장소와 지도. 이 변수들 앞뒤로 별이 없으므로, 이것은 지역 변수이고, 따라서 전역변수인 &lt;em&gt;location&lt;/em&gt; 과 &lt;em&gt;map&lt;/em&gt; 변수와는 관련이 없습니다. Lisp에서 함수는 종종 다른 프로그래밍 언어의 함수보다 더 수학의 함수같다는 것을 기억해두세요. 수학에서처럼, 이 함수는 사용자에게 메세지나 팝업창을 출력하지 않습니다. 그게 하는 거라고는 묘사를 담은 값을 함수의 실행 결과로서 돌려준다는 것 뿐입니다. 우리의 위치가 거실(living-room)이라고 생각합시다. (사실 그렇습니다&amp;hellip;).&lt;br&gt;&#xA;&lt;img src=&#34;https://ezaurum.com/wordpress/wp-content/uploads/2009/02/living_room.jpg&#34; alt=&#34;living_room&#34; title=&#34;living_room&#34; width=&#34;500&#34; height=&#34;512&#34; class=&#34;alignnone size-full wp-image-409&#34; /&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>리눅스 삽질기 - 3 -</title>
-				<link>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-3-/</link>
-				<pubDate>Mon, 17 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-3-/</guid>
-				<description>&lt;p&gt;일단 gcc를 써 보자. 라고 생각해서 간단히 짜고 컴파일을 해보는데, 계속 에러.&lt;br&gt;&#xA;구글링을 통해 해법을 찾았다.&lt;br&gt;&#xA;&lt;a href=&#34;http://dantes.kr/blog/320&#34;&gt;&lt;a href=&#34;http://dantes.kr/blog/320&#34;&gt;http://dantes.kr/blog/320&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;이 설명에서는 CD를 요구한다는데. 일단 8.10에서는 필요 없는듯?&lt;/p&gt;&#xA;&lt;p&gt;일단 이러고 나서, gcc 파일이름 이렇게 치면, 컴파일은 되는데, 실행이 안된다.&lt;/p&gt;&#xA;&lt;p&gt;왜?&lt;/p&gt;&#xA;&lt;p&gt;참고글 -&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&#34;&gt;&lt;a href=&#34;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&#34;&gt;http://wiki.kldp.org/KoreanDoc/html/gcc_and_make/gcc_and_make.html#toc2&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;리눅스는  $ ./a.out 라는 식으로 실행해야 함.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>리눅스 삽질기 - 2 -</title>
-				<link>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-2-/</link>
-				<pubDate>Sun, 16 Nov 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%82%BD%EC%A7%88%EA%B8%B0-2-/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gateopener.mireene.com/wordpress/2008/10/17/리눅스-삽질기-1/&#34;&gt;지난 번&lt;/a&gt;에 리눅스를 깔아놓기만 한 PC가 팔려나가 버려서, 다른 PC에 깔게 되었다. 이번에는 버전업 된 우분투 8.10을 설치. 32비트 버전이다.&lt;/p&gt;&#xA;&lt;p&gt;일단 텔넷을 깔아야 하므로 아래의 참고 링크.&lt;br&gt;&#xA;설치법 - &lt;a href=&#34;http://eloid.tistory.com/21&#34;&gt;&lt;a href=&#34;http://eloid.tistory.com/21&#34;&gt;http://eloid.tistory.com/21&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;텔넷 포트 바꾸기 - &lt;a href=&#34;http://rustymind.egloos.com/3310669&#34;&gt;&lt;a href=&#34;http://rustymind.egloos.com/3310669&#34;&gt;http://rustymind.egloos.com/3310669&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;오늘은 여기까지&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>워드프레스 테마 만들기 - 1 -</title>
-				<link>https://ezaurum.com/2008/05/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4-%ED%85%8C%EB%A7%88-%EB%A7%8C%EB%93%A4%EA%B8%B0-1-/</link>
-				<pubDate>Mon, 19 May 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/05/%EC%9B%8C%EB%93%9C%ED%94%84%EB%A0%88%EC%8A%A4-%ED%85%8C%EB%A7%88-%EB%A7%8C%EB%93%A4%EA%B8%B0-1-/</guid>
-				<description>&lt;p&gt;내가 만든게 짱이야~ 라는 식은 아니지만, 아무래도 남이 만든 건 아무리 예뻐도 마음에 안 드는 부분이 있기 마련이다.&lt;br&gt;&#xA;그러니 자, 시작해 보자. 워드프레스 테마 만들기!&lt;/p&gt;&#xA;&lt;p&gt;일단 스텝 1. 블로그의 구조를 결정하자.&lt;/p&gt;&#xA;&lt;p&gt;기본적으로 상단에는 블로그 제목, 가벼운 설명이나, 현재 위치한 페이지 정도가 들어간다.&lt;br&gt;&#xA;하단에는 광고나, 블로그의 기술적 정보 정도가 들어가게 되겠다.&lt;br&gt;&#xA;사이드 바라고 불리는 부분, 왼쪽이나 오른쪽의 실제 내용과 조금 동떨어진 부분에는 카테고리 구조나, 검색창, 태그 클라우드, 뭐 기타 등등이 들어갈 예정이다.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
