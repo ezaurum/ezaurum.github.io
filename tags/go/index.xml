@@ -48,7 +48,7 @@
 				<link>https://ezaurum.com/bug/2017-12-29-bug-diary/</link>
 				<pubDate>Fri, 29 Dec 2017 19:36:26 +0700</pubDate>
 				<guid>https://ezaurum.com/bug/2017-12-29-bug-diary/</guid>
-				<description>&lt;p&gt;문제 상황 - 에러가 없는데 DB에 자료가 기록되지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 -&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;func (dbm *Manager) transaction(action TransactionHandlerFunc, targets ...interface{})&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;를 &lt;code&gt;tranaction(action)&lt;/code&gt; 형태로 호출하고는 왜 안되는지를 못 찾아서 2시간 허비.&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 인수를 먼저 확인하자.&lt;/p&gt;</description>
+				<description>&lt;p&gt;문제 상황 - 에러가 없는데 DB에 자료가 기록되지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 -&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;func (dbm *Manager) transaction(action TransactionHandlerFunc, targets ...interface{})&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;를 &lt;code&gt;transaction(action)&lt;/code&gt; 형태로 호출하고는 왜 안되는지를 못 찾아서 2시간 허비.&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 인수를 먼저 확인하자.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Go Web Server</title>

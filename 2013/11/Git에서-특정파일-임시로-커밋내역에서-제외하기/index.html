@@ -123,13 +123,13 @@ local 에만 적용해야 하는 환경파일 수정할 때도 유용</p>
 <h3 id="리모트-파일이-바뀌어서-pull을-할-때-주의점">리모트 파일이 바뀌어서 pull을 할 때 주의점</h3>
 <p>기본적으로 컨플릭트가 나고, 해결 방법이 다르다</p>
 <ul>
-<li>assumed-unchanged - stash 가능하지만, stash 하면 데이터 날아감</li>
+<li>assume-unchanged - stash 가능하지만, stash 하면 데이터 날아감</li>
 <li>skip-worktree - stash 불가능, 플래그 꺼 줘야 함</li>
 </ul>
 <h3 id="git-reset---hard를-하는-경우-주의점"><code>git reset --hard</code>를 하는 경우 주의점</h3>
 <p>결국 둘 다 파일은 바뀐다.</p>
 <ul>
-<li>assumed-unchanged - 플래그는 꺼지고 파일 바뀜</li>
+<li>assume-unchanged - 플래그는 꺼지고 파일 바뀜</li>
 <li>skip-worktree - 플래그는 그대로고 파일 바뀜</li>
 </ul>
 <p>제외 -</p>

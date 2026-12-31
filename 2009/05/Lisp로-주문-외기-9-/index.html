@@ -173,7 +173,7 @@
                    (t '(the water level is too low to reach.))))</code></pre> 
 <p>용접(weld)명령이 어떻게 용접할 물체를 가지고 있는지 검사했는지에 주목하세요, 하지만 dunk 명령은 이 단계를 건너뜁니다. - 새 game-action 주문(SPEL)이 코드를 더 쉽게 쓰고 이해하도록 만들어줬습니다.</p>
 <img src="/wordpress/wp-content/uploads/2009/05/splash.jpg" alt="splash" title="splash" width="500" height="397" class="alignnone size-full wp-image-622" />
-<p>이제 마법사에게 물을 쏟아붇는 마지막 코드입니다.</p>
+<p>이제 마법사에게 물을 쏟아붓는 마지막 코드입니다.</p>
 <pre><code>(game-action splash bucket wizard living-room
              (cond ((not *bucket-filled*) '(the bucket has nothing in it.))
                    ((have 'frog) '(the wizard awakens and sees that you stole his frog. 
