@@ -27,7 +27,7 @@
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Lisp로 주문 외기 - 9 -">
     <meta property="og:description" content="게임의 특별한 동작 만들기 이제 완성까지 딱 하나만 더 하면 됩니다. 플레이어가 게임을 끝내기 위한 특별한 동작을 좀 더하는 거죠. 첫 번째 명령은 플레이어가 쇠사슬을 다락방에 있던 양동이에 용접하는 게 될 겁니다. (setf *chain-welded* nil) …">
-    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta property="og:image" content="https://ezaurum.com/images/casting-spels/weld.jpg">
     <meta name="twitter:card" content="summary">
     <meta property="article:published_time" content="2009-05-25T00:00:00Z">
     <meta property="article:modified_time" content="2009-05-25T00:00:00Z">
@@ -36,7 +36,7 @@
     <meta property="article:tag" content="결과물">
     <meta property="article:tag" content="공부">
     <meta property="article:tag" content="LISP">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-05-25T00:00:00Z","datePublished":"2009-05-25T00:00:00Z","description":"게임의 특별한 동작 만들기 이제 완성까지 딱 하나만 더 하면 됩니다. 플레이어가 게임을 끝내기 위한 특별한 동작을 좀 더하는 거죠. 첫 번째 명령은 플레이어가 쇠사슬을 다락방에 있던 양동이에 용접하는 게 될 겁니다. (setf *chain-welded* nil) …","headline":"Lisp로 주문 외기 - 9 -","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","공부","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/","url":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-05-25T00:00:00Z","datePublished":"2009-05-25T00:00:00Z","description":"게임의 특별한 동작 만들기 이제 완성까지 딱 하나만 더 하면 됩니다. 플레이어가 게임을 끝내기 위한 특별한 동작을 좀 더하는 거죠. 첫 번째 명령은 플레이어가 쇠사슬을 다락방에 있던 양동이에 용접하는 게 될 겁니다. (setf *chain-welded* nil) …","headline":"Lisp로 주문 외기 - 9 -","image":"https://ezaurum.com/images/casting-spels/weld.jpg","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","공부","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/","url":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-9-/","name":"Lisp로 주문 외기 - 9 -","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -128,7 +128,7 @@
          '(the chain is now securely welded to the bucket.))
         (t '(you cannot weld like that.))))</code></pre>
 <p>그러니 일단 이미 행동을 했는지 안했는지 알려주는 새 전역변수를 만듭시다. 다음에, 용접할 수 있는 상황인지 확인하고 용접할 수 있게 해 주는 용접 함수를 만들어 봅시다.<br>
-<img src="/wordpress/wp-content/uploads/2009/05/weld.jpg" alt="weld" title="weld" width="500" height="504" class="alignnone size-full wp-image-618" /></p>
+<img src="/images/casting-spels/weld.jpg" alt="weld" title="weld" width="500" height="504" class="alignnone size-full wp-image-618" /></p>
 <p>새 명령을 시험해 볼까요.</p>
 <p><code>(weld &lsquo;chain &lsquo;bucket)</code></p>
 <p><strong>==&gt; (YOU CANNOT WELD LIKE THAT.)</strong></p>
@@ -155,7 +155,7 @@
              ,@',rest)
             (t '(i cant ,',command like that.)))))</code></pre>
 <p>이 주문 (SPEL)이 얼마나 흥미로운 복합체인가 보세요. 무지 많은 이상한 따옴표, 역 따옴표, 콤마, 다른 이상한 기호들이 있지요. 이건 보통 주문이 아니라 실제로 다른 주문(SPEL)을 외는 주문이에요! 숙련된 Lisp 프로그래머라도 이런 괴물 같은 걸 만들어내려면 좀 생각을 해야 합니다. (그리고 사실 이런 주문(SPEL)은 고상하지 못한 걸로 생각하고, 좀 더 난해한 단계들을 더 거쳐서 더 잘 돌아가는 걸 만들테지만, 여기서 신경쓸 일은 아니죠&hellip;)</p>
-<img src="/wordpress/wp-content/uploads/2009/05/game_action.jpg" alt="game_action" title="game_action" width="500" height="335" class="alignnone size-full wp-image-621" />
+<img src="/images/casting-spels/game_action.jpg" alt="game_action" title="game_action" width="500" height="335" class="alignnone size-full wp-image-621" />
 <p>이 주문(SPEL)의 요점은 여러분이 이런 주문들을 다룰 수 있다면, 얼마나 교육받았고 똑똑한지 알려줄 수 있다는 겁니다.  거기다, 이걸 단 한번만 쓰고서, 더 큰 어드벤처 게임을 위한 몇 백개의 명령을 한 번에 만들 수 있다면, 모양새 나쁜 건 문제가 아니죠.</p>
 <p>자, 그럼 새 주문(SPEL)으로 전에 만든 볼품없는 weld명령을 대체해 볼까요.</p>
 <pre><code>(game-action weld chain bucket attic
@@ -166,13 +166,13 @@
 <pre><code>(weld chain bucket)</code></pre>
 <p><strong>==&gt; (YOU DO NOT HAVE THE CHAIN.)</strong><br>
 &hellip;아직도 용접하기엔 적합한 상황이 아니군요, 하지만 명령은 제대로 돌아가고 있어요.</p>
-<img src="/wordpress/wp-content/uploads/2009/05/dunk.jpg" alt="dunk" title="dunk" width="500" height="298" class="alignnone size-full wp-image-620" />
+<img src="/images/casting-spels/dunk.jpg" alt="dunk" title="dunk" width="500" height="298" class="alignnone size-full wp-image-620" />
 <p>다음엔 dunk 명령을 새로 짜 봅시다.</p>
 <pre><code>(game-action dunk bucket well garden
              (cond (*chain-welded* (setf *bucket-filled* 't) '(the bucket is now full of water))
                    (t '(the water level is too low to reach.))))</code></pre> 
 <p>용접(weld)명령이 어떻게 용접할 물체를 가지고 있는지 검사했는지에 주목하세요, 하지만 dunk 명령은 이 단계를 건너뜁니다. - 새 game-action 주문(SPEL)이 코드를 더 쉽게 쓰고 이해하도록 만들어줬습니다.</p>
-<img src="/wordpress/wp-content/uploads/2009/05/splash.jpg" alt="splash" title="splash" width="500" height="397" class="alignnone size-full wp-image-622" />
+<img src="/images/casting-spels/splash.jpg" alt="splash" title="splash" width="500" height="397" class="alignnone size-full wp-image-622" />
 <p>이제 마법사에게 물을 쏟아붓는 마지막 코드입니다.</p>
 <pre><code>(game-action splash bucket wizard living-room
              (cond ((not *bucket-filled*) '(the bucket has nothing in it.))
@@ -181,7 +181,7 @@
                                    netherworlds- you lose! the end.))
                    (t '(the wizard awakens from his slumber and greets you warmly. 
                         he hands you the magic low-carb donut- you win! the end.))))</code></pre>
-<img src="/wordpress/wp-content/uploads/2009/05/donut.jpg" alt="donut" title="donut" width="500" height="447" class="alignnone size-full wp-image-619" />
+<img src="/images/casting-spels/donut.jpg" alt="donut" title="donut" width="500" height="447" class="alignnone size-full wp-image-619" />
 <strong>텍스트 어드벤처 게임을 완전히 다 만들었습니다!!</strong>
 <p>게임의 전체 진행을 보려면 <a href="http://lisperati.com/cheat.html">여기</a>를 클릭<br>
 Lisp프롬프트에 한 번 Copy&amp;Paste 로 끝날 수 있는 소스코드를 보려면 <a href="http://lisperati.com/code.html">여기</a>를 클릭</p>

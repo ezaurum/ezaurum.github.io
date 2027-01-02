@@ -27,7 +27,7 @@
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="Lisp로 주문 외기 - 8 -">
     <meta property="og:description" content="라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 주문(SPEL) 외기 이제 Lisp의 믿을 수 없을 만큼 강력한 기능을 …">
-    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta property="og:image" content="https://ezaurum.com/images/casting-spels/spel_compile.jpg">
     <meta name="twitter:card" content="summary">
     <meta property="article:published_time" content="2009-05-12T00:00:00Z">
     <meta property="article:modified_time" content="2009-05-12T00:00:00Z">
@@ -36,7 +36,7 @@
     <meta property="article:tag" content="결과물">
     <meta property="article:tag" content="공부">
     <meta property="article:tag" content="LISP">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-05-12T00:00:00Z","datePublished":"2009-05-12T00:00:00Z","description":"라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 주문(SPEL) 외기 이제 Lisp의 믿을 수 없을 만큼 강력한 기능을 …","headline":"Lisp로 주문 외기 - 8 -","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","공부","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/","url":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2009-05-12T00:00:00Z","datePublished":"2009-05-12T00:00:00Z","description":"라이센스 - The GNU Free Documentation License 원저자 - Conrad Barski, M.D. 원본 출처 - http://lisperati.com/casting.html 주문(SPEL) 외기 이제 Lisp의 믿을 수 없을 만큼 강력한 기능을 …","headline":"Lisp로 주문 외기 - 8 -","image":"https://ezaurum.com/images/casting-spels/spel_compile.jpg","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["casting-spels","번역","결과물","공부","LISP"],"mainEntityOfPage":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/","url":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2009/05/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0-8-/","name":"Lisp로 주문 외기 - 8 -","position":3}]}</script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -121,7 +121,7 @@
 <code>(defmacro defspel (&amp;rest rest) <code>(defmacro ,@rest))&lt;/code&gt; 자, 이제 활성화 되었습니다. 첫 번째 주문(spell)을 외워보죠. &lt;em&gt;walk&lt;/em&gt;입니다. &lt;code&gt;(defspel walk (direction)&lt;br&gt;  </code>(walk-direction &lsquo;,direction))</code></p>
 <p>이 코드가 하는 것은 Lisp컴파일러에 walk라는 단어는 실제로 <em>walk</em>라는 단어가 아니라, <em>walk-direction</em>이고, <em>direction</em>이란 단어는 보이진 않지만 실제로 앞에 작은 따옴표를 가지고 있다는 것을 알려줍니다.<br>
 기본적으로 좀 특별한 코드를 프로그램 안에 살짝 넣을 수 있고, 컴파일러는 그게 컴파일 되기 전에 다른 걸로 바꾸게 됩니다.<br>
-<img src="/wordpress/wp-content/uploads/2009/02/spel_compile.jpg" alt="spel_compile" title="spel_compile" width="500" height="301" class="alignnone size-full wp-image-586" /><br>
+<img src="/images/casting-spels/spel_compile.jpg" alt="spel_compile" title="spel_compile" width="500" height="301" class="alignnone size-full wp-image-586" /><br>
 이 함수가 우리가 길을 묘사하기 위해 사용했던 코드와 얼마나 비슷한지를 주목하세요. Lisp에서, 코드와 데이터가 비슷하게 보일 뿐만 아니라, 코드와 컴파일러에 보내는 특수명령(SPELs)도 비슷하게 보입니다. 아주 일관적이고 깔끔한 모양새지요!<br>
 새 주문을 시험해 봅시다!</p>
 <p><code>(walk east)</code></p>
