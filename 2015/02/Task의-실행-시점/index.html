@@ -159,7 +159,16 @@
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>}
-</span></span></code></pre></div><p>결론은, Task는 await로 되는 시점에 실행되는 것이 아니다. 단지 Task는 실행되고 있는 쓰레드(정확히 대응하는 것은 아니지만&hellip;)에 대한 핸들러를 주는 것이고, await는 그게 종료 되었는지 확인 될 때까지 해당 프로시저를 멈추는 역할을 할 뿐이다.<br>
+</span></span></code></pre></div><p>출력</p>
+<pre tabindex="0"><code>Test1Async runs. 0
+Test2Async runs.1
+Execute runs.2
+Test2 exit.
+Test1 exit.
+Execute exit.
+OK
+True
+</code></pre><p>결론은, Task는 await로 되는 시점에 실행되는 것이 아니다. 단지 Task는 실행되고 있는 쓰레드(정확히 대응하는 것은 아니지만&hellip;)에 대한 핸들러를 주는 것이고, await는 그게 종료 되었는지 확인 될 때까지 해당 프로시저를 멈추는 역할을 할 뿐이다.<br>
 그러니, 저 코드는 실제로는 다음과 같을 것이다.</p>
 <ul>
 	<li>트랜잭션 만든다.</li>
