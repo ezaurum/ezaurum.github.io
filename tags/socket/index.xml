@@ -12,16 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Sun, 24 Nov 2013 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 04 Dec 2008 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/socket/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>C# Socket.AcceptAsync에서 invalidOperationException이 날 때</title>
-				<link>https://ezaurum.com/2013/11/C%23-Socket.AcceptAsync%EC%97%90%EC%84%9C-invalidOperationException%EC%9D%B4-%EB%82%A0-%EB%95%8C/</link>
-				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/C%23-Socket.AcceptAsync%EC%97%90%EC%84%9C-invalidOperationException%EC%9D%B4-%EB%82%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;C#에서 소켓 프로그래밍을 할 때, Socket.AcceptAsync로 연결하는데 다음과 같은 예외가 발생했다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;System.InvalidOperationException이(가) 처리되지 않았습니다.&#xD;&#xA;Message=AcceptSocket: 소켓을 바인딩하거나 연결하면 안 됩니다.&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;원인은 AcceptAsync이후에 같은 SocketAsyncEventArgs객체를 이용해 계속 Accept를 받으려고 했는데, SocketAsyncEventArgs.AcceptSocket 프로퍼티를 null로 초기화하지 않았기 때문이다.&lt;br&gt;&#xA;재사용하려면 AcceptSocket = null;을 넣어줄 것.&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>소켓 프로그래밍을 할 때 read가 생각대로 작동하지 않는 경우</title>
 				<link>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>

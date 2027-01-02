@@ -23,20 +23,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.hanb.co.kr/ebook/look.html?isbn=9788979149685&#34;&gt;이 책&lt;/a&gt;의 감상문 쓰기 이벤트에 응모해서 쓴 감상.&lt;br&gt;&#xA;웹 개발자로서 일을 하면서도 항상 이 서블렛이라는 게 찜찜했다.&lt;br&gt;&#xA;얘도 분명히 JVM에서 돌아가는 프로그램일 뿐인데, 어쩐지 콘솔 프로그램과는 전혀 다른 규칙이 적용되는 것 같고, 시원스레 설명된 책도 찾기 힘들었다.&lt;br&gt;&#xA;그래서 문제가 생기면 장님 문고리 잡듯 어찌어찌 해결해 왔는데, 하고도 찜찜했다.&lt;br&gt;&#xA;마치 콘솔 프로그램과 웹 프로그램 사이에는 깊은 서블릿이라는 강이 펼쳐져 있는데 눈을 감았다 뜨면 건너편으로 건너만 갈 수 있을 뿐, 강은 한 번도 보지 못한 것과 같았다.&lt;br&gt;&#xA;거기에 이 책이 다리가 되어 주었다.&lt;br&gt;&#xA;초반의 꼼꼼한 HTTP 설명부터, 서블릿을 이해하기 위한 모든 기초설명까지 모두 담겨 있었다.&lt;br&gt;&#xA;실습해 볼 수 있는 코드가 있는 것도 좋았고, 연습문제도 적절했다.&lt;br&gt;&#xA;예제소스에 대한 github 링크 같은게 있으면 더 좋았을텐데 없는게 아쉬웠다.&lt;br&gt;&#xA;지금 진행하는 프로젝트에 활용도 할 수 있을것 같고, 읽기만 했는데도 어쩐지 실력이 늘어난 것 같은, 좋은 책 특유의 착각이 들게 해 주는 책이었다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>AWS ec2 open-jdk7으로 업그레이드</title>
-				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
-				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</guid>
-				<description>&lt;p&gt;일단 open jdk 7 을 설치한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo yum install java-1.7.0-openjdk&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;그 다음 java에 걸려 있는 심볼릭 링크를 바꿔줘야 하는데,&lt;br&gt;&#xA;/usr/bin/java -&amp;gt; /etc/alternatives/java -&amp;gt;  -&amp;gt; /usr/lib/jvm/(현재 jre)/bin/java&lt;br&gt;&#xA;이렇게 되어 있으므로,&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo ln -s /usr/lib/jvm/jre-1.7.0-openjdk.x86_64/bin/java /etc/alternatives/java7&#xD;&#xA;sudo mv /etc/alternatives/java7 /etc/alternatives/java&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;을 실행해서 심볼릭 링크를 바꿔준다. 지우고 다시 걸어도 되지만, 일단 지우고 거는 사이에 전 링크가 끊어지므로 가능한 영향을 적게 하기 위해서&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;ln -s /location/to/link2 newlink&lt;br&gt;&#xA;mv newlink linkname&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>java -jar 옵션은 classpath를 무시한다</title>
-				<link>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</link>
-				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</guid>
-				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MANIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
-			</item>
-			<item>
 				<title>자바로 함께 프로젝트를 시작할 때 유의점</title>
 				<link>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
 				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>

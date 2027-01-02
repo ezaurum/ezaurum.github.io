@@ -64,12 +64,5 @@
 				<guid>https://ezaurum.com/2011/06/Head-First-Software-Development/</guid>
 				<description>&lt;p&gt;Head First 시리즈 답게 쉽게 술술 넘어간다.&lt;br&gt;&#xA;그러면서 빠진 것 없이(내가 보기엔) 다 다루고 있다. 테스트 주도 개발 TDD실천법과 도구와 함께 잘 보고 있는 중.&lt;br&gt;&#xA;하지만 열심히 안 하고 있는 것 같다&amp;hellip; XP installed랑도 같이 보고 있음&amp;hellip;&lt;/p&gt;</description>
 			</item>
-			<item>
-				<title>css img 여백</title>
-				<link>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</link>
-				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
-				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>
