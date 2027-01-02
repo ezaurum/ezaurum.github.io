@@ -12,9 +12,16 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Sat, 26 Dec 2026 00:49:12 +0900</lastBuildDate>
+			<lastBuildDate>Sat, 02 Jan 2027 20:53:48 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/series/AI-%EC%8B%9C%EB%8C%80-%EB%8A%99%EC%9D%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8A%94-%EC%9D%80%EC%B4%9D%EC%95%8C%EC%9D%98-%EA%BF%88%EC%9D%84-%EA%BE%B8%EB%8A%94%EA%B0%80/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>버벅거림을 고치는 법</title>
+				<link>https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/</link>
+				<pubDate>Sat, 02 Jan 2027 20:53:48 +0900</pubDate>
+				<guid>https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://ezaurum.com/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/&#34;&gt;앞 글&lt;/a&gt;에서 E2E 테스트가 이제 쉬워졌다고 했다. 그래서 잘 활용을 해보려는데, 그냥 눌러 보는 것만으로는 안 잡아지는 부분이 있다.&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;좀 버벅거리는데요.&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;많이들 들었을 텐데, 이 말을 들으면 난감하다. 어디서요? 그냥 전체적으로요. 언제요? 쓰다 보면요. 내 자리에서 열어 보면 멀쩡하고, 이게 진짜 느린 건지, 인터넷이 이상한 건지, 사실 기다려도 UX상 문제 없는 위치인지, 이러면 손님 다 떠나갈 치명적인 문제인지 알 수가 없다. 고쳤다고 하고 나서도 진짜 고쳐진 건지 장담할 수가 없어서, 말한 사람한테 다시 봐 달라고 하는 수밖에 없다. 그 사람이 됐다고 해도 진짜 된 건지, 내가 고생한 거 같으니 그냥 됐다고 해 준 건지, 오늘따라 인터넷이 빨랐던 건지 모른다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>테스트는 역순으로 가자</title>
 				<link>https://ezaurum.com/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/</link>

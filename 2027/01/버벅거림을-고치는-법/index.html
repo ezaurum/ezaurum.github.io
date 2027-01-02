@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang='ko'>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="naver-site-verification" content="899a2d1b67ecf9530c497acc88185e0eaf9f52d3" />
+    
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2CGK6CJGRS"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2CGK6CJGRS');
+</script>
+
+
+    <title>버벅거림을 고치는 법 - Ezaurum&#39;s Blog</title>
+    
+    <meta name="description" content="앞 글에서 E2E 테스트가 이제 쉬워졌다고 했다. 그래서 잘 활용을 해보려는데, 그냥 눌러 보는 것만으로는 안 잡아지는 부분이 있다. “좀 버벅거리는데요.” 많이들 들었을 텐데, 이 말을 들으면 난감하다. 어디서요? 그냥 전체적으로요. 언제요? 쓰다 보면요. 내 자리에 …">
+    <meta name="author" content="Ezaurum">
+    <link rel="canonical" href="https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/">
+    <meta property="og:url" content="https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ezaurum&#39;s Blog">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="버벅거림을 고치는 법">
+    <meta property="og:description" content="앞 글에서 E2E 테스트가 이제 쉬워졌다고 했다. 그래서 잘 활용을 해보려는데, 그냥 눌러 보는 것만으로는 안 잡아지는 부분이 있다. “좀 버벅거리는데요.” 많이들 들었을 텐데, 이 말을 들으면 난감하다. 어디서요? 그냥 전체적으로요. 언제요? 쓰다 보면요. 내 자리에 …">
+    <meta property="og:image" content="https://ezaurum.com/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <meta property="article:published_time" content="2027-01-02T20:53:48&#43;09:00">
+    <meta property="article:modified_time" content="2027-01-02T20:53:48&#43;09:00">
+    <meta property="article:tag" content="개발">
+    <meta property="article:tag" content="AI">
+    <meta property="article:tag" content="테스트">
+    <meta property="article:tag" content="e2e">
+    <meta property="article:tag" content="Playwright">
+    <meta property="article:tag" content="은총알">
+    <meta property="article:tag" content="방법론">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Ezaurum","sameAs":["https://github.com/ezaurum"],"url":"https://ezaurum.com/about/"},"dateModified":"2027-01-02T20:53:48+09:00","datePublished":"2027-01-02T20:53:48+09:00","description":"앞 글에서 E2E 테스트가 이제 쉬워졌다고 했다. 그래서 잘 활용을 해보려는데, 그냥 눌러 보는 것만으로는 안 잡아지는 부분이 있다. “좀 버벅거리는데요.” 많이들 들었을 텐데, 이 말을 들으면 난감하다. 어디서요? 그냥 전체적으로요. 언제요? 쓰다 보면요. 내 자리에 …","headline":"버벅거림을 고치는 법","image":"https://ezaurum.com/icon-512.png","inLanguage":"ko","isPartOf":{"@type":"Blog","name":"Ezaurum's Blog","url":"https://ezaurum.com/"},"keywords":["개발","AI","테스트","e2e","Playwright","은총알","방법론"],"mainEntityOfPage":"https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/","url":"https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://ezaurum.com/","name":"Ezaurum's Blog","position":1},{"@type":"ListItem","item":"https://ezaurum.com/post/","name":"글","position":2},{"@type":"ListItem","item":"https://ezaurum.com/2027/01/%EB%B2%84%EB%B2%85%EA%B1%B0%EB%A6%BC%EC%9D%84-%EA%B3%A0%EC%B9%98%EB%8A%94-%EB%B2%95/","name":"버벅거림을 고치는 법","position":3}]}</script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    </head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="site-title" href="/">Ezaurum&#39;s Blog</a>
+        
+<nav class="site-nav" aria-label="사이트 메뉴">
+    
+        
+        <a href="/post/" aria-current="page">글</a>
+        
+    
+        
+        <a href="/reading/">독서</a>
+        
+    
+        
+        <a href="/recipe/">레시피</a>
+        
+    
+        
+        <a href="/bug/">버그일기</a>
+        
+    
+        
+    
+    
+        
+        
+        <a href="/series/">시리즈</a>
+        
+    
+        
+        
+        <a href="/categories/">카테고리</a>
+        
+    
+        
+        
+        <a href="/tags/">태그</a>
+        
+    
+    
+        <a href="/about/">About</a>
+    
+        <a href="/tools/">사용하는 툴</a>
+    
+        <a href="/pragmatic-programmer/">실용주의 프로그래머</a>
+    
+</nav>
+
+    </div>
+</header>
+
+
+<main class="wrap">
+
+<article class="post">
+<header class="post-header">
+    <h1 class="page-title">버벅거림을 고치는 법</h1>
+    <div class="post-meta">
+        <time datetime="2027-01-02">2027년 1월 2일</time>
+        <a href="/post/">글</a>
+        
+    </div>
+</header>
+
+<div class="post-body"><p><a href="/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/">앞 글</a>에서 E2E 테스트가 이제 쉬워졌다고 했다. 그래서 잘 활용을 해보려는데, 그냥 눌러 보는 것만으로는 안 잡아지는 부분이 있다.</p>
+<p>&ldquo;좀 버벅거리는데요.&rdquo;</p>
+<p>많이들 들었을 텐데, 이 말을 들으면 난감하다. 어디서요? 그냥 전체적으로요. 언제요? 쓰다 보면요. 내 자리에서 열어 보면 멀쩡하고, 이게 진짜 느린 건지, 인터넷이 이상한 건지, 사실 기다려도 UX상 문제 없는 위치인지, 이러면 손님 다 떠나갈 치명적인 문제인지 알 수가 없다. 고쳤다고 하고 나서도 진짜 고쳐진 건지 장담할 수가 없어서, 말한 사람한테 다시 봐 달라고 하는 수밖에 없다. 그 사람이 됐다고 해도 진짜 된 건지, 내가 고생한 거 같으니 그냥 됐다고 해 준 건지, 오늘따라 인터넷이 빨랐던 건지 모른다.</p>
+<p>사람끼리는 그렇게라도 되는데 AI한테 시키려면 문제가 된다. &ldquo;버벅거리지 않게 해 줘&quot;라고 하면 뭔가 고치고 나서 이제 버벅거리지 않는다고 한다. 뭘 보고? 그러니까 뭐가 버벅거리는 건지부터 정해 줘야 한다.</p>
+<h2 id="버벅거림은-뭔가">버벅거림은 뭔가</h2>
+<p>버벅거린다고 하면 보통 둘 중 하나다.</p>
+<ol>
+<li>사용자의 입력에 반응이 늦다.</li>
+<li>화면 움직임이 뚝뚝 끊긴다.</li>
+</ol>
+<p>직접 겪어 볼 수 있게 예제를 하나씩 만들었다.</p>
+<ol>
+<li>누르면 이름 1500개를 전부 서로 비교하는 <a href="https://ezaurum.com/pure-ui-examples/?demo=7&amp;v=before">버튼</a>. 누르고 바로 옆 입력창에 글자를 쳐 보면 안 쳐진다.</li>
+<li>스크롤할 때마다 3000줄을 전부 다시 그리는 <a href="https://ezaurum.com/pure-ui-examples/?demo=6&amp;v=before">목록</a>. 휠을 굴려 보면 끊긴다.</li>
+</ol>
+<p>눈으로 보는 건 프레임으로 잰다. 화면을 1초에 몇 번 새로 그리느냐인데, 60프레임이면 1초에 60번, 한 번에 16.7ms다. 60Hz 모니터가 1초에 60번까지 보여 준다. 사람 눈은 이 정도면 큰 이상을 못 느낀다고 한다. 개인적으로는 30프레임만 넘어도 잘 구분이 안 되었다.</p>
+<p>이 경우에 사용자 입력은 스크롤이고, 그 반응은 화면이 새로 그려지는 시간이다. 그러니 16.7ms여야 할 간격이 얼마나 벌어지는지를 본다. 평균만 보면 안 된다. 1초 동안 잘 돌다가 한 번 0.2초 멈추면 평균은 멀쩡한데 사람은 끊긴다고 느낀다. 그래서 제일 길었던 간격을 본다. 전체적으로 어떤지는 평균, 중간값, 95퍼센타일을 같이 보면 된다.</p>
+<p>사용자 입력이 없을 때, 완전히 멈추는 경우가 있을 수 있다. 화면을 그리는 메인 스레드(UI 스레드)가 50ms 넘게 잡혀 있으면 <a href="https://developer.mozilla.org/en-US/docs/Web/API/PerformanceLongTaskTiming">long task</a>로 기록하는데, Playwright에서 이걸 받아다가 제일 긴 게 얼마였는지 보면 된다. 그럼 멈추는 경우도 다 잡을 수 있다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#66d9ef">await</span> <span style="color:#a6e22e">page</span>.<span style="color:#a6e22e">addInitScript</span>(() =&gt; {
+</span></span><span style="display:flex;"><span>  window.<span style="color:#a6e22e">__longTasks</span> <span style="color:#f92672">=</span> []
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">PerformanceObserver</span>((<span style="color:#a6e22e">list</span>) =&gt; {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">const</span> <span style="color:#a6e22e">e</span> <span style="color:#66d9ef">of</span> <span style="color:#a6e22e">list</span>.<span style="color:#a6e22e">getEntries</span>()) window.<span style="color:#a6e22e">__longTasks</span>.<span style="color:#a6e22e">push</span>(<span style="color:#a6e22e">e</span>.<span style="color:#a6e22e">duration</span>)
+</span></span><span style="display:flex;"><span>  }).<span style="color:#a6e22e">observe</span>({ <span style="color:#a6e22e">type</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;longtask&#39;</span>, <span style="color:#a6e22e">buffered</span><span style="color:#f92672">:</span> <span style="color:#66d9ef">true</span> })
+</span></span><span style="display:flex;"><span>})
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">// ... 페이지를 열고, 사람이 하듯이 누르고, 끌고, 스크롤한다
+</span></span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">worst</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">page</span>.<span style="color:#a6e22e">evaluate</span>(() =&gt; Math.<span style="color:#a6e22e">max</span>(<span style="color:#ae81ff">0</span>, ...window.<span style="color:#a6e22e">__longTasks</span>))
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">expect</span>(<span style="color:#a6e22e">worst</span>).<span style="color:#a6e22e">toBeLessThan</span>(<span style="color:#a6e22e">LIMIT</span>)
+</span></span></code></pre></div><p>어차피 E2E가 사람 하듯이 다 눌러 보고 있으니, 그 김에 잰다.</p>
+<p>프레임 간격 재는 것까지 넣은 전체 코드는 <a href="https://github.com/ezaurum/pure-ui-examples/tree/main/e2e">여기</a> 있다.</p>
+<p>몇을 넘으면 실패로 볼지도 정해야 한다. 예제에서는 프레임 간격은 50ms, 멈추는 건 200ms로 했다. 200ms는 구글이 반응 속도를 재는 지표인 <a href="https://web.dev/articles/inp">INP</a>에서 이 안에 반응하면 괜찮다고 하는 숫자를 가져왔다. 프레임은 그냥 대충 정했다. 게임이라면 16ms 안쪽으로 잡지 않으면 불평이 나올 수 있을 텐데, 일단 정해 놓고, 통과했는데도 버벅거린다는 말이 나오면 줄이면 된다.</p>
+<p>그리고 재는 기계가 매번 같아야 한다. 노트북에서 재고 서버에서 재고 하면 숫자가 다 달라서 코드가 느려진 건지 기계가 느린 건지 알 수가 없다. 매일매일 재서 표로 쌓아 두면 어제까지 괜찮다가 오늘 갑자기 튀었는지 본래 기계가 느린건지 알 수 있다.</p>
+<h2 id="잡아-보니">잡아 보니</h2>
+<p>각각 세 번씩 돌렸다.</p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>고치기 전</th>
+					<th>고친 뒤</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>스크롤, 프레임 간격 평균</td>
+					<td>37~39ms</td>
+					<td>16.7ms</td>
+			</tr>
+			<tr>
+					<td>스크롤, 중간값</td>
+					<td>16.7~16.8ms</td>
+					<td>16.7ms</td>
+			</tr>
+			<tr>
+					<td>스크롤, 95퍼센타일</td>
+					<td>66.7ms</td>
+					<td>16.7ms</td>
+			</tr>
+			<tr>
+					<td>스크롤, 제일 긴 간격</td>
+					<td>83~100ms</td>
+					<td>16.8ms</td>
+			</tr>
+			<tr>
+					<td>이름 찾기, 제일 오래 멈춘 시간</td>
+					<td>661~664ms</td>
+					<td>50ms 넘는 것 없음</td>
+			</tr>
+			<tr>
+					<td>이름 찾기, 다 찾을 때까지</td>
+					<td>0.7초</td>
+					<td>1.3~1.4초</td>
+			</tr>
+	</tbody>
+</table>
+<p>고치기 전에도 중간값은 멀쩡하다. 중간값만 봤으면 안 끊긴다고 했을 거다.</p>
+<p><a href="https://ezaurum.com/pure-ui-examples/?demo=6&amp;v=after">목록</a>은 보이는 줄만 그리게 고쳤다. 고치기 전에는 지금 몇 번째 줄인지 표시하려고 스크롤할 때마다 3000줄을 지우고 새로 만들었다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#75715e">// 고치기 전
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">view</span>.<span style="color:#a6e22e">rows</span>.<span style="color:#a6e22e">replaceChildren</span>(...Array.<span style="color:#66d9ef">from</span>({ <span style="color:#a6e22e">length</span>: <span style="color:#66d9ef">TOTAL</span> }, (<span style="color:#a6e22e">_</span>, <span style="color:#a6e22e">i</span>) <span style="color:#f92672">=&gt;</span> <span style="color:#a6e22e">row</span>(<span style="color:#a6e22e">i</span>, <span style="color:#a6e22e">i</span> <span style="color:#f92672">===</span> <span style="color:#a6e22e">current</span>)))
+</span></span></code></pre></div><p>화면에 보이는 건 열 줄 남짓이니까, 스크롤 위치에서 몇 번째부터 몇 번째까지 그릴지 계산해서 그만큼만 만들면 된다. 위아래로 네 줄씩 더 그려도 스무 줄 정도다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#75715e">// 고친 뒤
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">export</span> <span style="color:#66d9ef">function</span> <span style="color:#a6e22e">visibleRange</span>(<span style="color:#a6e22e">s</span>: <span style="color:#66d9ef">ListState</span>, <span style="color:#a6e22e">extra</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>)<span style="color:#f92672">:</span> <span style="color:#a6e22e">Range</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">top</span> <span style="color:#f92672">=</span> Math.<span style="color:#a6e22e">floor</span>(<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">scrollTop</span> <span style="color:#f92672">/</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">rowHeight</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">count</span> <span style="color:#f92672">=</span> Math.<span style="color:#a6e22e">ceil</span>(<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">viewHeight</span> <span style="color:#f92672">/</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">rowHeight</span>) <span style="color:#f92672">+</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">first</span> <span style="color:#f92672">=</span> Math.<span style="color:#a6e22e">min</span>(Math.<span style="color:#a6e22e">max</span>(<span style="color:#ae81ff">0</span>, <span style="color:#a6e22e">top</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">extra</span>), <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">total</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">last</span> <span style="color:#f92672">=</span> Math.<span style="color:#a6e22e">max</span>(<span style="color:#a6e22e">first</span>, Math.<span style="color:#a6e22e">min</span>(<span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">total</span>, <span style="color:#a6e22e">top</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">count</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">extra</span>))
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">first</span>, <span style="color:#a6e22e">last</span> }
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p>안 그린 줄은 높이만 채워 둬서 스크롤바는 그대로다. 숫자를 넣으면 숫자가 나오는 함수라, 맨 아래까지 내렸을 때나 목록이 비었을 때 범위가 맞는지는 유닛 테스트로 확인했다.</p>
+<p>회사에서 버벅거리던 것도 이거였다. React가 스크롤 이벤트를 받을 때마다 스토어에 있는 데이터가 바뀐다. 옵저버 패턴인데 정해진 인터페이스로 받는 게 아니라 처리하는 데마다 각자 그 값에 따로 구독을 걸어 놨다. 그러니 스크롤하는 동안 그 처리가 전부 UI 스레드에 몰리고, 화면도 계속 다시 그리고 있었다. 그래서 스토어 구독을 필요한 데서만 하게 줄였다.</p>
+<p><a href="https://ezaurum.com/pure-ui-examples/?demo=7&amp;v=after">이름 찾기</a>는 원래 버튼을 누른 자리에서 끝까지 계산했다. &ldquo;찾는 중…&ldquo;이라고 써 놓기는 했는데 화면에는 안 나온다. 계산이 끝날 때까지 그릴 틈이 없어서 그렇다. 그래서 어디까지 비교했는지를 상태에 적어 두고, 8ms쯤 하고 화면에 넘겨주기를 되풀이하게 고쳤다.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">work() {</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">until</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">performance</span>.<span style="color:#a6e22e">now</span>() <span style="color:#f92672">+</span> <span style="color:#ae81ff">8</span> <span style="color:#75715e">// 한 프레임(16.7ms)의 절반쯤
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">while</span> (<span style="color:#a6e22e">state</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;running&#39;</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">performance</span>.<span style="color:#a6e22e">now</span>() <span style="color:#f92672">&lt;</span> <span style="color:#a6e22e">until</span>) <span style="color:#a6e22e">state</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">step</span>(<span style="color:#a6e22e">names</span>, <span style="color:#a6e22e">state</span>)
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">render</span>()
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">state</span>.<span style="color:#a6e22e">status</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;running&#39;</span>) <span style="color:#a6e22e">setTimeout</span>(<span style="color:#a6e22e">work</span>)
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p><code>step</code>은 이름 하나를 나머지하고 비교하고 다음 상태를 돌려준다. 비교하는 양은 똑같고 중간중간 쉬기까지 하니까 다 찾는 데는 오히려 더 걸린다. 그래도 그동안 글자도 쳐지고 몇 퍼센트 했는지도 보인다. 중간에 끊었다 이어도 결과가 같은지는 이것도 유닛 테스트로 봤다.</p>
+<p>고치기 전 화면을 넣으면 실패하는지도 같이 테스트한다. 버벅거리는 걸 넣었는데 통과하면 그 테스트는 아무것도 못 잡는 거니까.</p>
+<p>이렇게 해 두면 &ldquo;좀 버벅거리는데요&quot;라는 말을 들었을 때 AI한테 그대로 넘길 수 있다. 어느 화면에서 뭘 했는지만 물어봐서 그걸 테스트로 만들고, 숫자가 나오면 그 밑으로 내려올 때까지 고치라고 하면 된다. 이런 부분은 나보다 낫다 확실히.</p>
+</div>
+
+<footer class="post-footer">
+    
+    <div class="post-terms"><span>카테고리</span>
+        <ul class="chips"><li><a href="/categories/%EC%A0%95%EB%A6%AC/">정리</a></li></ul>
+    </div>
+    
+    
+    <div class="post-terms"><span>태그</span>
+        <ul class="chips"><li><a href="/tags/%EA%B0%9C%EB%B0%9C/">개발</a></li><li><a href="/tags/AI/">AI</a></li><li><a href="/tags/%ED%85%8C%EC%8A%A4%ED%8A%B8/">테스트</a></li><li><a href="/tags/e2e/">e2e</a></li><li><a href="/tags/Playwright/">Playwright</a></li><li><a href="/tags/%EC%9D%80%EC%B4%9D%EC%95%8C/">은총알</a></li><li><a href="/tags/%EB%B0%A9%EB%B2%95%EB%A1%A0/">방법론</a></li></ul>
+    </div>
+    
+
+    
+    
+    <section class="series-box">
+        <h2>시리즈 · <a href="/series/AI-%EC%8B%9C%EB%8C%80-%EB%8A%99%EC%9D%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8A%94-%EC%9D%80%EC%B4%9D%EC%95%8C%EC%9D%98-%EA%BF%88%EC%9D%84-%EA%BE%B8%EB%8A%94%EA%B0%80/">AI 시대, 늙은 개발자는 은총알의 꿈을 꾸는가</a></h2>
+        <ol>
+        
+            <li><a href="/2026/12/%EC%99%84%EC%A0%84%ED%9E%88-%EB%8C%80%EC%B2%B4%EB%90%98%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%95%A0-%EC%9D%BC/">완전히 대체되기 전에 할 일</a></li>
+        
+            <li><a href="/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/">테스트는 역순으로 가자</a></li>
+        
+            <li aria-current="page"><span>버벅거림을 고치는 법</span></li>
+            
+        
+        </ol>
+    </section>
+    
+
+    
+    
+    
+    
+    <nav class="post-nav" aria-label="이전/다음 글">
+        <a class="prev" href="/2026/12/%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%8A%94-%EC%97%AD%EC%88%9C%EC%9C%BC%EB%A1%9C-%EA%B0%80%EC%9E%90/"><small>← 이전 글</small>테스트는 역순으로 가자</a>
+        
+    </nav>
+    
+    
+</footer>
+</article>
+
+
+<div class="adsense">
+<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3471055249244195"
+     data-ad-slot="7282877318"
+     data-ad-format="auto"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+
+
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">© Ezaurum 2001-2027</div>
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>
