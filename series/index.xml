@@ -36,5 +36,12 @@
 				<guid>https://ezaurum.com/series/%EA%B8%B0%EC%88%A0-%EC%84%9C%EC%A0%81/</guid>
 				<description></description>
 			</item>
+			<item>
+				<title>Lisp로 주문 외기</title>
+				<link>https://ezaurum.com/series/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0/</link>
+				<pubDate>Tue, 26 May 2009 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/series/Lisp%EB%A1%9C-%EC%A3%BC%EB%AC%B8-%EC%99%B8%EA%B8%B0/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>
