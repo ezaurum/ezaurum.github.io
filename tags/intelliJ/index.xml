@@ -22,12 +22,5 @@
 				<guid>https://ezaurum.com/2019/02/Vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-import%EC%97%90%EC%84%9C-@%EA%B0%80-%EC%9D%B8%EC%8B%9D%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</guid>
 				<description>&lt;p&gt;Settings-&amp;gt;Javascript-&amp;gt;Webpack 에서  &lt;code&gt;node_modules/@vue/cli-service/webpack.config.js&lt;/code&gt; 를 설정해 주면 된다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://intellij-support.jetbrains.com/hc/en-us/community/posts/360000578284--alias-in-vue-cli-3-projects&#34;&gt;참고&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
-			<item>
-				<title>lombok intelliJ 컴파일 에러시</title>
-				<link>https://ezaurum.com/2013/07/lombok-intelliJ-%EC%BB%B4%ED%8C%8C%EC%9D%BC-%EC%97%90%EB%9F%AC%EC%8B%9C/</link>
-				<pubDate>Fri, 19 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/lombok-intelliJ-%EC%BB%B4%ED%8C%8C%EC%9D%BC-%EC%97%90%EB%9F%AC%EC%8B%9C/</guid>
-				<description>&lt;p&gt;ᅟSettings-&amp;gt;Compiler-&amp;gt;Annotation Processors 에서 Enable annotation processing 에 체크&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>

@@ -12,113 +12,106 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Thu, 26 Mar 2020 02:00:18 +0900</lastBuildDate>
+			<lastBuildDate>Wed, 17 Jan 2024 00:00:00 +0900</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/categories/%ED%95%9C%EC%A4%84%EC%A0%95%EB%A6%AC/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Vue에서 form 조건부 validation</title>
-				<link>https://ezaurum.com/2020/03/Vue%EC%97%90%EC%84%9C-form-%EC%A1%B0%EA%B1%B4%EB%B6%80-validation/</link>
-				<pubDate>Thu, 26 Mar 2020 02:00:18 +0900</pubDate>
-				<guid>https://ezaurum.com/2020/03/Vue%EC%97%90%EC%84%9C-form-%EC%A1%B0%EA%B1%B4%EB%B6%80-validation/</guid>
-				<description>&lt;p&gt;Vue에서 특정 경우에만 나타나는 항목에 대해 validation을 하려면, &lt;code&gt;v-show&lt;/code&gt;말코 &lt;code&gt;v-if&lt;/code&gt;를 써서 꺼버리면 validation 이 아예 돌지 않는다.&lt;/p&gt;</description>
+				<title>Arch linux i3 환경에서 워크 스페이스 설정</title>
+				<link>https://ezaurum.com/2024/01/Arch-linux-i3-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%8C%ED%81%AC-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%84%A4%EC%A0%95/</link>
+				<pubDate>Wed, 17 Jan 2024 00:00:00 +0900</pubDate>
+				<guid>https://ezaurum.com/2024/01/Arch-linux-i3-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%8C%ED%81%AC-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%84%A4%EC%A0%95/</guid>
+				<description>&lt;p&gt;모니터가 여럿인 경우, 원하는 프로그램을 원하는 위치에 띄워두고 싶을 때가 있다. 이런 경우를 위해 i3 config 파일에 다음과 같은 설정을 추가한다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# ~/.config/i3/config&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;bindsym $mod+Shift+1 ~/prepare-workspace.sh &#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;이렇게 하면 &lt;code&gt;$mod+Shift+1&lt;/code&gt;을 누르면 &lt;code&gt;~/prepare-workspace.sh&lt;/code&gt;가 실행된다. 이 스크립트는 다음과 같이 작성한다.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# ~/prepare-workspace.sh&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 워크스페이스 1번에 firefox를 띄우고, 2번에 IntelliJ, 3번에 터미널을 띄운다.&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;i3-msg &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;workspace 1; exec firefox -new-window https://www.google.com&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 실행이 빨리 되지 않으면 다음과 같이 sleep을 준다. 그러지 않으면 workspace가 다시 바뀌어 버린다.&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sleep &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;i3-msg &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;workspace 2; exec idea&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sleep &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;i3-msg &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;workspace 3; exec i3-sensible-terminal -e tmux attach -t dev&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
 			</item>
 			<item>
-				<title>쿼리 결과를 CSV 파일로 생성</title>
-				<link>https://ezaurum.com/2019/05/%EC%BF%BC%EB%A6%AC-%EA%B2%B0%EA%B3%BC%EB%A5%BC-CSV-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%83%9D%EC%84%B1/</link>
-				<pubDate>Sun, 12 May 2019 01:54:01 +0900</pubDate>
-				<guid>https://ezaurum.com/2019/05/%EC%BF%BC%EB%A6%AC-%EA%B2%B0%EA%B3%BC%EB%A5%BC-CSV-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%83%9D%EC%84%B1/</guid>
-				<description>&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;select b.*, a.* from log_table a,&#xA;somehow_table b where a.id = b.id&#xA;and check_result=&amp;#39;Success&amp;#39; and a.column=123&#xA;INTO OUTFILE &amp;#39;orders.csv&amp;#39; FIELDS TERMINATED BY &amp;#39;,&amp;#39; ENCLOSED BY &amp;#39;&amp;#34;&amp;#39; LINES TERMINATED BY &amp;#39;\n&amp;#39;;&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-			</item>
-			<item>
-				<title>몽고 DB ISODate객체로 검색</title>
-				<link>https://ezaurum.com/2015/02/%EB%AA%BD%EA%B3%A0-DB-ISODate%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EA%B2%80%EC%83%89/</link>
-				<pubDate>Mon, 09 Feb 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/02/%EB%AA%BD%EA%B3%A0-DB-ISODate%EA%B0%9D%EC%B2%B4%EB%A1%9C-%EA%B2%80%EC%83%89/</guid>
-				<description>&lt;p&gt;&lt;code&gt;db.logs.find({&amp;ldquo;timestamp&amp;rdquo;: { &amp;ldquo;$gte&amp;rdquo;: new Date(&amp;ldquo;2015-02-05&amp;rdquo;)}, &amp;ldquo;level&amp;rdquo;:&amp;ldquo;ERROR&amp;rdquo;}) &lt;/code&gt;&lt;br&gt;&#xA;$gte, $gt, $lt, $lte를 쓸 수 있고, new Date(&amp;ldquo;2015-02-01T00:00:00.000Z&amp;rdquo;) 형태로 검색한다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>AWS RDS time_zone 셋팅</title>
-				<link>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</link>
-				<pubDate>Wed, 24 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/AWS-RDS-time_zone-%EC%85%8B%ED%8C%85/</guid>
-				<description>&lt;p&gt;AWS RDS는 default_time_zone을 바꿀 수 없다. 그래서 각 연결마다 time_zone을 새로 셋팅해 주는 편법을 쓰는데, 모든 연결에 &lt;code&gt;SET time_zone = &amp;lsquo;Asia/Seoul&amp;rsquo;;&lt;/code&gt;을 설정하는 방법으로 같은 효과를 볼 수 있다.&lt;br&gt;&#xA;그러기 위해서는 init_connect에다가 값을 넣어주면 된다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://blog.suz-lab.com/2011/03/rdsutc.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>MSSQL에서 유니코드 텍스트는 nvarchar로</title>
-				<link>https://ezaurum.com/2014/12/MSSQL%EC%97%90%EC%84%9C-%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%8A%94-nvarchar%EB%A1%9C/</link>
-				<pubDate>Mon, 01 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/MSSQL%EC%97%90%EC%84%9C-%EC%9C%A0%EB%8B%88%EC%BD%94%EB%93%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%8A%94-nvarchar%EB%A1%9C/</guid>
-				<description>&lt;p&gt;mssql에서 유니코드로 된 텍스트를 저장해야 하면 varchar대신 nvarchar를 쓰자.&lt;/p&gt;&#xA;&lt;p&gt;그래야 DB 관리툴이라든가 쿼리 등에서 문제가 없다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>git 현재 날짜로 번들 만들어서 지정 디렉토리로 이동하는 스크립트</title>
-				<link>https://ezaurum.com/2013/11/git-%ED%98%84%EC%9E%AC-%EB%82%A0%EC%A7%9C%EB%A1%9C-%EB%B2%88%EB%93%A4-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%84%9C-%EC%A7%80%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EC%9D%B4%EB%8F%99%ED%95%98%EB%8A%94-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8/</link>
+				<title>C# Socket.AcceptAsync에서 invalidOperationException이 날 때</title>
+				<link>https://ezaurum.com/2013/11/C%23-Socket.AcceptAsync%EC%97%90%EC%84%9C-invalidOperationException%EC%9D%B4-%EB%82%A0-%EB%95%8C/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/git-%ED%98%84%EC%9E%AC-%EB%82%A0%EC%A7%9C%EB%A1%9C-%EB%B2%88%EB%93%A4-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%84%9C-%EC%A7%80%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EC%9D%B4%EB%8F%99%ED%95%98%EB%8A%94-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8/</guid>
-				<description>&lt;p&gt;date +%Y%m%d | xargs -i{} git bundle create {}.bundle &amp;ndash;all ; mv *.bundle [대상 디렉토리]&lt;/p&gt;</description>
+				<guid>https://ezaurum.com/2013/11/C%23-Socket.AcceptAsync%EC%97%90%EC%84%9C-invalidOperationException%EC%9D%B4-%EB%82%A0-%EB%95%8C/</guid>
+				<description>&lt;p&gt;C#에서 소켓 프로그래밍을 할 때, Socket.AcceptAsync로 연결하는데 다음과 같은 예외가 발생했다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;System.InvalidOperationException이(가) 처리되지 않았습니다.&#xD;&#xA;Message=AcceptSocket: 소켓을 바인딩하거나 연결하면 안 됩니다.&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;원인은 AcceptAsync이후에 같은 SocketAsyncEventArgs객체를 이용해 계속 Accept를 받으려고 했는데, SocketAsyncEventArgs.AcceptSocket 프로퍼티를 null로 초기화하지 않았기 때문이다.&lt;br&gt;&#xA;재사용하려면 AcceptSocket = null;을 넣어줄 것.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Git에서 특정파일 임시로 커밋내역에서 제외하기</title>
-				<link>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</link>
+				<title>소스트리 사용시 저장소 접근 키를 자동으로 로드하게 하기</title>
+				<link>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</link>
 				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/Git%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95%ED%8C%8C%EC%9D%BC-%EC%9E%84%EC%8B%9C%EB%A1%9C-%EC%BB%A4%EB%B0%8B%EB%82%B4%EC%97%AD%EC%97%90%EC%84%9C-%EC%A0%9C%EC%99%B8%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;h2 id=&#34;출처&#34;&gt;출처&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34; title=&#34;Git에서 특정파일 임시로 커밋내역에서 제외하기&#34;&gt;&lt;a href=&#34;http://blog.outsider.ne.kr/817&#34;&gt;http://blog.outsider.ne.kr/817&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://stackoverflow.com/questions/13630849/git-difference-between-assume-unchanged-and-skip-worktree&#34;&gt;스택오버플로우&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://fallengamer.livejournal.com/93321.html&#34;&gt;FallenGameR&amp;rsquo;s blog&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Unity3D로 공동작업을 하다 보면 meta파일이 많이 생기고, 뭐 잠깐 이쪽에서 고쳐보고 싶은데 하던 작업 중에 일부는 또 올려야 할 때가 있고해서 골치 아플 때 유용함.&lt;br&gt;&#xA;local 에만 적용해야 하는 환경파일 수정할 때도 유용&lt;/p&gt;&#xA;&lt;h3 id=&#34;리모트-파일이-바뀌어서-pull을-할-때-주의점&#34;&gt;리모트 파일이 바뀌어서 pull을 할 때 주의점&lt;/h3&gt;&#xA;&lt;p&gt;기본적으로 컨플릭트가 나고, 해결 방법이 다르다&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;assume-unchanged - stash 가능하지만, stash 하면 데이터 날아감&lt;/li&gt;&#xA;&lt;li&gt;skip-worktree - stash 불가능, 플래그 꺼 줘야 함&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;git-reset---hard를-하는-경우-주의점&#34;&gt;&lt;code&gt;git reset --hard&lt;/code&gt;를 하는 경우 주의점&lt;/h3&gt;&#xA;&lt;p&gt;결국 둘 다 파일은 바뀐다.&lt;/p&gt;</description>
+				<guid>https://ezaurum.com/2013/11/%EC%86%8C%EC%8A%A4%ED%8A%B8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%A0%91%EA%B7%BC-%ED%82%A4%EB%A5%BC-%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B2%8C-%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;&lt;a href=&#34;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&#34;&gt;http://blog.shvetsov.com/2010/03/making-pageant-automatically-load-keys.html&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;소스트리도 pageant를 이용하므로 이거와 같은 방식으로 하면 된다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>java에서 arraylist 삭제하는 방법</title>
-				<link>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</link>
-				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/java%EC%97%90%EC%84%9C-arraylist-%EC%82%AD%EC%A0%9C%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95/</guid>
-				<description>&lt;p&gt;iterator를 사용한다.&lt;/p&gt;&#xA;&lt;p&gt;참고 - removeAlll은 hashset과 arrayList가 구현이 다르게 되어 있다.&lt;/p&gt;</description>
+				<title>AWS ec2 open-jdk7으로 업그레이드</title>
+				<link>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</link>
+				<pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/AWS-ec2-open-jdk7%EC%9C%BC%EB%A1%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C/</guid>
+				<description>&lt;p&gt;일단 open jdk 7 을 설치한다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo yum install java-1.7.0-openjdk&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;그 다음 java에 걸려 있는 심볼릭 링크를 바꿔줘야 하는데,&lt;br&gt;&#xA;/usr/bin/java -&amp;gt; /etc/alternatives/java -&amp;gt;  -&amp;gt; /usr/lib/jvm/(현재 jre)/bin/java&lt;br&gt;&#xA;이렇게 되어 있으므로,&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;sudo ln -s /usr/lib/jvm/jre-1.7.0-openjdk.x86_64/bin/java /etc/alternatives/java7&#xD;&#xA;sudo mv /etc/alternatives/java7 /etc/alternatives/java&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;을 실행해서 심볼릭 링크를 바꿔준다. 지우고 다시 걸어도 되지만, 일단 지우고 거는 사이에 전 링크가 끊어지므로 가능한 영향을 적게 하기 위해서&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;ln -s /location/to/link2 newlink&lt;br&gt;&#xA;mv newlink linkname&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>커밋된 xml 파일을 특정 디렉토리로 복사하기</title>
-				<link>https://ezaurum.com/2013/08/%EC%BB%A4%EB%B0%8B%EB%90%9C-xml-%ED%8C%8C%EC%9D%BC%EC%9D%84-%ED%8A%B9%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Sat, 24 Aug 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/08/%EC%BB%A4%EB%B0%8B%EB%90%9C-xml-%ED%8C%8C%EC%9D%BC%EC%9D%84-%ED%8A%B9%EC%A0%95-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EB%A1%9C-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;code&gt;git log -1 HEAD &amp;ndash;name-only &amp;ndash;oneline | grep .xml$ | xargs -i cp {} ~/changes/xml&lt;/code&gt;&lt;/p&gt;</description>
+				<title>bash 셀에서 변수 사용</title>
+				<link>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</link>
+				<pubDate>Thu, 02 May 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/05/bash-%EC%85%80%EC%97%90%EC%84%9C-%EB%B3%80%EC%88%98-%EC%82%AC%EC%9A%A9/</guid>
+				<description>&lt;pre&gt;&lt;code&gt;#!/bin/sh -e&#xD;&#xA;TODAY=`date -u +%Y%m%d`&#xD;&#xA;REDIS_HOME=&#34;/usr/redis-2.6.13/src&#34;&#xD;&#xA;fileName=&#34;redis-&#34;$TODAY&#34;.log&#34;&#xD;&#xA;$REDIS_HOME/redis-server &amp;gt;&amp;gt; $REDIS_HOME/$fileName &amp;amp;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;보시다시피 그냥 변수이름=값 해주면 쓸 수 있고, $를 붙이면 값을 받아오고, 문자열과는 붙여놓으면 자동으로 달라붙는다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Spring mvc에서 로직에 이상이 없는데 406에러가 날 때</title>
-				<link>https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</link>
-				<pubDate>Mon, 22 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;JSON변환 중, 필드의 jsonProperty가 서로 겹치면 406이 뜬다.&lt;/p&gt;</description>
+				<title>AWS RDS 인코딩 UTF-8으로 설정</title>
+				<link>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</link>
+				<pubDate>Tue, 30 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/AWS-RDS-%EC%9D%B8%EC%BD%94%EB%94%A9-UTF-8%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95/</guid>
+				<description>&lt;p&gt;파라마터를 바꾼 다음, DB인스턴스를 리셋해야 한다. 있던 걸 자동으로 바꿔주는 건 아니다.&lt;br&gt;&#xA;이미 있는 데이터는 뺀 다음 다시 넣든지 해야 할 듯. 지금은 데이터가 없는 상태라 새로 만들기만 함.&lt;br&gt;&#xA;&lt;a href=&#34;http://serverfault.com/questions/364773/mysql-5-5-character-encoding-in-amazon-rds&#34;&gt;참고링크&lt;/a&gt;&lt;br&gt;&#xA;일단 파라마터 그룹을 하나 만든다. 변경해야 할 것은 다음과 같다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;character_set_client = utf8&#xD;&#xA;character_set_connection = utf8&#xD;&#xA;character_set_database = utf8&#xD;&#xA;character_set_results = utf8&#xD;&#xA;character_set_server = utf8&#xD;&#xA;collation_connection = utf8_general_ci&#xD;&#xA;collation_server = utf8_general_ci&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;파라마터 그룹을 이걸로 바꾸고, 리셋을 해 준다. 그러면 그 다음부터 들어가는 값은 UTF-8으로 들어가게 된다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>lombok intelliJ 컴파일 에러시</title>
-				<link>https://ezaurum.com/2013/07/lombok-intelliJ-%EC%BB%B4%ED%8C%8C%EC%9D%BC-%EC%97%90%EB%9F%AC%EC%8B%9C/</link>
-				<pubDate>Fri, 19 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/lombok-intelliJ-%EC%BB%B4%ED%8C%8C%EC%9D%BC-%EC%97%90%EB%9F%AC%EC%8B%9C/</guid>
-				<description>&lt;p&gt;ᅟSettings-&amp;gt;Compiler-&amp;gt;Annotation Processors 에서 Enable annotation processing 에 체크&lt;/p&gt;</description>
+				<title>java -jar 옵션은 classpath를 무시한다</title>
+				<link>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</link>
+				<pubDate>Mon, 29 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/java-jar-%EC%98%B5%EC%85%98%EC%9D%80-classpath%EB%A5%BC-%EB%AC%B4%EC%8B%9C%ED%95%9C%EB%8B%A4/</guid>
+				<description>&lt;p&gt;java 를 jar 형태로 실행할 때는 내부 MANIFEST.MF파일에 classpath를 적용해야 한다. 커맨드 라인으로 실행하는 것은 무시.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote cite=&#34;http://docs.oracle.com/javase/1.4.2/docs/tooldocs/linux/java.html&#34;&gt;-jar &#xD;&#xA;Execute a program encapsulated in a JAR file. The first argument is the name of a JAR file instead of a startup class name. In order for this option to work, the manifest of the JAR file must contain a line of the form Main-Class: classname. Here, classname identifies the class having the public static void main(String[] args) method that serves as your application&#39;s starting point. See the Jar tool reference page and the Jar trail of the Java Tutorial for information about working with Jar files and Jar-file manifests. &#xD;&#xA;&lt;p&gt;When you use this option, the JAR file is the source of all user classes, and other user class path settings are ignored.&lt;/p&gt;&#xA;&lt;p&gt;On Solaris 8, JAR files that can be run with the &amp;ldquo;java -jar&amp;rdquo; option can have their execute permissions set so they can be run without using &amp;ldquo;java -jar&amp;rdquo;.&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>controller에서 특정 메소드가 List을 반환할 때</title>
-				<link>https://ezaurum.com/2013/06/controller%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%EB%A9%94%EC%86%8C%EB%93%9C%EA%B0%80-List%EC%9D%84-%EB%B0%98%ED%99%98%ED%95%A0-%EB%95%8C/</link>
-				<pubDate>Tue, 25 Jun 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/06/controller%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%EB%A9%94%EC%86%8C%EB%93%9C%EA%B0%80-List%EC%9D%84-%EB%B0%98%ED%99%98%ED%95%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;@ResponseBody를 안 붙여 주면 [&amp;ldquo;bla&amp;rdquo;,&amp;ldquo;bla&amp;rdquo;]꼴이 아니라 {&amp;ldquo;stringList&amp;rdquo;:[&amp;ldquo;bloa&amp;rdquo;,&amp;ldquo;bloa&amp;rdquo;] 꼴로 반환된다.&lt;/p&gt;</description>
+				<title>Sourcetree 에서 access right 에러</title>
+				<link>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</link>
+				<pubDate>Tue, 23 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2013/04/Sourcetree-%EC%97%90%EC%84%9C-access-right-%EC%97%90%EB%9F%AC/</guid>
+				<description>&lt;p&gt;windows용 sourcetree는 개인키를 ppk파일로 지정해 줘야 한다.&lt;br&gt;&#xA;그러니 git이 잘 돌아가고 있더라도 그대로는 저장소에 접근도 안 된다.&lt;/p&gt;&#xA;&lt;p&gt;그러니 tool 메뉴에서 Create or import SSH keys를 선택하면 putty 키 생성기가 뜨는데, 거기서 Conversions 메뉴의 Import key를 선택한다.&lt;br&gt;&#xA;git이 사용하는 개인키를 선택해서 불러오고, save private key를 이용해서 ppk파일을 저장해준다.&lt;/p&gt;&#xA;&lt;p&gt;다시 tool 메뉴에서 Launch SSH Agent를 클릭하면 ppk 파일을 지정하게 되고 그러면 문제는 모두 해결.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/15547331/sourcetree-for-windows-not-working&#34;&gt;참고 링크&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>jenkins-git 연동시 주의점</title>
-				<link>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</link>
-				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/jenkins-git-%EC%97%B0%EB%8F%99%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90/</guid>
-				<description>&lt;p&gt;git 서버에 public 키를 추가할 때, jenkins 유저로 들어가서 추가해야 함.&lt;/p&gt;</description>
+				<title>리눅스 콘솔에서 한글이 안 될 때</title>
+				<link>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</link>
+				<pubDate>Sun, 25 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2012/11/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%BD%98%EC%86%94%EC%97%90%EC%84%9C-%ED%95%9C%EA%B8%80%EC%9D%B4-%EC%95%88-%EB%90%A0-%EB%95%8C/</guid>
+				<description>&lt;p&gt;locale 값이 다 정상인데 화면에 한글이 다 깨져서 나온다면, 한글이 확실히 되는 OS에서 ssh 등으로 접속해 보라.&lt;/p&gt;&#xA;&lt;p&gt;OTL&amp;hellip;. 어차피 ssh로 접속해서만 쓸 건데&amp;hellip; 몇 시간 소모한 거지.&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>scp만으로 git 서버에 key여럿 추가하기</title>
-				<link>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</link>
-				<pubDate>Mon, 20 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/scp%EB%A7%8C%EC%9C%BC%EB%A1%9C-git-%EC%84%9C%EB%B2%84%EC%97%90-key%EC%97%AC%EB%9F%BF-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;del datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;&lt;a href=&#34;http://www.cyberciti.biz/tips/linux-multiple-ssh-key-based-authentication.html&#34;&gt;출처&lt;/a&gt;&lt;br&gt;&#xA;역시 누군가 뭘 해 놨을 줄 알았어.&lt;/del&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-05-19T18:39:24+00:00&#34;&gt;다 필요 없는 짓이었다. ssh-copy-id 라는 명령어가&amp;hellip; OTL&amp;hellip; 역시 무식하면 몸이 고생.&lt;/ins&gt;&lt;br&gt;&#xA;&lt;code&gt;scp file_name &lt;a href=&#34;mailto:user@182.213.312.122&#34;&gt;user@182.213.312.122&lt;/a&gt;:path&lt;/code&gt;&lt;br&gt;&#xA;&lt;ins datetime=&#34;2013-06-17T12:37:17+00:00&#34;&gt;다 하고 나면 보안을 위해 파일 권한이 600으로 되어 있는지 확인할 것&lt;/ins&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://wiki.kldp.org/wiki.php/DocbookSgml/SSH-KLDP&#34;&gt;그 외 ssh에 대한 참고 링크&lt;/a&gt;&lt;/p&gt;</description>
+				<title>input이나 textarea의 크기가 잘 맞지 않을 때</title>
+				<link>https://ezaurum.com/2011/04/input%EC%9D%B4%EB%82%98-textarea%EC%9D%98-%ED%81%AC%EA%B8%B0%EA%B0%80-%EC%9E%98-%EB%A7%9E%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C/</link>
+				<pubDate>Tue, 12 Apr 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2011/04/input%EC%9D%B4%EB%82%98-textarea%EC%9D%98-%ED%81%AC%EA%B8%B0%EA%B0%80-%EC%9E%98-%EB%A7%9E%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C/</guid>
+				<description>&lt;p&gt;아무리 width를 조정하고 padding, margin, border까지 똑같이 줘도 제대로 사이즈가 맞지 않을 때는,&lt;/p&gt;&#xA;&lt;p&gt;box-sizing:border-box; 를 넣어줘 본다.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;lt;div style=&#34;box-sizing:border-box;width:100px;border:1px solid gray;height:20px;float:left;display:block;&#34;&amp;gt;test&amp;lt;/div&amp;gt;&#xD;&#xA;&amp;lt;input type=&#34;text&#34; style=&#34;box-sizing:border-box;width:100px;height:20px;float:left;display:block;&#34; value=&#34;test&#34;/&amp;gt;&#xD;&#xA;&amp;lt;textarea style=&#34;box-sizing:border-box;width:100px;height:20px;float:left;display:block;&#34;&amp;gt;test&amp;lt;/textarea&amp;gt;&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;section&gt;&#xD;&#xA;&lt;div style=&#34;box-sizing:border-box;width:100px;border:1px solid gray;height:20px;float:left;display:block;&#34;&gt;test&lt;/div&gt;&#xD;&#xA;&lt;p&gt;test&lt;/p&gt;&#xA;&lt;/section&gt;&#xD;&#xA;&lt;p&gt;자세한 것은 다음 &lt;a href=&#34;http://css-tricks.com/box-sizing/&#34;&gt;링크&lt;/a&gt;참조&lt;/p&gt;&#xA;&lt;p&gt;chrome같은 경우엔 기본적으로 input[type=&amp;ldquo;text&amp;rdquo;],input[type=&amp;ldquo;button&amp;rdquo;]같은 것들이 box-sizing:border-box로 되어 있는 듯 하다.&lt;/p&gt;&#xA;&lt;p&gt;&lt;ins datetime=&#34;2011-04-13T02:08:11+00:00&#34;&gt;css3 속성이므로 ie에서는 제대로 안 된다.&lt;/ins&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>json 요청 보내기</title>
-				<link>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</link>
-				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;code&gt;curl -v -H &amp;ldquo;Accept: application/json&amp;rdquo; -H &amp;ldquo;Content-type: application/json&amp;rdquo; -X POST -d &amp;lsquo;{&amp;ldquo;email&amp;rdquo;:&amp;ldquo;abesteail@mailcom&amp;rdquo;,&amp;ldquo;password&amp;rdquo;:&amp;ldquo;234234&amp;rdquo;}&amp;rsquo;  http://localhost:8080/json&lt;/code&gt;&lt;/p&gt;</description>
+				<title>자바스크립트에서 카운트다운 타이머를 만들 때 유의점</title>
+				<link>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
+				<pubDate>Tue, 08 Mar 2011 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2011/03/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%ED%83%80%EC%9D%B4%EB%A8%B8%EB%A5%BC-%EB%A7%8C%EB%93%A4-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;영문 - &lt;a href=&#34;http://ejohn.org/blog/how-javascript-timers-work/&#34;&gt;http://ejohn.org/blog/how-javascript-timers-work/&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;한글 - &lt;a href=&#34;http://okjungsoo.tistory.com/entry/JavaScript-Timer&#34;&gt;http://okjungsoo.tistory.com/entry/JavaScript-Timer&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;뽀모도로 타이머를 만들던 중, setInterval을 이용하여 코드를 짜니 25분 짜리 타이머에서 한 15초 가량 오차가 나는 것을 발견, 이리저리 뒤지자 이런 것이 나왔다.&lt;/p&gt;&#xA;&lt;p&gt;간단한 결론은, &lt;del datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;오차가 적어야 하는 상황이면 setTimeout을 쓰라는 것.&lt;/del&gt;&lt;ins datetime=&#34;2011-03-08T23:02:56+00:00&#34;&gt;setTimeout을 쓴다고 해도 그래도 오차가 없어지지는 않음&amp;hellip;.(new Date()).getMillisecond()를 쓰면 시각 자체에 대한 정확성은 그래도 어느 정도까지는 보장할 수 있을테니까 그것으로 타협.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://okjungsoo.tistory.com/entry/Google-code-blog에-소개된-JavaScript-Timer&#34;&gt;타이머 성능 관련 링크&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>텍스트로 되어 있는 색상 목록을 치환하기</title>
+				<link>https://ezaurum.com/2010/09/%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EB%90%98%EC%96%B4-%EC%9E%88%EB%8A%94-%EC%83%89%EC%83%81-%EB%AA%A9%EB%A1%9D%EC%9D%84-%EC%B9%98%ED%99%98%ED%95%98%EA%B8%B0/</link>
+				<pubDate>Mon, 20 Sep 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/09/%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EB%90%98%EC%96%B4-%EC%9E%88%EB%8A%94-%EC%83%89%EC%83%81-%EB%AA%A9%EB%A1%9D%EC%9D%84-%EC%B9%98%ED%99%98%ED%95%98%EA%B8%B0/</guid>
+				<description>&lt;p&gt;다음과 같은 텍스트가 있다.&lt;/p&gt;&#xA;&lt;pre&gt;#2f4f4f darkslategray 어두운푸른빛회색&#xD;&#xA;#708090 slategray 푸른빛회색&#xD;&#xA;#778899 lightslategray 밝은푸른빛회색&#xD;&#xA;#696969 dimgray 칙칙한회색&#xD;&#xA;#808080 gray 회색&#xD;&#xA;#a9a9a9 darkgray 어두운회색&#xD;&#xA;#c0c0c0 silver 은색&#xD;&#xA;#d3d3d3 lightgrey 밝은회색&#xD;&#xA;#dcdcdc gainsboro&#xD;&#xA;#ffffff white 백색&#xD;&#xA;#fff5ee seashell 바다조가비&#xD;&#xA;#fffafa snow 설백&#xD;&#xA;#f8f8ff ghostwhite 허깨비백색&#xD;&#xA;#fffaf0 floralwhite 꽃의백색&#xD;&#xA;#f5f5f5 whitesmoke 백색연기&#xD;&#xA;#f0f8ff aliceblue 엷은잿빛바탕에푸른빛&#xD;&#xA;#f0ffff azure 하늘색&#xD;&#xA;#fdf5e6 oldlace 낡은끈&#xD;&#xA;#f5fffa mintcream 박하크림&#xD;&#xA;#ffefd5 papayawhip 열대아메리카산과수매질&#xD;&#xA;#ffdab9 peachpuff 복숭아빛불기&#xD;&#xA;#faf0e6 linen 리넨&#xD;&#xA;#eee8aa palegoldenrod 옅은국화과의다년초&#xD;&#xA;#ffe4e1 mistyrose 짙은장미빛&#xD;&#xA;#ffe4b5 moccasin 사슴가죽의구두&#xD;&#xA;#ffdead navajowhite 나바호족백색&#xD;&#xA;#d2b48c tan 볕에탄빛깔&#xD;&#xA;#f5deb3 wheat 밀&#xD;&#xA;#fafad2 lightgoldenrodyellow 밝은국화과다년초노랑&#xD;&#xA;#ffffe0 lightyellow 밝은노랑&#xD;&#xA;#fff8dc cornsilk 옥수수명주실&#xD;&#xA;#faebd7 antiquewhite 옛날의백색&#xD;&#xA;#f5f5dc beige 엷은갈색&#xD;&#xA;#fffacd lemonchiffon 레몬빛가볍고얇은직물&#xD;&#xA;#fffff0 ivory 상앗빛&#xD;&#xA;#f0e68c khaki 누른빛에엷은다색이섞인빛깔&#xD;&#xA;#e6e6fa lavender 연한자주색&#xD;&#xA;#fff0f5 lavenderblush 연한자주빛붉기&#xD;&#xA;#ffe4c4 bisque 분홍빛이도는검은빛을띤누른빛&#xD;&#xA;#ffebcd blanchedalmond 희어진엷은황갈색&#xD;&#xA;#deb887 burlywood 튼튼한목재&#xD;&#xA;#cd853f peru 남미서부의공화국&#xD;&#xA;#00ced1 darkturquoise 어두운푸른빛녹색&#xD;&#xA;#00bfff deepskyblue 짙은하늘파랑&#xD;&#xA;#7fffd4 aquamarine 엷은푸른빛녹색&#xD;&#xA;#1e90ff dodgerblue옥수수빵파랑&#xD;&#xA;#00ffff cyan 푸른정도&#xD;&#xA;#f0fff0 honeydew 식물의잎에서나는단물&#xD;&#xA;#87cefa lightskyblue 밝은하늘파랑&#xD;&#xA;#afeeee paleturquoise 옅은푸른빛녹색&#xD;&#xA;#e0ffff lightcyan 밝은푸른정도&#xD;&#xA;#add8e6 lightblue 밝은파랑&#xD;&#xA;#b0c4de lightsteelblue 밝은철강빛파랑&#xD;&#xA;#40e0d0 turquoise 푸른빛녹색&#xD;&#xA;#48d1cc mediumturquoise 중간의푸른빛녹색&#xD;&#xA;#00ffff aqua 엷은푸른빛녹색&#xD;&#xA;#7b68ee mediumslateblue 중푸른빛회색파랑&#xD;&#xA;#191970 midnightblue 깜깜한파랑&#xD;&#xA;#6495ed cornflowerblue 옥수수꽃파랑&#xD;&#xA;#0000cd mediumblue 중간의파랑&#xD;&#xA;#6a5acd slateblue 푸른빛회색파랑&#xD;&#xA;#4682b4 steelblue 철강빛파랑&#xD;&#xA;#0000ff blue 파랑&#xD;&#xA;#483d8b darkslateblue 어두운푸른빛회색파랑&#xD;&#xA;#5f9ea0 cadetblue 이하의파랑&#xD;&#xA;#87ceeb skyblue 하늘파랑&#xD;&#xA;#4169e1 royalblue 황실의파랑&#xD;&#xA;#b0e0e6 powderblue 가루파랑&#xD;&#xA;#000080 navy 짙은검은빛을띤남빛&#xD;&#xA;#00008b darkblue 어두운파랑&#xD;&#xA;#8a2be2 blueviolet 파란제비꽃색&#xD;&#xA;#8b008b darkmagenta 어두운짙은분홍색&#xD;&#xA;#9932cc darkorchid 어두운연보라색&#xD;&#xA;#9400d3 darkviolet 어두운제비꽃색&#xD;&#xA;#ff00ff magenta 짙은분홍색&#xD;&#xA;#ff00ff fuchsia 붉은빛깔이나는자줏빛&#xD;&#xA;#c71585 mediumvioletred 중제비꽃빨강&#xD;&#xA;#ba55d3 mediumorchid 중간의연보라색&#xD;&#xA;#9370db mediumpurple 중간의자줏빛&#xD;&#xA;#dc143c crimson 짙게붉은색깔&#xD;&#xA;#ff1493 deeppink 짙은연분홍색&#xD;&#xA;#ffb6c1 lightpink 밝은연분홍색&#xD;&#xA;#ff69b4 hotpink 강렬한연분홍색&#xD;&#xA;#ffc0cb pink 연분홍색&#xD;&#xA;#dda0dd plum 짙은 보라색&#xD;&#xA;#800080 purple 자줏빛&#xD;&#xA;#ee82ee violet 제비꽃색&#xD;&#xA;#d8bfd8 thistle 엉겅퀴&#xD;&#xA;#da70d6 orchid 연보라색&#xD;&#xA;#4b0082 indigo 남색&#xD;&#xA;#a52a2a brown 갈색&#xD;&#xA;#e9967a darksalmon 어두운주황색&#xD;&#xA;#f08080 lightcoral 밝은산호빛&#xD;&#xA;#cd5c5c indianred 인디언빨강&#xD;&#xA;#ffa07a lightsalmon 밝은주황색&#xD;&#xA;#db7093 palevioletred 옅은제비꽃빨강&#xD;&#xA;#f4a460 sandybrown 엷은갈색&#xD;&#xA;#fa8072 salmon 주황색&#xD;&#xA;#ff6347 tomato 토마토색&#xD;&#xA;#ff0000 red 빨강&#xD;&#xA;#800000 maroon 붉은빛을띤갈색&#xD;&#xA;#8b0000 darkred 어두운빨강&#xD;&#xA;#b22222 firebrick 내화&#xD;&#xA;#d2691e chocolate 갈색&#xD;&#xA;#8b4513 saddlebrown 안장갈색&#xD;&#xA;#a0522d sienna 붉은빛을띤갈색&#xD;&#xA;#bc8f8f rosybrown 장미빛갈색&#xD;&#xA;#ff7f50 coral 산호빛&#xD;&#xA;#ff8c00 darkorange 어두운붉은빛을띤누른색&#xD;&#xA;#ffa500 orange 붉은빛을띤누른색&#xD;&#xA;#b8860b darkgoldenrod 어둔운국화과의다년초&#xD;&#xA;#ffd700 gold 금빛&#xD;&#xA;#ffff00 yellow 노랑&#xD;&#xA;#7fff00 chartreuse 연두색&#xD;&#xA;#7cfc00 lawngreen 잔디녹색&#xD;&#xA;#00ff00 lime 열대산의레몬비슷한과일&#xD;&#xA;#32cd32 limegreen 라임녹색&#xD;&#xA;#00ff7f springgreen 봄녹색&#xD;&#xA;#3cb371 mediumseagreen 중간의바다녹색&#xD;&#xA;#adff2f greenyellow 녹색의노랑&#xD;&#xA;#8fbc8f darkseagreen 어두운바다녹색&#xD;&#xA;#90ee90 lightgreen 밝은녹색&#xD;&#xA;#98fb98 palegreen 옅은녹색&#xD;&#xA;#2e8b57 seagreen 바다녹색&#xD;&#xA;#00fa9a mediumspringgreen 중봄녹색&#xD;&#xA;#20b2aa lightseagreen 밝은바다녹색&#xD;&#xA;#66cdaa mediumaquamarine 중엷은청록색&#xD;&#xA;#228b22 forestgreen 숲녹색&#xD;&#xA;#008b8b darkcyan 어두운푸른정도&#xD;&#xA;#008080 teal 암록색을띤청색&#xD;&#xA;#006400 darkgreen 어두운녹색&#xD;&#xA;#556b2f darkolivegreen 어두운올리브녹색&#xD;&#xA;#008000 green 녹색&#xD;&#xA;#808000 olive 물푸레나뭇과의상록교목&#xD;&#xA;#6b8e23 olivedrab 올리브엷은갈색&#xD;&#xA;#bdb76b darkkhaki 어두운누른빛에엷은다색&#xD;&#xA;#daa520 goldenrod 국화과의다년초&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;기왕 색깔에 대한 설명인 바, 각 색이 바로 보이면 되겠다 싶었다.&lt;br&gt;&#xA;하지만 그냥 검색, 치환으로는 불가능. 그런 상황에서 나오는 것이 정규표현식.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>css img 여백</title>
+				<link>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</link>
+				<pubDate>Thu, 19 Aug 2010 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2010/08/css-img-%EC%97%AC%EB%B0%B1/</guid>
+				<description>&lt;p&gt;img는 inline 글자랑 같다.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 여백이 생긴다. html이므로, 빈줄은 빈칸으로 취급.&lt;br&gt;&#xA;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&amp;lt;img src=&amp;ldquo;xx&amp;rdquo; /&amp;gt;&lt;br&gt;&#xA;이렇게 하면 안 생긴다.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>외부 서버에서 프레임으로 문서를 읽게 하고 싶지 않을 때</title>
+				<link>https://ezaurum.com/2008/11/%EC%99%B8%EB%B6%80-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%84%9C%EB%A5%BC-%EC%9D%BD%EA%B2%8C-%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C/</link>
+				<pubDate>Tue, 25 Nov 2008 00:00:00 +0000</pubDate>
+				<guid>https://ezaurum.com/2008/11/%EC%99%B8%EB%B6%80-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%ED%94%84%EB%A0%88%EC%9E%84%EC%9C%BC%EB%A1%9C-%EB%AC%B8%EC%84%9C%EB%A5%BC-%EC%9D%BD%EA%B2%8C-%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C/</guid>
+				<description>&lt;p&gt;출저는 &lt;a href=&#34;http://sirini.net/blog/?p=401&#34;&gt;여기&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;당연히 &amp;lt;head&amp;gt; 와 &amp;lt;/head&amp;gt; 사이에 넣어준다.&lt;br&gt;&#xA;&lt;span style=&#34;color:blue;&#34;&gt;&lt;span style=&#34;color:red;&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:blue;&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#ff00ff;&#34;&gt;&amp;ldquo;text/javascript&amp;rdquo;&lt;/span&gt;&lt;span style=&#34;color:blue;&#34;&gt;&amp;gt;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:green;&#34;&gt;//&lt;br /&gt;&lt;span style=&#34;color:blue;&#34;&gt;if&lt;/span&gt; &lt;span style=&#34;color:#993300;&#34;&gt;(top.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;frames&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;.length!=&lt;/span&gt;&lt;span style=&#34;color:purple;&#34;&gt;0&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#993300;&#34;&gt;top.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;location&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;=self.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;document&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;.&lt;/span&gt;&lt;span style=&#34;color:red;&#34;&gt;location&lt;/span&gt;&lt;span style=&#34;color:#993300;&#34;&gt;;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:green;&#34;&gt;//]]&amp;gt;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:blue;&#34;&gt;&lt;/span&gt;&lt;br&gt;&#xA;일단 학교 서버에서 모든 외부 서버로 엑세스 할 때는 프레임을 기본적으로 씌워서, ActiveX를 실행시키기 때문에;; 상당히 귀찮다. 내 홈피라도 그런 꼴을 안 보려는 자구책.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

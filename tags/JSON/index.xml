@@ -12,37 +12,9 @@
 			<copyright>© Ezaurum 2001-</copyright>
 		
 		
-			<lastBuildDate>Wed, 19 Sep 2018 11:42:38 +0900</lastBuildDate>
+			<lastBuildDate>Sat, 04 Aug 2012 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ezaurum.com/tags/JSON/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>AJAX 요청이 간헐적으로 실패하는 문제</title>
-				<link>https://ezaurum.com/bug/not-modified-json-response/</link>
-				<pubDate>Wed, 19 Sep 2018 11:42:38 +0900</pubDate>
-				<guid>https://ezaurum.com/bug/not-modified-json-response/</guid>
-				<description>&lt;p&gt;문제 상황 - Ajax 요청이 간헐적으로 잘못된 응답이뜨는데, Axios에서는 에러 메세지가 뜨지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;문제 원인 - 브라우저에서 &lt;code&gt;If-Modified-Since&lt;/code&gt; 를 헤더에 넣어서 보냈고, echo에서는 304를 리턴해 줬다. ajax요청과 html 요청 주소가 같아서 브라우저는 캐시된 html을 로드했고, json 파싱이 되지 않았다.&lt;/p&gt;&#xA;&lt;p&gt;해결 - HTTP헤더에 &lt;code&gt;If-Modified-Since&lt;/code&gt;를 빈 값으로 넣어줬다.&lt;/p&gt;&#xA;&lt;p&gt;재발 방지를 위해 - 기본으로 값을 넣어주자.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Spring mvc에서 로직에 이상이 없는데 406에러가 날 때</title>
-				<link>https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</link>
-				<pubDate>Mon, 22 Jul 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/07/Spring-mvc%EC%97%90%EC%84%9C-%EB%A1%9C%EC%A7%81%EC%97%90-%EC%9D%B4%EC%83%81%EC%9D%B4-%EC%97%86%EB%8A%94%EB%8D%B0-406%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;JSON변환 중, 필드의 jsonProperty가 서로 겹치면 406이 뜬다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>controller에서 특정 메소드가 List을 반환할 때</title>
-				<link>https://ezaurum.com/2013/06/controller%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%EB%A9%94%EC%86%8C%EB%93%9C%EA%B0%80-List%EC%9D%84-%EB%B0%98%ED%99%98%ED%95%A0-%EB%95%8C/</link>
-				<pubDate>Tue, 25 Jun 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/06/controller%EC%97%90%EC%84%9C-%ED%8A%B9%EC%A0%95-%EB%A9%94%EC%86%8C%EB%93%9C%EA%B0%80-List%EC%9D%84-%EB%B0%98%ED%99%98%ED%95%A0-%EB%95%8C/</guid>
-				<description>&lt;p&gt;@ResponseBody를 안 붙여 주면 [&amp;ldquo;bla&amp;rdquo;,&amp;ldquo;bla&amp;rdquo;]꼴이 아니라 {&amp;ldquo;stringList&amp;rdquo;:[&amp;ldquo;bloa&amp;rdquo;,&amp;ldquo;bloa&amp;rdquo;] 꼴로 반환된다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>json 요청 보내기</title>
-				<link>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</link>
-				<pubDate>Thu, 16 May 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/05/json-%EC%9A%94%EC%B2%AD-%EB%B3%B4%EB%82%B4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;code&gt;curl -v -H &amp;ldquo;Accept: application/json&amp;rdquo; -H &amp;ldquo;Content-type: application/json&amp;rdquo; -X POST -d &amp;lsquo;{&amp;ldquo;email&amp;rdquo;:&amp;ldquo;abesteail@mailcom&amp;rdquo;,&amp;ldquo;password&amp;rdquo;:&amp;ldquo;234234&amp;rdquo;}&amp;rsquo;  http://localhost:8080/json&lt;/code&gt;&lt;/p&gt;</description>
-			</item>
 			<item>
 				<title>Designing a Beautiful REST&#43;JSON API</title>
 				<link>https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/</link>
