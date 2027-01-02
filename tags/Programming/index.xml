@@ -30,67 +30,11 @@
 				<description>&lt;p&gt;알고리즘 스터디를 하다 6시간 이상 낑낑대며 풀어서 아까워서 정리&lt;br&gt;&#xA;언젠가는 쉽게 풀 수 있겠지.&lt;/p&gt;&#xA;&lt;h2 id=&#34;문제&#34;&gt;문제&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://programmers.co.kr/learn/courses/30/lessons/17676&#34;&gt;2018카카오 블라인드 테스트&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;신경써야-하는-부분&#34;&gt;신경써야 하는 부분&lt;/h2&gt;&#xA;&lt;p&gt;정렬된 기준점에서 시작해야 함&lt;br&gt;&#xA;&lt;a href=&#34;http://courses.csail.mit.edu/6.854/17/Scribe/s25-sweepline.html&#34;&gt;Sweeping Algorithm 참조&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;일반-풀이&#34;&gt;일반 풀이&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Sweep a line across problem plane.&lt;br&gt;&#xA;문제를 평면에 놓고 줄을 긋는다&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;As the line sweeps across the plane, events of interest occur, keep track of these events.&lt;br&gt;&#xA;줄이 평면에 그어지면서 뭔가 사건이 생기면 그걸 추적한다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Deal with events that occur at the line leaving a solved problem behind.&lt;br&gt;&#xA;일어난 문제를 해결하면서 해결된 문제는 뒤에 둔다(더 이상 신경쓰지 않는다)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
 			</item>
 			<item>
-				<title>oAuth 정리</title>
-				<link>https://ezaurum.com/2015/01/oAuth-%EC%A0%95%EB%A6%AC/</link>
-				<pubDate>Mon, 05 Jan 2015 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2015/01/oAuth-%EC%A0%95%EB%A6%AC/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://gamedevforever.com/201&#34;&gt;OAuth를 통해 보는 안전한 통신 프로토콜의 조건&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://helloworld.naver.com/helloworld/24942&#34;&gt;oAuth와 춤을&lt;/a&gt;&lt;br&gt;&#xA;&lt;a href=&#34;http://oauth.net&#34;&gt;oAuth 공식 사이트&lt;/a&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Cross-thread operation not valid 해결</title>
-				<link>https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/</link>
-				<pubDate>Fri, 05 Dec 2014 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2014/12/Cross-thread-operation-not-valid-%ED%95%B4%EA%B2%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://stackoverflow.com/questions/8738767/backgroundworker-cross-thread-operation-not-valid&#34;&gt;출처 - 스택오버플로우&lt;/a&gt;&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;private void OnAction(string v)&#xD;&#xA;{&#xD;&#xA;richTextBox1.AppendText(v + Environment.NewLine);&#xD;&#xA;richTextBox1.ScrollToCaret();&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public void AddText(string value)&#xD;&#xA;{&#xD;&#xA;    richTextBox1.Invoke((Action) OnAction, value);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;기본적으로 invoke를 이용하면 해당 문제를 막을 수 있음.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>제대로 된 이름</title>
 				<link>https://ezaurum.com/2013/12/%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%90%9C-%EC%9D%B4%EB%A6%84/</link>
 				<pubDate>Sun, 01 Dec 2013 00:00:00 +0000</pubDate>
 				<guid>https://ezaurum.com/2013/12/%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%90%9C-%EC%9D%B4%EB%A6%84/</guid>
 				<description>&lt;p&gt;2주일간 만들던 게임 네트워크 엔진을 손봤는데, 초기 코드가 흔적도 없이 사라졌다.&lt;br&gt;&#xA;C#으로 메세지가 조립되면 이벤트를 호출하는 식으로 만들었는데, 이게 메소드랑 연관 객체들이 모이고 흩어지고 하다보니까 메세지 객체를 내뱉고 받아들이는 소켓 비슷한 게 되더라. 정확히는 소켓을 감싸는 그 어떤 것. 그 때 얘의 이름이 소켓으로 결정되었다. 그 전에는 UserToken, Raja, Session(으악!), MessageProcessor&amp;hellip; 저 Raja는 드래곤 라자에서 나온 그것, 멍청하게도 이 이름을 지으면서 꽤 잘 된 이름이라고 생각했다. 중간에서 메세지를 받고 보내주고 하는 역할을 한다고 생각하면서 지었는데도 그 때는 소켓이 생각나지 않았다. 잘 된, 제대로 된 이름이라는 것은 그게 뭘 하는지, 어떤 정보를 가지고 있는지가 이름만으로 유추가 된다는 것이다. 그래서 나에겐 메세지 프로세서보다는 소켓이 와 닿았던 것이고, 이건 네트워크 프로그래밍경험이 있는 프로그래머라면 비슷하리라 생각한다.&lt;br&gt;&#xA;소켓이라고 이름을 짓고 나자 무언가 정리가 되었다. 2주가 걸렸고, 그 사이에 소스코드는 좀 더 좋아지고, 이런저런 개선이 많았지만, 본질적으로 바뀐 것은 제대로 된 이름을 찾아간 것이다. 그것만으로도 전체를 조작하기가 더 편해졌다. 그래서 성경에서 신이 아담에게 만물의 이름을 지으라 했나보다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>인증과 인가의 차이</title>
-				<link>https://ezaurum.com/2013/11/%EC%9D%B8%EC%A6%9D%EA%B3%BC-%EC%9D%B8%EA%B0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</link>
-				<pubDate>Sun, 24 Nov 2013 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2013/11/%EC%9D%B8%EC%A6%9D%EA%B3%BC-%EC%9D%B8%EA%B0%80%EC%9D%98-%EC%B0%A8%EC%9D%B4/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;인증(Authentication,認證)은 본인 인증&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;인가(Authorization,認可)는 사용 인가&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;&lt;p&gt;인증은 누가 &amp;ldquo;내가 장동건인데~&amp;rdquo; 라고 했을 때, 말하는 사람이 장동건인지 아닌지 확인하는 과정.&lt;br&gt;&#xA;인가는 누가 타인에게 뭘 요구할 때, 그걸 요구할 권한이 있는지 확인하는 과정.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Designing a Beautiful REST&#43;JSON API</title>
-				<link>https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/</link>
-				<pubDate>Sat, 04 Aug 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/08/Designing-a-Beautiful-REST-JSON-API/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://marakana.com/s/designing_a_beautiful_rest_json_api_video,1221/index.html&#34;&gt;원문 링크&lt;/a&gt;&lt;br&gt;&#xA;설명이 잘 되어 있는 영상.&lt;br&gt;&#xA;개인적으로 포인트를 좀 잡아본다.&lt;br&gt;&#xA;에러&lt;br&gt;&#xA;HTTP 에러 코드를 넣고, 다른 설명이 필요. 가능한 많이.&lt;br&gt;&#xA;ID는 순차를 피하고 숨길 것. UUID 같은 걸 쓰라.&lt;br&gt;&#xA;캐시 - ETag&lt;br&gt;&#xA;가능하면 세션 사용을 피할 것.&lt;br&gt;&#xA;기본적으로 객체가 콜렉션이나 하위 객체를 포함하면, 그걸 다 뿌려주지 말고, 하위객체나 콜렉션에 대한 링크를 제공&lt;br&gt;&#xA;파라마터를 이용해서 객체를 다 뿌릴지 말지를 결정. GET /object?expand=true&lt;br&gt;&#xA;파라마터를 이용해서 필터링과 페이지구분. offset, limit사용.&lt;br&gt;&#xA;페이지 제공하는 경우 next, prev 링크 제공&lt;br&gt;&#xA;다대다 관계의 경우, 조인된 한 행을 하나의 객체로 보고 필요에 따라 필터링&lt;br&gt;&#xA;MEDIA TYPE&lt;br&gt;&#xA;포맷+파싱룰&lt;br&gt;&#xA;request - Accept header&lt;br&gt;&#xA;respons - content-type header&lt;br&gt;&#xA;media type에 변수 넣기&lt;br&gt;&#xA;application/foo+json;bar=baz&lt;br&gt;&#xA;ISO 8601 UTC를 쓰라&lt;br&gt;&#xA;POST vs PUT&lt;br&gt;&#xA;POST는 멱등아님 - 전체 대체&lt;br&gt;&#xA;PUT은 멱등 - 업데이트 or 전체 대체&lt;br&gt;&#xA;app/collection/instance&lt;br&gt;&#xA;POST로 전체 대체를 하는 경우, 부모 자원에다가 요청을 보내면 된다.&lt;br&gt;&#xA;POST /app/collection -&amp;gt; 결과는 201 created. 생성된 주소를 location에 담아서 보내준다.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Java Enum</title>
-				<link>https://ezaurum.com/2012/03/Java-Enum/</link>
-				<pubDate>Mon, 26 Mar 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/03/Java-Enum/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;import java.lang.IllegalArgumentException;&#xD;&#xA;&#xD;&#xA;public enum EnumStudy {&#xD;&#xA;        JAVA(1), C(2),RUBY(3);&#xD;&#xA;private int value;&#xD;&#xA;public int intValue() {&#xD;&#xA;return value;}&#xD;&#xA;private EnumStudy(int value) {&#xD;&#xA;this.value = value;&#xD;&#xA;}&#xD;&#xA;public static EnumStudy valueOf(int value) {&#xD;&#xA;switch (value) {&#xD;&#xA;case 1: return JAVA;&#xD;&#xA;case 2: return C;&#xD;&#xA;case 3: return RUBY;&#xD;&#xA;default: throw new IllegalArgumentException(&#34;There is no matching for &#34;+value);&#xD;&#xA;}&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public static void main(String args[]) {&#xD;&#xA;        System.out.println(EnumStudy.valueOf(1));&#xD;&#xA;System.out.println(EnumStudy.valueOf(&#34;JAVA&#34;)); //이건 enum들은 기본적으로 선언되는 메소드.&#xD;&#xA;System.out.println(EnumStudy.JAVA);&#xD;&#xA;System.out.println(EnumStudy.JAVA.intValue());&#xD;&#xA;}&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이 결과는&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>String, StringBuilder, StringBuffer 중 뭘 써야 할까?</title>
-				<link>https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</link>
-				<pubDate>Sat, 10 Dec 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&#34;&gt;출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;값이 변하지 않으면 불변객체 String&lt;/h4&gt;&#xD;&#xA;String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 대부분의 경우 String을 쓰면 되는 모양.&#xD;&#xA;자주 변하는 경우, 그때마다 새로 만들어줘야 하므로 비추천.&#xD;&#xA;equals가 오버라이드 되어 있다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;싱글 스레드라면 StringBuilder&lt;/h4&gt;&#xD;&#xA;mutable함. 데이터가 막 바뀌는 경우 사용.&#xD;&#xA;나온지 얼마 안 된 신삥. StringBuffer랑 synchronization 빼고 동일.&#xD;&#xA;출처 포스트에는 StringBuffer보다 빠르다고 한다.&#xD;&#xA;equals오버라이드 안 되어 있음.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;멀티스레드라면 StringBuffer&lt;/h4&gt;&#xD;&#xA;equals오버라이드 안 되어 있음.&#xD;&#xA;StringBuilder랑 synchronization 빼고는 동일&#xD;&#xA;&lt;/li&gt;&lt;/ol&gt;</description>
-			</item>
-			<item>
-				<title></title>
-				<link>https://ezaurum.com/2008/12/</link>
-				<pubDate>Mon, 08 Dec 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/12/</guid>
-				<description>&lt;p&gt;아마도 원인은 이 아래 링크&lt;br&gt;&#xA;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;&lt;a href=&#34;http://kldp.org/node/92618&#34;&gt;http://kldp.org/node/92618&lt;/a&gt;&lt;/a&gt;&lt;br&gt;&#xA;따라서, &lt;a href=&#34;http://jof4002.net/?CppKeywords/extern&#34;&gt;extern&lt;/a&gt; 키워드를 활용하도록 한다!&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>소켓 프로그래밍을 할 때 read가 생각대로 작동하지 않는 경우</title>
-				<link>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</link>
-				<pubDate>Thu, 04 Dec 2008 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2008/12/%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%84-%ED%95%A0-%EB%95%8C-read%EA%B0%80-%EC%83%9D%EA%B0%81%EB%8C%80%EB%A1%9C-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B2%BD%EC%9A%B0/</guid>
-				<description>&lt;p&gt;&lt;ins datetime=&#34;2009-02-19T18:16:26+00:00&#34;&gt;기말고사용으로 채팅 프로그램을 만들던 중, close를 하지 않고, 연결을 유지한 채로 write함수로 EOF값 만을 보내서 대화 내용의 종결을 알리려고 했으나, 잘 작동하지 않았다.&lt;/ins&gt;&lt;/p&gt;&#xA;&lt;p&gt;read는 socket 이 close되지 않으면 EOF를 읽더라도 1을 반환한다. 따라서 연결을 유지하고 read/write를 하려면 읽은 값이 EOF인지를 체크해준다!&lt;br&gt;&#xA;이거 알아내려고 이틀 밤 샜다. 젠장. 나만 병신인가.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;while (temp)&#xD;&#xA;{&#xD;&#xA;read(sockfd, &amp;amp;s, 1);&#xD;&#xA;if ( s == EOF) break;&#xD;&#xA;printf(&#34;%c&#34;,s);&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;read 의 리턴값 - 기본적으로 실제로 읽은 바이트 수 만큼. 만일 파일 기술자가 socket 일 경우, 연결이 종료되어야 파일이 끝난 것으로 인식. 0을 리턴한&amp;hellip;&lt;br&gt;&#xA;이거 쓰고 보니 쪽팔리는데 당연한 거잖아.&lt;br&gt;&#xA;socket 형식의 파일일 경우는, &lt;strong&gt;연결 종료 = 파일 끝&lt;/strong&gt;인데&amp;hellip;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -23,27 +23,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.hanb.co.kr/ebook/look.html?isbn=9788979149685&#34;&gt;이 책&lt;/a&gt;의 감상문 쓰기 이벤트에 응모해서 쓴 감상.&lt;br&gt;&#xA;웹 개발자로서 일을 하면서도 항상 이 서블렛이라는 게 찜찜했다.&lt;br&gt;&#xA;얘도 분명히 JVM에서 돌아가는 프로그램일 뿐인데, 어쩐지 콘솔 프로그램과는 전혀 다른 규칙이 적용되는 것 같고, 시원스레 설명된 책도 찾기 힘들었다.&lt;br&gt;&#xA;그래서 문제가 생기면 장님 문고리 잡듯 어찌어찌 해결해 왔는데, 하고도 찜찜했다.&lt;br&gt;&#xA;마치 콘솔 프로그램과 웹 프로그램 사이에는 깊은 서블릿이라는 강이 펼쳐져 있는데 눈을 감았다 뜨면 건너편으로 건너만 갈 수 있을 뿐, 강은 한 번도 보지 못한 것과 같았다.&lt;br&gt;&#xA;거기에 이 책이 다리가 되어 주었다.&lt;br&gt;&#xA;초반의 꼼꼼한 HTTP 설명부터, 서블릿을 이해하기 위한 모든 기초설명까지 모두 담겨 있었다.&lt;br&gt;&#xA;실습해 볼 수 있는 코드가 있는 것도 좋았고, 연습문제도 적절했다.&lt;br&gt;&#xA;예제소스에 대한 github 링크 같은게 있으면 더 좋았을텐데 없는게 아쉬웠다.&lt;br&gt;&#xA;지금 진행하는 프로젝트에 활용도 할 수 있을것 같고, 읽기만 했는데도 어쩐지 실력이 늘어난 것 같은, 좋은 책 특유의 착각이 들게 해 주는 책이었다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>에릭 마이어의 CSS 노하우</title>
-				<link>https://ezaurum.com/2011/09/%EC%97%90%EB%A6%AD-%EB%A7%88%EC%9D%B4%EC%96%B4%EC%9D%98-CSS-%EB%85%B8%ED%95%98%EC%9A%B0/</link>
-				<pubDate>Sun, 11 Sep 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/09/%EC%97%90%EB%A6%AD-%EB%A7%88%EC%9D%B4%EC%96%B4%EC%9D%98-CSS-%EB%85%B8%ED%95%98%EC%9A%B0/</guid>
-				<description>&lt;div class=&#34;hreview ttbReview&#34;&gt;&lt;span class=&#34;item vcard&#34;&gt;&lt;a href=&#34;http://www.aladin.co.kr/shop/wproduct.aspx?ISBN=896626008X&amp;amp;ttbkey=ttbgateopener0747003&amp;amp;paperid=5070290&#34; target=&#34;_blank&#34;&gt;&lt;img src=&#34;http://image.aladin.co.kr/product/1266/77/cover/896626008x_1.jpg&#34; alt=&#34;에릭 마이어의 CSS 노하우&#34; /&gt;&lt;/a&gt;&lt;a href=&#34;http://www.aladin.co.kr/shop/wproduct.aspx?ISBN=896626008X&amp;amp;ttbkey=ttbgateopener0747003&amp;amp;paperid=5070290&#34; target=&#34;_blank&#34; class=&#34;fn url&#34;&gt;에릭 마이어의 CSS 노하우&lt;/a&gt; - &lt;img src=&#34;http://image.aladin.co.kr/img/common/star_s8.gif&#34; border=&#34;0&#34; alt=&#34;8점&#34; /&gt;&lt;/span&gt;&lt;br /&gt;&lt;span style=&#34;color:#818181;&#34;&gt;에릭 마이어 지음, 한선용 옮김/인사이트&lt;/span&gt;&#xD;&#xA;&lt;span class=&#34;description&#34;&gt;&#xD;&#xA;진짜 순전히 저자 보고 샀다.&#xD;&#xA;&lt;p&gt;사고 나서 깨달았는데, 최초로 산 CSS책이다. 그동안 안 본 건 아니지만 내돈으로 구매는 안 했으니까&amp;hellip;&lt;/p&gt;&#xA;&lt;p&gt;결론적으로는 &lt;strong&gt;돈 값 한다.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;기초를 다시 다지기에도 좋고, 급할 때 펼쳐보는 쿡북 용도로도 좋다.&lt;/p&gt;&#xA;&lt;p&gt;CSS3에 대해서도 나와 있지만, 그게 주는 아니다.&lt;/p&gt;&#xA;&lt;p&gt;CSS3만 필요하면 다른 책을 사는게 나을지도. 내용이 부실하다는 게 아니라 삐까뻔쩍한 CSS3로 채워져 있지는 않다는 얘기다.&lt;/p&gt;&#xA;&lt;p&gt;그리고 CSS 초보(CSS가 뭔지 알고, 글자 색 바꿀 수 있는 정도)가 보기도 충분히 좋다.&lt;/p&gt;&#xA;&lt;p&gt;책이 얇은데도 색인도 풍부하다. 값도 일단 2만원 아래니까 괜찮은 편.&lt;br&gt;&#xA;&lt;/span&gt;&lt;/p&gt;&#xA;&lt;div style=&#34;display:none;&#34;&gt;&lt;span class=&#34;reviewer vcard&#34;&gt;&lt;span class=&#34;fn url&#34;&gt;https://ezaurum.com/&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;dtreviewed&#34; title=&#34;2011-09-11T12:55:29&#34;&gt;2011-09-11T12:55:29&lt;/span&gt;&lt;span class=&#34;version&#34;&gt;0.3&lt;/span&gt;&lt;span class=&#34;rating&#34;&gt;&lt;span class=&#34;value&#34;&gt;8&lt;/span&gt;&lt;span class=&#34;best&#34;&gt;10&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;</description>
-			</item>
-			<item>
-				<title>지속적인 통합</title>
-				<link>https://ezaurum.com/2011/08/%EC%A7%80%EC%86%8D%EC%A0%81%EC%9D%B8-%ED%86%B5%ED%95%A9/</link>
-				<pubDate>Thu, 25 Aug 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/08/%EC%A7%80%EC%86%8D%EC%A0%81%EC%9D%B8-%ED%86%B5%ED%95%A9/</guid>
-				<description>&lt;p&gt;꿈결 같은 미래다.&lt;br&gt;&#xA;유토피아의 모습을 보여주고 있는 책.&lt;br&gt;&#xA;대충 CI가 뭔지부터 시작해서 실제 적용법, 무슨 툴을 써서 어떤 부분을 신경써서 구현해야 하는지를 이야기한다.&lt;br&gt;&#xA;JAVA, WEB 개발 중심.&lt;br&gt;&#xA;근데 어렵다 OTL&amp;hellip; 설명이 어려운 게 아니라, 저걸 언제 다 해&amp;hellip; 난 Ant도 빌드랑 실행이랑 디플로이 밖에&amp;hellip;&lt;br&gt;&#xA;어쨌든 조금씩 저런 방향을 도입하면 전체적으로 프로젝트 진행이 좋아질 것 같다&amp;hellip;&lt;br&gt;&#xA;저런 거 가르쳐 줄 수 있는 회사로 가야겠군.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>프로그래머의 길 멘토에게 묻다</title>
-				<link>https://ezaurum.com/2011/07/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%9D%98-%EA%B8%B8-%EB%A9%98%ED%86%A0%EC%97%90%EA%B2%8C-%EB%AC%BB%EB%8B%A4/</link>
-				<pubDate>Mon, 11 Jul 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/07/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%9D%98-%EA%B8%B8-%EB%A9%98%ED%86%A0%EC%97%90%EA%B2%8C-%EB%AC%BB%EB%8B%A4/</guid>
-				<description>&lt;p&gt;제목 그대로, 멘토에게 물어보면 대답할 만한 이야기였다.&lt;/p&gt;&#xA;&lt;p&gt;나같은 초보에게 추천. 열심히 해야겠다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>드리밍 인 코드</title>
 				<link>https://ezaurum.com/2011/03/%EB%93%9C%EB%A6%AC%EB%B0%8D-%EC%9D%B8-%EC%BD%94%EB%93%9C/</link>
 				<pubDate>Wed, 02 Mar 2011 00:00:00 +0000</pubDate>

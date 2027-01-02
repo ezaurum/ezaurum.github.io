@@ -22,19 +22,5 @@
 				<guid>https://ezaurum.com/2020/03/Golang%EC%97%90%EC%84%9C-%EA%B0%99%EC%9D%80-%ED%8C%A8%ED%82%A4%EC%A7%80%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%EB%84%A3%EC%9C%BC%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0/</guid>
 				<description>&lt;p&gt;Go 는 순환참조에 대해 매우 민감하다. 컴파일조차 되지 않는다.&lt;/p&gt;&#xA;&lt;p&gt;그게 불편해서 프로젝트의 도메인을 모두 한 곳에 집어넣는 경우가 있는데, 해 보니 다음과 같은 문제가 있었다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;네임스페이스가 겹쳐서 이름 짓기가 이상해진다 - 프로그래밍 레벨에서 이벤트를 쓰고, 행사라는 의미로 이벤트를 쓰면 둘 중 하나는 바꿔야 한다. 핸들러에서 메소드 이름으로 도메인 객체를 구분해야 하므로 매우 길어진다. create면 될 것을 createApplicationEvent 가 되는 식.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;코드 복붙할 때 문제가 생긴다 - 자동 코드 생성기를 쓰든, 직접 복붙을 하든 1과 관련되어 패키지 이름이 겹치는 경우가 생기고, IDE의 리팩토링 툴을 쓰기도 곤란해진다. 복붙하다가 하나 고치는 걸 빼먹었다면? 마침 테스트 코드도 복붙하면서 안 고쳤다면? 끔찍하다.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
 			</item>
-			<item>
-				<title>Go 로 WASM 해보기</title>
-				<link>https://ezaurum.com/2018/06/Go-%EB%A1%9C-WASM-%ED%95%B4%EB%B3%B4%EA%B8%B0/</link>
-				<pubDate>Wed, 27 Jun 2018 14:46:48 +0900</pubDate>
-				<guid>https://ezaurum.com/2018/06/Go-%EB%A1%9C-WASM-%ED%95%B4%EB%B3%B4%EA%B8%B0/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;https://webassembly.org&#34;&gt;WASM&lt;/a&gt;은 WebAssembly의 약어로, 용어자체에서 보둣, 웹에서 ASM을 돌려보자는 프로젝트이다.&lt;br&gt;&#xA;여러 장점이 있다고 하는데, 일단 가장 크게 느껴지는 건 익숙한 언어로 웹프로그래밍을 할 수 있을거라는 기대감이다.&lt;/p&gt;&#xA;&lt;p&gt;이미 &lt;a href=&#34;https://webassembly.org/roadmap&#34;&gt;대부분의 브라우저에서 지원&lt;/a&gt; 해 주고 있고, Go에서도 1.10버전부터 정식 지원한다고 한다.&lt;br&gt;&#xA;일단 검색해보니 &lt;a href=&#34;httsp://blog.lazyhacker.com/2018/06/go-with-webassembly-early-examples.html&#34;&gt;참고 포스트&lt;/a&gt;가 하나 나와서 따라 해 봤다.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;새 버전 go를 받아서 컴파일한다.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;11버전부터니,  &lt;a href=&#34;https://github.com/golang/go&#34;&gt;Go 저장소&lt;/a&gt;에서 clone한다.&lt;br&gt;&#xA;&lt;code&gt;git clone https://github.com/golang/go&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;그 다음 src 에서 all.bash를 실행한다.&lt;br&gt;&#xA;&lt;code&gt;./all.bash&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;그럼 컴파일이 되고, ../bin에 go 가 생겨 있을 것이다. 당연하게도 컴파일 결과는 파일 하나다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;helloworld를 찍어본다.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;script src=&#34;https://gist.github.com/ezaurum/d9086bf463fcf42455eaca67c7fb5358.js&#34;&gt;&lt;/script&gt; &#xA;&lt;p&gt;컴파일은 새로 받은 go로 해야 한다. 결과 파일 이름을 test.wasm으로 하면 이후 단계에서 타이핑이 줄어든다.&lt;br&gt;&#xA;&lt;code&gt;GOOS=js GOARCH=wasm ./go build -o test.wasm test.go&lt;/code&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Go Web Server</title>
-				<link>https://ezaurum.com/2017/12/Go-Web-Server/</link>
-				<pubDate>Sat, 16 Dec 2017 18:01:25 +0700</pubDate>
-				<guid>https://ezaurum.com/2017/12/Go-Web-Server/</guid>
-				<description>&lt;p&gt;Go는 기본적으로 web서버를 쉽게 만들 수 있게 되어 있다.&lt;/p&gt;&#xA;&lt;p&gt;그래도 막상 하려고 하면 자잘하게 할 게 많아서 추가 라이브러리나 프레임워크가 필요하게 된다.&lt;/p&gt;&#xA;&lt;p&gt;개중 쓸 만한 것이 &lt;a href=&#34;https://github.com/gin-gonic/gin&#34;&gt;gin&lt;/a&gt;이라, 소개 겸, 헬로 월드를 찍어봤다.&lt;/p&gt;&#xA;&lt;script src=&#34;https://gist.github.com/ezaurum/5b4803114d915f907722c98bf82f4241.js&#34;&gt;&lt;/script&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/ezaurum/go-lectures/tree/master/web-hello&#34;&gt;Github 저장소&lt;/a&gt;에도 하나씩 올릴 예정.&lt;/p&gt;&#xA;&lt;p&gt;하는 김에 동영상도 찍어봤다&lt;/p&gt;&#xA;&lt;iframe width=&#34;640&#34; height=&#34;360&#34; src=&#34;https://www.youtube.com/embed/A46Mt3MYOC4&#34; frameborder=&#34;0&#34; gesture=&#34;media&#34; allow=&#34;encrypted-media&#34; allowfullscreen&gt;&lt;/iframe&gt;</description>
-			</item>
 	</channel>
 </rss>

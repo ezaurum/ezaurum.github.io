@@ -23,27 +23,6 @@
 				<description>&lt;p&gt;&lt;a href=&#34;http://www.hanb.co.kr/ebook/look.html?isbn=9788979149685&#34;&gt;이 책&lt;/a&gt;의 감상문 쓰기 이벤트에 응모해서 쓴 감상.&lt;br&gt;&#xA;웹 개발자로서 일을 하면서도 항상 이 서블렛이라는 게 찜찜했다.&lt;br&gt;&#xA;얘도 분명히 JVM에서 돌아가는 프로그램일 뿐인데, 어쩐지 콘솔 프로그램과는 전혀 다른 규칙이 적용되는 것 같고, 시원스레 설명된 책도 찾기 힘들었다.&lt;br&gt;&#xA;그래서 문제가 생기면 장님 문고리 잡듯 어찌어찌 해결해 왔는데, 하고도 찜찜했다.&lt;br&gt;&#xA;마치 콘솔 프로그램과 웹 프로그램 사이에는 깊은 서블릿이라는 강이 펼쳐져 있는데 눈을 감았다 뜨면 건너편으로 건너만 갈 수 있을 뿐, 강은 한 번도 보지 못한 것과 같았다.&lt;br&gt;&#xA;거기에 이 책이 다리가 되어 주었다.&lt;br&gt;&#xA;초반의 꼼꼼한 HTTP 설명부터, 서블릿을 이해하기 위한 모든 기초설명까지 모두 담겨 있었다.&lt;br&gt;&#xA;실습해 볼 수 있는 코드가 있는 것도 좋았고, 연습문제도 적절했다.&lt;br&gt;&#xA;예제소스에 대한 github 링크 같은게 있으면 더 좋았을텐데 없는게 아쉬웠다.&lt;br&gt;&#xA;지금 진행하는 프로젝트에 활용도 할 수 있을것 같고, 읽기만 했는데도 어쩐지 실력이 늘어난 것 같은, 좋은 책 특유의 착각이 들게 해 주는 책이었다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>자바로 함께 프로젝트를 시작할 때 유의점</title>
-				<link>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</link>
-				<pubDate>Mon, 16 Jul 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/07/%EC%9E%90%EB%B0%94%EB%A1%9C-%ED%95%A8%EA%BB%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EC%8B%9C%EC%9E%91%ED%95%A0-%EB%95%8C-%EC%9C%A0%EC%9D%98%EC%A0%90/</guid>
-				<description>&lt;ol&gt;&#xD;&#xA;&#x9;&lt;li&gt;프레임워크 &lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;명명규칙 - 코딩 컨벤션?&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;패키지 구조 -이래서 인터페이스가 중요한가? 일단 누가 어디서 뭘 호출할지가 정해져 있어야 서로 곤란하지 않다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;이슈 관리 툴 - 기능 추가 관리 툴&lt;/li&gt;&#xD;&#xA;&lt;li&gt;버전 관리 툴 - 무조건 머큐리얼이나 git. SVN 은 ...난 못 쓰겠다.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;일할 시간 - 여러 명이서 일한다면 서로 정기적인 커뮤니케이션 할 시간 정도가 필요&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;DB 구조 - 프레임워크나 패키지 구조 정도에 좀 겹치질 수도 있다. ORM이면 클래스먼저, ERD먼저는 내 취향은 아님.&lt;/li&gt;&#xD;&#xA;&#x9;&lt;li&gt;도메인 언어 설정 - login만 해도...&lt;/li&gt;&#xD;&#xA;&lt;/ol&gt;&#xD;&#xA;결론적으로 중요한 건 역시 상호합의. 존중. 역시 인간의 문제구나... 정진해야지.</description>
-			</item>
-			<item>
-				<title>Java Enum</title>
-				<link>https://ezaurum.com/2012/03/Java-Enum/</link>
-				<pubDate>Mon, 26 Mar 2012 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2012/03/Java-Enum/</guid>
-				<description>&lt;pre&gt;&lt;code&gt;import java.lang.IllegalArgumentException;&#xD;&#xA;&#xD;&#xA;public enum EnumStudy {&#xD;&#xA;        JAVA(1), C(2),RUBY(3);&#xD;&#xA;private int value;&#xD;&#xA;public int intValue() {&#xD;&#xA;return value;}&#xD;&#xA;private EnumStudy(int value) {&#xD;&#xA;this.value = value;&#xD;&#xA;}&#xD;&#xA;public static EnumStudy valueOf(int value) {&#xD;&#xA;switch (value) {&#xD;&#xA;case 1: return JAVA;&#xD;&#xA;case 2: return C;&#xD;&#xA;case 3: return RUBY;&#xD;&#xA;default: throw new IllegalArgumentException(&#34;There is no matching for &#34;+value);&#xD;&#xA;}&#xD;&#xA;}&#xD;&#xA;&#xD;&#xA;public static void main(String args[]) {&#xD;&#xA;        System.out.println(EnumStudy.valueOf(1));&#xD;&#xA;System.out.println(EnumStudy.valueOf(&#34;JAVA&#34;)); //이건 enum들은 기본적으로 선언되는 메소드.&#xD;&#xA;System.out.println(EnumStudy.JAVA);&#xD;&#xA;System.out.println(EnumStudy.JAVA.intValue());&#xD;&#xA;}&#xD;&#xA;}&lt;/code&gt;&lt;/pre&gt;&#xD;&#xA;&lt;p&gt;이 결과는&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>String, StringBuilder, StringBuffer 중 뭘 써야 할까?</title>
-				<link>https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</link>
-				<pubDate>Sat, 10 Dec 2011 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/2011/12/String-StringBuilder-StringBuffer-%EC%A4%91-%EB%AD%98-%EC%8D%A8%EC%95%BC-%ED%95%A0%EA%B9%8C/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&#34;&gt;출처 -http://www.a2ztechguide.com/2011/12/difference-between-string-stringbuffer.html&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;값이 변하지 않으면 불변객체 String&lt;/h4&gt;&#xD;&#xA;String은 immutable 이다. 한 번 만들어두고 걍 읽어만 올 거면 대부분의 경우 String을 쓰면 되는 모양.&#xD;&#xA;자주 변하는 경우, 그때마다 새로 만들어줘야 하므로 비추천.&#xD;&#xA;equals가 오버라이드 되어 있다.&#xD;&#xA;&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;싱글 스레드라면 StringBuilder&lt;/h4&gt;&#xD;&#xA;mutable함. 데이터가 막 바뀌는 경우 사용.&#xD;&#xA;나온지 얼마 안 된 신삥. StringBuffer랑 synchronization 빼고 동일.&#xD;&#xA;출처 포스트에는 StringBuffer보다 빠르다고 한다.&#xD;&#xA;equals오버라이드 안 되어 있음.&lt;/li&gt;&#xD;&#xA;&lt;li&gt;&lt;h4&gt;멀티스레드라면 StringBuffer&lt;/h4&gt;&#xD;&#xA;equals오버라이드 안 되어 있음.&#xD;&#xA;StringBuilder랑 synchronization 빼고는 동일&#xD;&#xA;&lt;/li&gt;&lt;/ol&gt;</description>
-			</item>
-			<item>
 				<title>상자 4개</title>
 				<link>https://ezaurum.com/2010/08/%EC%83%81%EC%9E%90-4%EA%B0%9C/</link>
 				<pubDate>Fri, 06 Aug 2010 00:00:00 +0000</pubDate>
