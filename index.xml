@@ -303,13 +303,6 @@
 				<description>&lt;p&gt;라이센스 - &lt;a href=&#34;http://www.gnu.org/licenses/licenses.html#FDL&#34;&gt;The GNU Free Documentation License&lt;/a&gt;&lt;br&gt;&#xA;원저자 - &lt;a href=&#34;mailto:lisperati@gmail.com&#34;&gt;Conrad Barski, M.D.&lt;/a&gt;&lt;br&gt;&#xA;원본 출처 - &lt;a href=&#34;http://lisperati.com/casting.html&#34;&gt;&lt;a href=&#34;http://lisperati.com/casting.html&#34;&gt;http://lisperati.com/casting.html&lt;/a&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;img src=&#39;https://ezaurum.com/images/casting-spels/casting_spels.jpg&#39; /&gt;&#xD;&#xA;어떻게 해서 Lisp가 그렇게 강력한지 궁금해 해 봤나요?&lt;br /&gt;&#xD;&#xA;    이제 그 이유를 알 수 있습니다.&lt;br /&gt;&#xD;&#xA;    그리고 그러기 위해 컴퓨터에 뭘 깔아둬야 할 필요는 없어요!&#xD;&#xA;Lisp로 주문(spel) 외기!&#xD;&#xA;저자 : &lt;a href=&#34;mailto:lisperati@gmail.com&#34;&gt;Conrad Barski, M.D.&lt;/a&gt;&lt;br /&gt;&#xD;&#xA;    &lt;a href=&#34;http://LISPERATI.COM/&#34;&gt;http://LISPERATI.COM/&lt;/a&gt;&lt;/p&gt;&#xD;&#xA;번역자 : 파란미르&lt;br /&gt;&#xD;&#xA;    &lt;a href=&#34;https://ezaurum.com/&#34;&gt;https://ezaurum.com/&lt;/a&gt;&lt;/p&gt;&#xD;&#xA;&lt;p&gt;오탈자, 번역 오류 지적 등은 항상 환영합니다.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>About</title>
-				<link>https://ezaurum.com/about/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://ezaurum.com/about/</guid>
-				<description>&lt;p&gt;이 블로그는 나 자신을 위주로 한 세계에 대한 摹寫를 목표로 하고 있습니다.&lt;/p&gt;&#xA;&lt;p&gt;프로그래머이고 좀더 이 일을 잘 하고 싶어하는 사람입니다.&lt;/p&gt;&#xA;&lt;p&gt;언젠가는 글을 잘 쓰는 사람이 되고 싶습니다.&lt;/p&gt;&#xA;&lt;p&gt;20세기와 21세기의 경계선쯤에 태어난 것은 행운이라고 생각하지만, 종종 십년정도 일찍이나 이십년 정도 나중에 태어났어도 좋지 않았을까 생각합니다.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>사용하는 툴</title>
 				<link>https://ezaurum.com/tools/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
